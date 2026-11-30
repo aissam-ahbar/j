@@ -1,6 +1,81 @@
 [
   {
     "identifier": {
+      "id": "6b0d4d0b33f25cc5664c9002",
+      "partner_label": "offres_emploi_lba",
+      "partner_job_id": "6b0d4d0b33f25cc5664c9002"
+    },
+    "workplace": {
+      "siret": "53962517800022",
+      "brand": null,
+      "legal_name": "CLINIQUE DE LA VISION MONTPELLIER",
+      "website": null,
+      "name": "CLINIQUE DE LA VISION MONTPELLIER",
+      "description": "SAS Clinique de la vision\nLa clinique de la vision est entièrement dédiée à la chirurgie réfractive ou correction chirurgicale de la vision par laser. Le site accueille les patients désireux de ne plus porter de lunettes ou de lentilles.\nNous réalisons sur place les diagnostics pré-opératoire et les chirurgies. Les opérations se déroulent en ambulatoire. La prise en charge du patient est au coeur des préoccupations de l’équipe qui est composée de dix personnes.",
+      "size": "6 à 9 salariés",
+      "location": {
+        "address": "335 RUE LOUIS LEPINE 34000 MONTPELLIER",
+        "geopoint": {
+          "coordinates": [
+            3.909075,
+            43.612856
+          ],
+          "type": "Point"
+        }
+      },
+      "domain": {
+        "idcc": 1147,
+        "opco": "Opco entreprises de proximité",
+        "naf": {
+          "code": "86.22C",
+          "label": "Autres activités des médecins spécialistes"
+        }
+      }
+    },
+    "apply": {
+      "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6b0d4d0b33f25cc5664c9002/secrétaire-medicale",
+      "phone": null,
+      "recipient_id": "partners_6b0d4d0b33f25cc5664c9002"
+    },
+    "contract": {
+      "start": "2027-01-04T00:00:00.000Z",
+      "start_type": "precise_date",
+      "start_is_flexible": false,
+      "duration": 12,
+      "type": [
+        "Apprentissage"
+      ],
+      "remote": null
+    },
+    "offer": {
+      "title": "Secrétaire medicale",
+      "rome_codes": [
+        "M1607"
+      ],
+      "description": "Finalité du poste :\nLes caractéristiques principales du poste sont : l’accueil, l’orientation des patients\nphysique ou téléphonique, le renseignement téléphonique, la prise de rendez-vous, la gestion administrative du dossier patient et des agendas. Nous recherchons une personne ayant le sens du contact, et l’esprit d’équipe. Une personne qui souhaite s’intégrer au sein d’une équipe dynamique tournée vers le patient.\n\nMissions :\n- Gérer le standard téléphonique :\n    *Prise de rendez-vous\n    *Réponses aux questions des patients   \n    *Renseigner les secrétariats des chirurgiens sur les disponibilités.\n- Tenir à jour les plannings de RDV liés au diagnostic pré-opératoire\n- Accueil physique des patients lors des journées de chirurgie ou de diagnostic pré-opératoire.\n- Constituer le dossier administratif (état civil, adresse …)\n- Conseil et orientation du patient tout au long de son parcours au sein de la structure.\n- Accompagner le patient en salle de repos lors de sa sortie du bloc opératoire, lui répéter les\nconsignes post opératoire et répondre à ses éventuelles questions. Incrémenter le dossier informatique avec les bilans ou rapport associés et vérification de la complétude du dossier.\n- Facturation et encaissement des actes et établissement de la facture.\n- Compilation de caisse en fin de journée.\n- Réception et tri des courriels de l’adresse générale\n\nCompétences requises :\n- Rigueur et organisation.\n- Empathie, sens du contact, capacité d’écoute.\n- Dynamisme.\n- Capacité à s’intégrer à un environnement technique.\n- La maîtrise de l'outil bureautique (traitement de texte, tableur, logiciel de prise de RDV ...) et des outils de communication (Internet, messagerie, ...) est exigée.\n\nModalité :\n35h ( incluant les heures scolaires)\nDu lundi au vendredi\nTicket restaurant et mutuel",
+      "target_diploma": {
+        "european": "4",
+        "label": "Bac, Bac Pro, BP (Bac)"
+      },
+      "desired_skills": [],
+      "to_be_acquired_skills": [],
+      "access_conditions": [],
+      "publication": {
+        "creation": "2026-11-30T10:16:43.354Z",
+        "expiration": "2027-01-30T00:00:00.000Z"
+      },
+      "opening_count": 1,
+      "status": "Active",
+      "to_applicant_questions": [
+        "Pourquoi souhaitez-vous rejoindre notre entreprise ?",
+        "Quelles compétences souhaitez-vous développer grâce à cette expérience ?",
+        "Qu’auriez-vous envie d’accomplir ou de mener à bien durant cette alternance ?"
+      ]
+    },
+    "is_delegated": false
+  },
+  {
+    "identifier": {
       "id": "6b088dea09e8084df41fd449",
       "partner_label": "offres_emploi_lba",
       "partner_job_id": "6b088dea09e8084df41fd449"
@@ -4364,235 +4439,6 @@
       "opening_count": 1,
       "status": "Active",
       "to_applicant_questions": []
-    },
-    "is_delegated": false
-  },
-  {
-    "identifier": {
-      "id": "6ac5faefb50d697771e7a8c2",
-      "partner_label": "offres_emploi_lba",
-      "partner_job_id": "6ac5faefb50d697771e7a8c2"
-    },
-    "workplace": {
-      "siret": "13002793100117",
-      "brand": null,
-      "legal_name": "CHAMBRE DE METIERS ET DE L'ARTISANAT DE REGION OCCITANIE",
-      "website": null,
-      "name": "CHAMBRE DE METIERS ET DE L'ARTISANAT DE REGION OCCITANIE",
-      "description": "Institut de beauté recherche son apprenti en BP ou BM esthétique. \n\nVous êtes motivé, sérieux, appliqué et avez une bon sens relationnel, et vous êtes prêt  à vous engager sur un parcours en alternance.",
-      "size": "3 à 5 salariés",
-      "location": {
-        "address": "904 Avenue du Maréchal Juin 30900 Nîmes",
-        "geopoint": {
-          "coordinates": [
-            3.845871,
-            43.62853
-          ],
-          "type": "Point"
-        }
-      },
-      "domain": {
-        "idcc": 3032,
-        "opco": "Opco entreprises de proximité",
-        "naf": {
-          "code": "96.02B",
-          "label": "Soins de beauté"
-        }
-      }
-    },
-    "apply": {
-      "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6ac5faefb50d697771e7a8c2/bp-ou-bm-esthetique",
-      "phone": null,
-      "recipient_id": "partners_6ac5faefb50d697771e7a8c2"
-    },
-    "contract": {
-      "start": "2026-10-07T07:55:27.073Z",
-      "start_type": "des_que_possible",
-      "start_is_flexible": false,
-      "duration": 24,
-      "type": [
-        "Apprentissage"
-      ],
-      "remote": null
-    },
-    "offer": {
-      "title": "BP ou BM ESTHETIQUE",
-      "rome_codes": [
-        "D1208"
-      ],
-      "description": "L'esthéticien(ne) valorise la beauté et le bien-être à travers des soins personnalisés. Réalise des soins du visage et du corps adaptés aux clients Propose et vend des produits de beauté et de soin Effectue des épilations et prépare la peau avant et après les soins Conseille les clients sur les soins à effectuer chez eux pour prolonger les effets des traitements Gère les rendez-vous et maintient l'espace de travail propre et accueillant Peut réaliser des soins spécifiques comme le maquillage ou la manucure",
-      "target_diploma": {
-        "european": "4",
-        "label": "Bac, Bac Pro, BP (Bac)"
-      },
-      "desired_skills": [
-        "Avoir l'esprit d'équipe",
-        "Avoir le sens du service",
-        "Faire preuve de créativité, d'inventivité",
-        "Faire preuve de rigueur et de précision"
-      ],
-      "to_be_acquired_skills": [
-        "Conseil, Transmission\tConseiller sur la mise en valeur de son image personnelle",
-        "Soin\tAnalyser les caractéristiques de la peau pour adapter le maquillage",
-        "Soin\tConcevoir des maquillages",
-        "Soin\tPratiquer des techniques manuelles drainantes, relaxantes, raffermissantes et stimulantes",
-        "Soin\tProdiguer des soins corporels et esthétiques",
-        "Soin\tRéaliser des maquillages",
-        "Soin\tRéaliser des soins d'épilation",
-        "Soin\tRéaliser des soins de manucure, pédicure",
-        "Soin\tRéaliser des soins de pose de faux-cils, bijoux de peau, tatouages temporaires",
-        "Soin\tRéaliser des soins du visage et du corps",
-        "Soin\tRéaliser un raccord de maquillage ou de coiffure",
-        "Data et Nouvelles technologies\tMettre à jour un dossier, une base de données",
-        "Maintenance, Réparation\tEntretenir un outil ou matériel",
-        "Maintenance, Réparation\tEntretenir, nettoyer un espace, un lieu, un local",
-        "Maintenance, Réparation\tMaintenir l'hygiène des outils et produits de maquillage",
-        "Qualité\tVeiller à la conformité des machines et des soins des séances d'UV, spa, sauna, hammam",
-        "Gestion des stocks\tAssurer le suivi des stocks en temps réel",
-        "Gestion des stocks\tDéfinir des besoins en approvisionnement",
-        "Logistique\tGérer les rendez-vous et l'agenda des soins",
-        "Gestion administrative et comptable\tProcéder à l'encaissement",
-        "Relation client\tAccueillir le client et l'installer",
-        "Développement commercial\tDévelopper et fidéliser la relation client",
-        "Développement commercial\tMaintenir à jour les connaissances des tendances de maquillage",
-        "Développement commercial\tPrésenter et expliquer des techniques d'esthétique et de maquillage",
-        "Développement commercial\tVendre une prestation ou un produit",
-        "Organisation\tAssurer la confidentialité des informations client",
-        "Organisation\tUtiliser les outils numériques"
-      ],
-      "access_conditions": [
-        "Cet emploi est accessible avec un CAP en soins esthétiques et corporels. Un diplôme de niveau BAC (Brevet Professionnel, ...) ou BAC +2 (BTS, ...) en esthétique-cosmétique peut être requis."
-      ],
-      "publication": {
-        "creation": "2026-10-07T07:55:27.073Z",
-        "expiration": "2026-12-07T00:00:00.000Z"
-      },
-      "opening_count": 1,
-      "status": "Active",
-      "to_applicant_questions": [
-        "Qu’aimeriez-vous apprendre à travers cette alternance ?",
-        "Pourquoi souhaitez-vous effectuer votre alternance dans ce secteur d'activité ?"
-      ]
-    },
-    "is_delegated": true
-  },
-  {
-    "identifier": {
-      "id": "6abd3ac6999d7ac157471b0a",
-      "partner_label": "offres_emploi_lba",
-      "partner_job_id": "6abd3ac6999d7ac157471b0a"
-    },
-    "workplace": {
-      "siret": "84774076800035",
-      "brand": null,
-      "legal_name": "ATEXE",
-      "website": null,
-      "name": "ATEXE",
-      "description": "ATEXE Group est un cabinet d'expertise énergétique spécialisé dans les solutions clé en main en matière de rénovation énergétique, énergies renouvelables et amélioration de l'habitat sur lé département de l'Hérault, Gard et l'Aude.\n\nDotée en interne d'un bureau d'études avec des équipes d'installateurs et des chargés de projets, nous sommes en mesure de répondre à chaque projet avec des solutions à la pointe de la technologie.\n\nCertifiée RGE, Pompe à Chaleur, Ballon thermodynamique, Solaire Thermique, Photovoltaïque et Ventilation Double Flux, notre démarche s'inscrit dans une charte de qualité dont le respect est vérifié de façon régulière par des organismes indépendants.",
-      "size": "3 à 5 salariés",
-      "location": {
-        "address": "48 RUE CLAUDE BALBASTRE 34070 MONTPELLIER",
-        "geopoint": {
-          "coordinates": [
-            3.861394,
-            43.573241
-          ],
-          "type": "Point"
-        }
-      },
-      "domain": {
-        "idcc": null,
-        "opco": "Constructys",
-        "naf": {
-          "code": "70.10Z",
-          "label": "Activités des sièges sociaux"
-        }
-      }
-    },
-    "apply": {
-      "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6abd3ac6999d7ac157471b0a/electricien-electricienne-d-équipement-domestique",
-      "phone": null,
-      "recipient_id": "partners_6abd3ac6999d7ac157471b0a"
-    },
-    "contract": {
-      "start": "2026-09-30T16:37:26.548Z",
-      "start_type": "des_que_possible",
-      "start_is_flexible": false,
-      "duration": 12,
-      "type": [
-        "Apprentissage",
-        "Professionnalisation"
-      ],
-      "remote": null
-    },
-    "offer": {
-      "title": "Electricien / Electricienne d'équipement domestique",
-      "rome_codes": [
-        "F1602"
-      ],
-      "description": "L'électricien du bâtiment est chargé de la conception, de la mise en œuvre, de la maintenance et de l'optimisation d'une installation d'électricité à basse tension d'un bâtiment. Réalise des travaux d'installation et de mise en service des équipements électriques dans des bâtiments à usage domestique, tertiaire ou industriel selon les règles de sécurité Câble et raccorde des installations très basse tension (TBT) (téléphonie, informatique, alarmes, ...) Effectue des travaux de dépannage et de maintenance Effectue les travaux pour l'installation des énergies renouvelables (EnR) Gère des coupures d'électricité et la coordination des interventions pour les rétablir Contrôle de la conformité des installations aux normes de sécurité et aux réglementations en vigueur Suit des indicateurs de performance énergétique de l'installation et propose des solutions d'amélioration",
-      "target_diploma": {
-        "european": "4",
-        "label": "Bac, Bac Pro, BP (Bac)"
-      },
-      "desired_skills": [
-        "Avoir l'esprit d'équipe",
-        "Faire preuve de rigueur et de précision",
-        "Faire preuve de sens des responsabilités",
-        "Organiser son travail selon les priorités et les objectifs"
-      ],
-      "to_be_acquired_skills": [
-        "Conseil, Transmission\tConseiller des produits, outils ou services aux clients en fonction de leurs besoins",
-        "Conseil, Transmission\tConseiller une organisation, une structure",
-        "Recherche, Innovation\tConcevoir une infrastructure de recharge pour véhicules électriques et hybrides rechargeables (irve)",
-        "Data et Nouvelles technologies\tMettre à jour la documentation technique et les rapports d'intervention",
-        "Data et Nouvelles technologies\tUtiliser des logiciels spécifiques",
-        "Conception\tConcevoir des systèmes électriques conformes aux normes de sécurité",
-        "Conception\tConcevoir une infrastructure électrique pour énergies renouvelables (enr)",
-        "Conception\tElaborer des processus et des modes opératoires techniques",
-        "Production, Fabrication\tInstaller des compteurs et effectuer des relevés de consommation",
-        "Production, Fabrication\tPréparer du matériel en prévision d'un travail",
-        "Production, Fabrication\tRéaliser les saignées et les creusements divers",
-        "Construction\tCâbler un matériel",
-        "Construction\tInstaller un système électrique",
-        "Construction\tMettre en place de petits appareillages Basse Tension (BT) tels que prises de courant, appareils d'éclairage, de commande, de coupure, de chauffage",
-        "Construction\tMettre le réseau en service et contrôler l'installation",
-        "Construction\tRaccorder des éléments basse tension",
-        "Construction\tRaccorder, gérer un réseau technique",
-        "Construction\tRéaliser et poser des chemins de câbles et des conduits électriques en apparent ou en encastré",
-        "Construction\tRéaliser la pose de la partie électrique des installations photovoltaïques",
-        "Construction\tRéaliser une opération de câblage électrique",
-        "Maintenance, Réparation\tChanger ou réparer une pièce ou un ensemble défectueux",
-        "Maintenance, Réparation\tContrôler la conformité des installations électriques",
-        "Maintenance, Réparation\tDiagnostiquer des pannes ou anomalies sur l'installation électrique et mettre en place les actions nécessaires pour y remédier",
-        "Maintenance, Réparation\tMettre en œuvre des plans de maintenance et de rénovation pour garantir la performance et la fiabilité de l'installation électrique",
-        "Maintenance, Réparation\tRéaliser un diagnostic technique",
-        "Prévention des risques\tAnticiper des dangers, problèmes ou besoins matériels et techniques",
-        "Prévention des risques\tContrôler la qualité des installations électriques",
-        "Prévention des risques\tEvaluer les risques liés aux installations électriques et proposer des mesures préventives",
-        "Prévention des risques\tRespecter les normes de sécurité sur les chantiers",
-        "Qualité\tVérifier le montage et le câblage (valeur des composants, continuité électrique, ...)",
-        "Gestion des stocks\tModéliser des plans d'approvisionnement grâce à des logiciels spécialisés",
-        "Pilotage et maîtrise des coûts\tAssurer la gestion administrative et financière d'une activité",
-        "Protection des personnes et de l'environnement\tProcéder à un diagnostic de performance énergétique",
-        "Protection des personnes et de l'environnement\tTrier les déchets selon leur traitement ou leur valorisation futurs",
-        "Développement commercial\tCommuniquer efficacement avec les clients sur les opérations réalisées",
-        "Stratégie de développement\tProposer des solutions pour améliorer l'efficacité énergétique",
-        "Organisation\tRespecter les règles de Qualité, Hygiène, Sécurité, Santé et Environnement (QHSSE)"
-      ],
-      "access_conditions": [
-        "Ce métier est accessible avec un diplôme de niveau CAP/BEP à Bac +2 en électricité. Un diplôme de niveau Bac professionnel à Bac+2 (BTS/DUT) peut être demandé selon le secteur (domotique, électrotechnique, automatisme, ...) et pour les postes d'encadrement d'équipe. Une formation à l'habilitation aux risques électriques (hors tension et sous-tension) est exigée. Des Certificat(s) d'Aptitude à la Conduite En Sécurité - CACES - conditionné par une aptitude médicale à renouveler périodiquement peuvent être requis."
-      ],
-      "publication": {
-        "creation": "2026-09-30T16:37:26.548Z",
-        "expiration": "2026-11-30T00:00:00.000Z"
-      },
-      "opening_count": 1,
-      "status": "Active",
-      "to_applicant_questions": [
-        "Qu’aimeriez-vous apprendre à travers cette alternance ?",
-        "Décrivez vos expériences passées (stage, job, bénévolat) en lien avec ce poste."
-      ]
     },
     "is_delegated": false
   },
