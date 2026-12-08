@@ -2181,122 +2181,6 @@
   },
   {
     "identifier": {
-      "id": "6af1d4728c2c54da513d4663",
-      "partner_label": "offres_emploi_lba",
-      "partner_job_id": "6af1d4728c2c54da513d4663"
-    },
-    "lba_url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6af1d4728c2c54da513d4663/spa-praticien",
-    "workplace": {
-      "siret": "91413048900018",
-      "brand": null,
-      "legal_name": "O'BABYMOM",
-      "website": null,
-      "name": "O'BABYMOM",
-      "description": "O'BabyMom est un spa familial situé à Montpellier, dédié au bien-être des bébés, des enfants, des femmes enceintes et des jeunes parents.\n\nDepuis 2022, nous proposons une large gamme de prestations : babyspa, head spa pour enfants, massages prénatals et post-partum, massages pour enfants et adultes, ainsi que des soins bien-être.",
-      "size": "Non diffusé",
-      "location": {
-        "address": "23 ESPLANADE DE L'EUROPE 34000 MONTPELLIER",
-        "geopoint": {
-          "coordinates": [
-            3.895879,
-            43.6086
-          ],
-          "type": "Point"
-        }
-      },
-      "domain": {
-        "idcc": null,
-        "opco": "Opco entreprises de proximité",
-        "naf": {
-          "code": "96.09Z",
-          "label": "Autres services personnels n.c.a."
-        }
-      }
-    },
-    "apply": {
-      "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6af1d4728c2c54da513d4663/spa-praticien",
-      "phone": null,
-      "recipient_id": "partners_6af1d4728c2c54da513d4663"
-    },
-    "contract": {
-      "start": "2026-11-09T14:10:58.367Z",
-      "start_type": "des_que_possible",
-      "start_is_flexible": false,
-      "duration": 12,
-      "type": [
-        "Apprentissage"
-      ],
-      "remote": null
-    },
-    "offer": {
-      "title": "Spa Praticien",
-      "multicast": true,
-      "rome_codes": [
-        "D1231"
-      ],
-      "description": "Un spa praticien est un professionnel spécialisé dans les soins de bien-être et la relaxation. Accueille et conseille les clients sur les différents soins et produits disponibles Réalise des soins du corps et du visage adaptés aux besoins des clients Assure la préparation et la propreté des cabines de soin Veille au respect des normes d'hygiène et de sécurité Contribue à la fidélisation de la clientèle et à la promotion des offres du Spa Peut encadrer une équipe, former les nouveaux employés et gérer les plannings des soins en tant que Spa Manager",
-      "target_diploma": {
-        "european": "3",
-        "label": "CAP, BEP (Infrabac)"
-      },
-      "desired_skills": [
-        "Avoir l'esprit d'équipe",
-        "Avoir le sens du service",
-        "Faire preuve d'autonomie",
-        "Faire preuve de réactivité"
-      ],
-      "to_be_acquired_skills": [
-        "Conseil, Transmission\tAssurer la formation continue du personnel sur les nouvelles techniques de soins",
-        "Conseil, Transmission\tEnseigner, transmettre des connaissances, développer des compétences",
-        "Soin\tAccompagner le client dans le choix des soins adaptés",
-        "Soin\tAppliquer des techniques de relaxation musculaire",
-        "Soin\tConduire un entretien d'accueil préparatoire à la séance de massage bien-être",
-        "Soin\tContribuer au bien-être physique d'une personne",
-        "Soin\tMaîtriser différentes techniques de massage pour répondre aux besoins variés des clients",
-        "Soin\tPratiquer des techniques manuelles drainantes, relaxantes, raffermissantes et stimulantes",
-        "Soin\tProdiguer des soins corporels et esthétiques",
-        "Soin\tRéaliser des soins du visage et du corps",
-        "Soin\tUtiliser des huiles essentielles pour des soins spécifiques",
-        "Aménagement\tOptimiser l'agencement de l'espace de soins pour le confort du client",
-        "Maintenance, Réparation\tContrôler l'état de propreté d'un lieu",
-        "Maintenance, Réparation\tPréparer et nettoyer les cabines de soins entre chaque client",
-        "Prévention des risques\tSuperviser le bon déroulement des soins au quotidien",
-        "Prévention des risques\tSurveiller les paramètres de fonctionnement des équipements du Spa",
-        "Qualité\tVeiller à la conformité des machines et des soins des séances d'UV, spa, sauna, hammam",
-        "Gestion des stocks\tAssurer le suivi des commandes et la gestion des stocks",
-        "Gestion des stocks\tGérer les besoins en approvisionnement",
-        "Gestion administrative et comptable\tGérer les réservations et l'agenda des soins",
-        "Pilotage et maîtrise des coûts\tAssurer la gestion administrative et financière d'une activité",
-        "Pilotage et maîtrise des coûts\tGérer la relation avec les fournisseurs, sous-traitants, prestataires",
-        "Relation client\tAccueillir le client et l'installer",
-        "Relation client\tRecueillir et analyser les besoins client",
-        "Développement commercial\tAssurer le suivi des clients après les soins",
-        "Développement commercial\tDévelopper et fidéliser la relation client",
-        "Développement commercial\tEvaluer la satisfaction client et ajuster les services",
-        "Développement commercial\tVendre une prestation ou un produit",
-        "Communication\tUtiliser l'anglais en contexte professionnel",
-        "Organisation\tAssurer la confidentialité des informations client",
-        "Organisation\tRespecter les règles de Qualité, Hygiène, Sécurité, Santé et Environnement (QHSSE)"
-      ],
-      "access_conditions": [
-        "Cet emploi est accessible avec un diplôme allant du CAP au Bac+2 dans le domaine de l'esthétique, complété par un Titre de Spa praticien."
-      ],
-      "publication": {
-        "creation": "2026-11-09T14:10:58.367Z",
-        "expiration": "2027-01-09T00:00:00.000Z"
-      },
-      "opening_count": 1,
-      "status": "Active",
-      "to_applicant_questions": [
-        "Qu’aimeriez-vous apprendre à travers cette alternance ?",
-        "Quels outils ou méthodes de travail maîtrisez-vous et souhaitez-vous approfondir ?",
-        "Pourquoi souhaitez-vous effectuer votre alternance dans ce secteur d'activité ?"
-      ]
-    },
-    "is_delegated": false
-  },
-  {
-    "identifier": {
       "id": "6af0edb52fe99c696bffb044",
       "partner_label": "offres_emploi_lba",
       "partner_job_id": "6af0edb52fe99c696bffb044"
@@ -4820,115 +4704,6 @@
   },
   {
     "identifier": {
-      "id": "6ac778c8236a5c3a16ed982f",
-      "partner_label": "offres_emploi_lba",
-      "partner_job_id": "6ac778c8236a5c3a16ed982f"
-    },
-    "lba_url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6ac778c8236a5c3a16ed982f/boulanger-pâtissier-boulangère-pâtissière",
-    "workplace": {
-      "siret": "39005092000029",
-      "brand": null,
-      "legal_name": "SOCAPDIS",
-      "website": null,
-      "name": "SOCAPDIS",
-      "description": null,
-      "size": "250 à 499 salariés",
-      "location": {
-        "address": "BOULEVARD MAURICE PACULL 34300 AGDE",
-        "geopoint": {
-          "coordinates": [
-            3.484443,
-            43.301331
-          ],
-          "type": "Point"
-        }
-      },
-      "domain": {
-        "idcc": null,
-        "opco": "inconnu",
-        "naf": {
-          "code": "47.11F",
-          "label": "Hypermarchés"
-        }
-      }
-    },
-    "apply": {
-      "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6ac778c8236a5c3a16ed982f/boulanger-pâtissier-boulangère-pâtissière",
-      "phone": null,
-      "recipient_id": "partners_6ac778c8236a5c3a16ed982f"
-    },
-    "contract": {
-      "start": "2026-10-08T11:04:40.538Z",
-      "start_type": "des_que_possible",
-      "start_is_flexible": false,
-      "duration": 24,
-      "type": [
-        "Apprentissage"
-      ],
-      "remote": null
-    },
-    "offer": {
-      "title": "Boulanger-pâtissier / Boulangère-pâtissière",
-      "multicast": true,
-      "rome_codes": [
-        "D1102"
-      ],
-      "description": "Le Boulanger, artisan essentiel de notre quotidien, transforme et valorise les matières premières pour régaler nos papilles. Prépare et réalise des produits de boulangerie et de viennoiserie selon les règles d'hygiène et de sécurité alimentaires Conçoit de nouvelles recettes de pains et viennoiseries pour diversifier l'offre Gère les stocks de matières premières et commande les fournitures nécessaires Assure la cuisson optimale de chaque produit pour garantir la meilleure qualité Peut effectuer la vente de produits de boulangerie et viennoiserie Peut gérer un commerce de détail alimentaire (boulangerie, boulangerie-pâtisserie, ...)",
-      "target_diploma": {
-        "european": "3",
-        "label": "CAP, BEP (Infrabac)"
-      },
-      "desired_skills": [
-        "Etre force de proposition",
-        "Faire preuve d'autonomie",
-        "Faire preuve de rigueur et de précision",
-        "Organiser son travail selon les priorités et les objectifs"
-      ],
-      "to_be_acquired_skills": [
-        "Conseil, Transmission\tTransmettre une technique, un savoir-faire",
-        "Production, Fabrication\tBouler et effectuer la tourne ou le façonnage des pâtons",
-        "Production, Fabrication\tConfectionner des viennoiseries",
-        "Production, Fabrication\tCuire des pièces de viennoiserie",
-        "Production, Fabrication\tCuire des pâtons",
-        "Production, Fabrication\tDéfourner des pains et viennoiseries",
-        "Production, Fabrication\tDévelopper de nouvelles recettes de pains et viennoiseries",
-        "Production, Fabrication\tMaîtriser les différents types de pains (traditionnel, levain, brioche, etc.) et leurs méthodes de fabrication",
-        "Production, Fabrication\tPrélever, peser et doser les matières ou produits (ingrédients, colorants, grains, etc.) sur les balances, trémies peseuses, etc",
-        "Production, Fabrication\tPétrir manuellement ou mécaniquement des pâtes",
-        "Production, Fabrication\tRégler les paramètres des machines de cuisson",
-        "Maintenance, Réparation\tAgir rapidement en cas de panne pour minimiser les interruptions",
-        "Maintenance, Réparation\tEntretenir un équipement, une machine, une installation",
-        "Maintenance, Réparation\tEntretenir, nettoyer un espace, un lieu, un local",
-        "Qualité\tAssurer le respect des normes d'hygiène et de sécurité alimentaire",
-        "Gestion des stocks\tDéfinir des besoins en approvisionnement",
-        "Gestion des stocks\tRéceptionner des produits, des matières premières, vérifier la conformité d'une livraison",
-        "Gestion des stocks\tVérifier les stocks de matières premières",
-        "Relation client\tAccueillir, orienter et renseigner un client",
-        "Relation client\tPrendre une commande client",
-        "Relation client\tRépondre aux attentes d'un client",
-        "Développement commercial\tCollaborer avec des fournisseurs pour la sélection des matières premières",
-        "Développement commercial\tDévelopper et fidéliser la relation client",
-        "Développement commercial\tDévelopper l'image et la notoriété d'une entreprise",
-        "Développement commercial\tOrganiser, aménager un espace de vente",
-        "Développement commercial\tPrésenter et valoriser un produit ou un service",
-        "Organisation\tMaintenir un environnement de travail propre et organisé",
-        "Organisation\tRespecter les règles d'hygiène et de sécurité alimentaire"
-      ],
-      "access_conditions": [
-        "Cet emploi est accessible avec un CAP Boulanger ou un Brevet Professionnel Boulanger. Des spécialisations comme la Mention Complémentaire Boulangerie spécialisée ou le BTM (Brevet Technique des Métiers) Boulanger peuvent être des atouts. "
-      ],
-      "publication": {
-        "creation": "2026-10-08T11:04:40.538Z",
-        "expiration": "2026-12-08T00:00:00.000Z"
-      },
-      "opening_count": 1,
-      "status": "Active",
-      "to_applicant_questions": []
-    },
-    "is_delegated": false
-  },
-  {
-    "identifier": {
       "id": "6aad7c4e280867a51a5edcde",
       "partner_label": "offres_emploi_lba",
       "partner_job_id": "6aad7c4e280867a51a5edcde"
@@ -5625,6 +5400,150 @@
         "Qu’aimeriez-vous apprendre à travers cette alternance ?",
         "Avez-vous déjà réalisé une expérience (stage, job, bénévolat) en lien avec ce poste ?"
       ]
+    },
+    "is_delegated": false
+  },
+  {
+    "identifier": {
+      "id": "6b173d6f2cebe08e43e78bef",
+      "partner_label": "France Travail",
+      "partner_job_id": "9559398"
+    },
+    "lba_url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6b173d6f2cebe08e43e78bef/super-u-employé-employée-de-rayon-h-f",
+    "workplace": {
+      "siret": null,
+      "brand": null,
+      "legal_name": null,
+      "website": null,
+      "name": "Super U",
+      "description": null,
+      "size": null,
+      "location": {
+        "address": "34190 Ganges",
+        "geopoint": {
+          "coordinates": [
+            3.710699,
+            43.937614
+          ],
+          "type": "Point"
+        }
+      },
+      "domain": {
+        "idcc": null,
+        "opco": null,
+        "naf": {
+          "code": "46.17A",
+          "label": "Centrales d'achat alimentaires"
+        }
+      }
+    },
+    "apply": {
+      "url": "https://offres.u-emploi.com/fr/annonce/4724773-apprenti-employe-commercial-hf-34190-ganges?s_o=France+Travail&s_b=DigitalRecruiters",
+      "phone": null,
+      "recipient_id": null
+    },
+    "contract": {
+      "start": null,
+      "start_type": null,
+      "start_is_flexible": null,
+      "duration": 12,
+      "type": [
+        "Professionnalisation"
+      ],
+      "remote": null
+    },
+    "offer": {
+      "title": "Super U - Employé / Employée de rayon (H/F)",
+      "multicast": true,
+      "rome_codes": [
+        "D1507"
+      ],
+      "description": "Ce que nous vous proposons ? Plus qu'une formation, un métier d'avenir !\nSous la supervision de votre tuteur, vous optimisez le rayon et la gestion des stocks. En collaboration avec l'équipe, vous perfectionnez vos techniques de vente et vous assurez la satisfaction des clients.\n\nAssure la logistique et la gestion des marchandises\nSuivi des opérations saisonnières / Valorisation de la présentation du rayon\nConseil et fidélisation des clients / Partage des offres promotionnelles\n\nVotre sommet chez U : des valeurs pour grandir ensemble\nVous avez envie de vous investir dans un métier passionnant et un emploi d'avenir. Nous vous aidons à vous épanouir au quotidien et à avancer dans votre projet professionnel.\nDes questions ? On vous dit tout sur le métier d'employé commercial suivez le lien -&gt; https://urlr.me/5PNxj\nChez U, tout commence avec vous\nVous, qui êtes.\n\nPrêt à prendre des initiatives pour vous épanouir dans votre environnement professionnel\nAdepte du travail d'équipe, c'est le collectif qui vous fait vibrer\nRigoureux, enthousiaste et attentif à la clientèle\n\nCe qui fait notre différence ? Notre approche de la formation autrement !\n\nUn apprentissage pratique pour vous former au plus près de votre futur métier !\nDes rencontres avec nos partenaires locaux.\n\nVous aider à vous réaliser et atteindre votre sommet, c'est ça, être Commerçants autrement.\nÇa vous tente et vous voulez atteindre votre sommet à nos côtés ? Postulez !\nTous nos postes sont ouverts aux personnes en situation de handicap.",
+      "target_diploma": null,
+      "desired_skills": [],
+      "to_be_acquired_skills": [],
+      "access_conditions": [],
+      "publication": {
+        "creation": "2026-12-07T21:16:12.720Z",
+        "expiration": "2027-02-07T21:16:12.720Z"
+      },
+      "opening_count": 1,
+      "status": "Active",
+      "to_applicant_questions": null
+    },
+    "is_delegated": false
+  },
+  {
+    "identifier": {
+      "id": "6b173d6f2cebe08e43e78bee",
+      "partner_label": "France Travail",
+      "partner_job_id": "217JHYX"
+    },
+    "lba_url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6b173d6f2cebe08e43e78bee/apprentissage-employé-polyvalent-de-restauration-h-f",
+    "workplace": {
+      "siret": "98913872200016",
+      "brand": null,
+      "legal_name": "LA FAMILLE \"LES CUVES\"",
+      "website": null,
+      "name": "LA FAMILLE \"LES CUVES\"",
+      "description": null,
+      "size": "Non diffusé",
+      "location": {
+        "address": "34470 Pérols",
+        "geopoint": {
+          "coordinates": [
+            3.95229,
+            43.567226
+          ],
+          "type": "Point"
+        }
+      },
+      "domain": {
+        "idcc": 1501,
+        "opco": "AKTO / Opco entreprises et salariés des services à forte intensité de main d'oeuvre",
+        "naf": {
+          "code": "56.10C",
+          "label": "Restauration de type rapide"
+        }
+      }
+    },
+    "apply": {
+      "url": "https://candidat.francetravail.fr/offres/recherche/detail/217JHYX",
+      "phone": null,
+      "recipient_id": null
+    },
+    "contract": {
+      "start": null,
+      "start_type": null,
+      "start_is_flexible": null,
+      "duration": 12,
+      "type": [
+        "Apprentissage"
+      ],
+      "remote": null
+    },
+    "offer": {
+      "title": "APPRENTISSAGE Employé polyvalent de restauration (H/F)",
+      "multicast": true,
+      "rome_codes": [
+        "G1603"
+      ],
+      "description": "Rejoignez La Famille, snack artisanal situé aux Cuves Gourmandes ! Nous misons sur le \"fait maison\" (pâtes, sauces fraîches, salades, desserts) et recherchons un(e) apprenti(e) motivé(e) pour intégrer notre équipe.\n\nVOS MISSIONS\nCuisine : Préparation et envoi des plats (snacking, pâtes, sandwichs, salades, desserts).\nService : Accueil chaleureux, service au comptoir et conseil client.\nGestion : Encaissement et tenue de la caisse.\nHygiène : Entretien du poste de travail et respect des normes.\n\nPROFIL RECHERCHÉ\nDynamique, souriant(e) et polyvalent(e).\nSens du contact client et esprit d'équipe.\nEnvie d'apprendre les métiers de la restauration artisanale.\n\nCONDITIONS\nRémunération : Selon % du SMIC (en fonction de l'âge).\nDébut : Dès que possible.\nContrat d'apprentissage d'un An",
+      "target_diploma": null,
+      "desired_skills": [],
+      "to_be_acquired_skills": [
+        "Types de sandwichs et produits snacking",
+        "Entretenir, nettoyer un espace, un lieu, un local",
+        "Préparer, assembler des plats simples"
+      ],
+      "access_conditions": [],
+      "publication": {
+        "creation": "2026-12-07T15:38:21.360Z",
+        "expiration": "2027-02-07T15:38:21.360Z"
+      },
+      "opening_count": 1,
+      "status": "Active",
+      "to_applicant_questions": null
     },
     "is_delegated": false
   },
@@ -6913,7 +6832,7 @@
       },
       "domain": {
         "idcc": null,
-        "opco": "inconnu",
+        "opco": "ATLAS",
         "naf": {
           "code": "78.10Z",
           "label": "Activités des agences de placement de main-d'œuvre"
@@ -7470,6 +7389,224 @@
       "publication": {
         "creation": "2026-10-09T11:53:51.332Z",
         "expiration": "2026-12-09T11:53:51.332Z"
+      },
+      "opening_count": 1,
+      "status": "Active",
+      "to_applicant_questions": null
+    },
+    "is_delegated": false
+  },
+  {
+    "identifier": {
+      "id": "6b173d6f2cebe08e43e78bef",
+      "partner_label": "France Travail",
+      "partner_job_id": "9559398"
+    },
+    "lba_url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6b173d6f2cebe08e43e78bef/super-u-employé-employée-de-rayon-h-f",
+    "workplace": {
+      "siret": null,
+      "brand": null,
+      "legal_name": null,
+      "website": null,
+      "name": "Super U",
+      "description": null,
+      "size": null,
+      "location": {
+        "address": "34190 Ganges",
+        "geopoint": {
+          "coordinates": [
+            3.710699,
+            43.937614
+          ],
+          "type": "Point"
+        }
+      },
+      "domain": {
+        "idcc": null,
+        "opco": null,
+        "naf": {
+          "code": "46.17A",
+          "label": "Centrales d'achat alimentaires"
+        }
+      }
+    },
+    "apply": {
+      "url": "https://offres.u-emploi.com/fr/annonce/4724773-apprenti-employe-commercial-hf-34190-ganges?s_o=France+Travail&s_b=DigitalRecruiters",
+      "phone": null,
+      "recipient_id": null
+    },
+    "contract": {
+      "start": null,
+      "start_type": null,
+      "start_is_flexible": null,
+      "duration": 12,
+      "type": [
+        "Professionnalisation"
+      ],
+      "remote": null
+    },
+    "offer": {
+      "title": "Super U - Employé / Employée de rayon (H/F)",
+      "multicast": true,
+      "rome_codes": [
+        "D1507"
+      ],
+      "description": "Ce que nous vous proposons ? Plus qu'une formation, un métier d'avenir !\nSous la supervision de votre tuteur, vous optimisez le rayon et la gestion des stocks. En collaboration avec l'équipe, vous perfectionnez vos techniques de vente et vous assurez la satisfaction des clients.\n\nAssure la logistique et la gestion des marchandises\nSuivi des opérations saisonnières / Valorisation de la présentation du rayon\nConseil et fidélisation des clients / Partage des offres promotionnelles\n\nVotre sommet chez U : des valeurs pour grandir ensemble\nVous avez envie de vous investir dans un métier passionnant et un emploi d'avenir. Nous vous aidons à vous épanouir au quotidien et à avancer dans votre projet professionnel.\nDes questions ? On vous dit tout sur le métier d'employé commercial suivez le lien -&gt; https://urlr.me/5PNxj\nChez U, tout commence avec vous\nVous, qui êtes.\n\nPrêt à prendre des initiatives pour vous épanouir dans votre environnement professionnel\nAdepte du travail d'équipe, c'est le collectif qui vous fait vibrer\nRigoureux, enthousiaste et attentif à la clientèle\n\nCe qui fait notre différence ? Notre approche de la formation autrement !\n\nUn apprentissage pratique pour vous former au plus près de votre futur métier !\nDes rencontres avec nos partenaires locaux.\n\nVous aider à vous réaliser et atteindre votre sommet, c'est ça, être Commerçants autrement.\nÇa vous tente et vous voulez atteindre votre sommet à nos côtés ? Postulez !\nTous nos postes sont ouverts aux personnes en situation de handicap.",
+      "target_diploma": null,
+      "desired_skills": [],
+      "to_be_acquired_skills": [],
+      "access_conditions": [],
+      "publication": {
+        "creation": "2026-12-07T21:16:12.720Z",
+        "expiration": "2027-02-07T21:16:12.720Z"
+      },
+      "opening_count": 1,
+      "status": "Active",
+      "to_applicant_questions": null
+    },
+    "is_delegated": false
+  },
+  {
+    "identifier": {
+      "id": "6b173d6f2cebe08e43e78bee",
+      "partner_label": "France Travail",
+      "partner_job_id": "217JHYX"
+    },
+    "lba_url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6b173d6f2cebe08e43e78bee/apprentissage-employé-polyvalent-de-restauration-h-f",
+    "workplace": {
+      "siret": "98913872200016",
+      "brand": null,
+      "legal_name": "LA FAMILLE \"LES CUVES\"",
+      "website": null,
+      "name": "LA FAMILLE \"LES CUVES\"",
+      "description": null,
+      "size": "Non diffusé",
+      "location": {
+        "address": "34470 Pérols",
+        "geopoint": {
+          "coordinates": [
+            3.95229,
+            43.567226
+          ],
+          "type": "Point"
+        }
+      },
+      "domain": {
+        "idcc": 1501,
+        "opco": "AKTO / Opco entreprises et salariés des services à forte intensité de main d'oeuvre",
+        "naf": {
+          "code": "56.10C",
+          "label": "Restauration de type rapide"
+        }
+      }
+    },
+    "apply": {
+      "url": "https://candidat.francetravail.fr/offres/recherche/detail/217JHYX",
+      "phone": null,
+      "recipient_id": null
+    },
+    "contract": {
+      "start": null,
+      "start_type": null,
+      "start_is_flexible": null,
+      "duration": 12,
+      "type": [
+        "Apprentissage"
+      ],
+      "remote": null
+    },
+    "offer": {
+      "title": "APPRENTISSAGE Employé polyvalent de restauration (H/F)",
+      "multicast": true,
+      "rome_codes": [
+        "G1603"
+      ],
+      "description": "Rejoignez La Famille, snack artisanal situé aux Cuves Gourmandes ! Nous misons sur le \"fait maison\" (pâtes, sauces fraîches, salades, desserts) et recherchons un(e) apprenti(e) motivé(e) pour intégrer notre équipe.\n\nVOS MISSIONS\nCuisine : Préparation et envoi des plats (snacking, pâtes, sandwichs, salades, desserts).\nService : Accueil chaleureux, service au comptoir et conseil client.\nGestion : Encaissement et tenue de la caisse.\nHygiène : Entretien du poste de travail et respect des normes.\n\nPROFIL RECHERCHÉ\nDynamique, souriant(e) et polyvalent(e).\nSens du contact client et esprit d'équipe.\nEnvie d'apprendre les métiers de la restauration artisanale.\n\nCONDITIONS\nRémunération : Selon % du SMIC (en fonction de l'âge).\nDébut : Dès que possible.\nContrat d'apprentissage d'un An",
+      "target_diploma": null,
+      "desired_skills": [],
+      "to_be_acquired_skills": [
+        "Types de sandwichs et produits snacking",
+        "Entretenir, nettoyer un espace, un lieu, un local",
+        "Préparer, assembler des plats simples"
+      ],
+      "access_conditions": [],
+      "publication": {
+        "creation": "2026-12-07T15:38:21.360Z",
+        "expiration": "2027-02-07T15:38:21.360Z"
+      },
+      "opening_count": 1,
+      "status": "Active",
+      "to_applicant_questions": null
+    },
+    "is_delegated": false
+  },
+  {
+    "identifier": {
+      "id": "6aee5d2bcc766074572b6846",
+      "partner_label": "Hellowork",
+      "partner_job_id": "bd2fd09a-7665-4e12-816a-e7a9309a8b92"
+    },
+    "lba_url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6aee5d2bcc766074572b6846/technicien-courant-fort-faible-en-alternance-h-f",
+    "workplace": {
+      "siret": "43390264000021",
+      "brand": null,
+      "legal_name": "HOLDING GALAXITY",
+      "website": null,
+      "name": "HOLDING GALAXITY",
+      "description": null,
+      "size": "10 à 19 salariés",
+      "location": {
+        "address": "34130 Saint-Aunès",
+        "geopoint": {
+          "coordinates": [
+            3.962108,
+            43.63586
+          ],
+          "type": "Point"
+        }
+      },
+      "domain": {
+        "idcc": 1486,
+        "opco": "ATLAS",
+        "naf": {
+          "code": "64.20Z",
+          "label": "Activités des sociétés holding"
+        }
+      }
+    },
+    "apply": {
+      "url": "https://r.holeest.com/redirect?jd_token=DKNKlu&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F85237540.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2B%7Bseo_domain%7D%26utm_content%3Dfluxbonnealternance%26utm_term%3D85237540",
+      "phone": null,
+      "recipient_id": null
+    },
+    "contract": {
+      "start": null,
+      "start_type": null,
+      "start_is_flexible": null,
+      "duration": null,
+      "type": [
+        "Apprentissage",
+        "Professionnalisation"
+      ],
+      "remote": "onsite"
+    },
+    "offer": {
+      "title": "Technicien Courant Fort - Faible en Alternance H/F",
+      "multicast": true,
+      "rome_codes": [
+        "I1312"
+      ],
+      "description": "Si nous devions choisir un mot pour définir l'expérience XEFI ce serait \"performance\".\n\n Performance d'entreprise, car depuis plus de 25 ans, XEFI affiche une croissance exponentielle et ambitionne de construire un réseau de 400 agences de proximité réparties dans 7 pays européens. Nous avons développé un modèle de franchise puissant qui a fait ses preuves en France et à l'étranger.\n\n Performance informatique, car nous maitrisons les plus hautes technologies du marché destinées aux TPE / PME.\n\n Performance sportive, à travers notre programme Santé Sport, chaque collaborateur a la possibilité de profiter d'un accompagnement personnalisé (sportif, nutrition et posture au travail) dans le but de maintenir un bon état de forme au quotidien ou pour atteindre ses objectifs sportifs.\n\n Performance professionnelle grâce à notre centre de formation et notre plateforme e-learning 24/7, nos collaborateurs ont la possibilité de développer leurs compétences professionnelles grâce à un accompagnement assisté par nos experts métier.\n\n Performance collective car c'est ensemble, au sein de nos équipes, que nous co-construisons tous les projets. Chaque collaborateur a une mission clé qui mène le groupe vers sa croissance. Chez XEFI, nous avons le culte du résultat mais nous travaillerons dans la bonne entente et la bienveillance. L'expérience collaborateur est une de nos priorités et nous vous préparons un accueil 5 étoiles.\n\nCe que nous allons vous apporter :\n\n Privilégiant le savoir-être au savoir-faire, le groupe XEFI est réputé pour son recrutement sans CV. Nous proposons des formations dès l'entrée en poste via notre centre de formation, la XEFI Academy, pour vous faire monter en compétences rapidement et sereinement.\n\n Chez XEFI, la valeur travail est essentielle et nous fonctionnons à la méritocratie. Vous êtes motivés et vous vous donnez les moyens de réussir ? Alors, vous évoluerez et construirez votre carrière chez nous !\n\n Le groupe XEFI est un groupe humain qui prend soin de ses collaborateurs à travers diverses actions mises en place au quotidien. Chez XEFI, la solidarité et l'esprit d'équipe sont de rigueur. Nous avons à coeur de proposer à nos collaborateurs des carrières dans laquelle ils pourront concilier vie professionnelle et vie personnelle.\n\n Les étapes du recrutement chez XEFI :\n\nChez XEFI, nous nous engageons à mettre en place un processus de recrutement clair et tenu et de vous faire une réponse entre chaque étape en 48h maximum. Les différentes étapes à valider avant de pousser la porte de votre nouveau job sont les suivantes :\n\n- Préqualification : appel téléphonique avec une personne de notre équipe recrutement\n\n- Entretien 1 avec votre futur manager\n\n- Entretien RH avec la personne traitant votre dossier de recrutement\n\nSi vous êtes retenus, votre interlocutrice vous transmettra une promesse d'embauche à laquelle vous devrez répondre en transmettant l'intégralité des pièces administratives demandées.\n\nVous serez ensuite officiellement un collaborateur XEFI \n\nMISSIONS:\n\nRattaché à la Direction, vous serez accompagné par un tuteur.  \n  \nVos missions seront les suivantes :  \n  \n- se former en courant fort (tertiaire), en courant faible (réseau courant faible, flectométrie)  \n- architecture de réseau WIFI  \n- mise en place et installation des infrastructures électricité / câblages\n\nPROFIL :\n\n\"Le savoir être avant le savoir-faire\", telle est notre devise chez XEFI.\n\nNous recherchons donc des personnes ayant un niveau baccalauréat :\n\n Curieuses\n\n Dynamiques\n\n Proactives\n\n Souriantes\n\nPermis B obligatoire.",
+      "target_diploma": {
+        "european": "5",
+        "label": "BTS, DEUST (Bac+2)"
+      },
+      "desired_skills": [],
+      "to_be_acquired_skills": [],
+      "access_conditions": [],
+      "publication": {
+        "creation": "2026-12-06T22:07:10.000Z",
+        "expiration": "2027-02-06T22:07:10.000Z"
       },
       "opening_count": 1,
       "status": "Active",
@@ -11387,7 +11524,7 @@
       "legal_name": "EMEIS",
       "website": null,
       "name": "EMEIS",
-      "description": "La Clinique La Lironde est un établissement de psychiatrie générale, situé en périphérie de Montpellier. Implanté au coeur d'un agréable parc arboré de 4 hectares, notre établissement offre à ses patients un accueil de qualité dans un environnement privilégié.\nNotre clinique psychiatrique assure le suivi psychiatrique et le traitement psychothérapeutique des maladies psychiques de l'adulte et dispose également d'un service d'hospitalisation dédié aux adolescents âgés de 12 à 18 ans.\nNotre équipe médicale expérimentée dans les différents secteurs de la pathologie mentale et des suivis thérapeutiques, collabore avec un réseau de soins, en vue d'une prise en charge globale du patient.",
+      "description": "La Clinique La Lironde est un établissement de psychiatrie générale, situé en périphérie de Montpellier. Implanté au coeur d'un agréable parc arboré de 4 hectares, notre établissement offre à ses patients un accueil de qualité dans un environnement privilégié.  \nNotre clinique psychiatrique assure le suivi psychiatrique et le traitement psychothérapeutique des maladies psychiques de l'adulte et dispose également d'un service d'hospitalisation dédié aux adolescents âgés de 12 à 18 ans.  \nNotre équipe médicale expérimentée dans les différents secteurs de la pathologie mentale et des suivis thérapeutiques, collabore avec un réseau de soins, en vue d'une prise en charge globale du patient.",
       "size": "10 000 salariés et plus",
       "location": {
         "address": "34980 Montferrier-sur-Lez",
@@ -11430,11 +11567,8 @@
       "rome_codes": [
         "I1203"
       ],
-      "description": "Agent.e de maintenance ou futur.e Agent.e de maintenance, et si c'était vous notre talent de demain ?\n\nVous aimez la polyvalence de votre métier et souhaitez contribuer au bien-être et confort de nos résidents/patients ? Vous êtes au bon endroit !\n\nQuel que soit votre parcours ou vos diplômes, nous avons une opportunité pour vous ! Nous accompagnons, grâce à la formation, les personnes désireuses d'apprendre un nouveau métier ou souhaitant entreprendre une reconversion professionnelle.\n\nAu sein d'emeis, nous recherchons avant tout des personnes engagées et enthousiastes pour rejoindre nos équipes et exercer à nos côtés une mission porteuse de sens !\n\nVos missions :\n\n- Veiller aux respect des normes de sécurité et au confort des personnes,\n- Tenir à jour le registre de sécurité et le carnet sanitaire,  \nMise en oeuvre des activités de prévention et sensibilisation du personnel au risque incendie,\n- Assurer le bon fonctionnement des équipements des installations concourant à la sécurité des personnes, des biens et de l'environnement,\n- Piloter et assurer le suivi des entretiens préventifs prévus avec les sociétés de maintenance et les visites des bureaux de contrôle,\n- Utiliser un logiciel GMAO dans le cadre des opérations de maintenance,\n- Faire chiffrer les travaux correctifs pour son établissement,\n- Assister le chargé d'affaires maintenance pour faire chiffrer les travaux d'investissement (visite avec entreprise, métrés...),\n- Organiser, suivre et réceptionner des travaux ou des levées de réserves auprès des prestataires externes et sociétés de maintenance,\n- Piloter l'entretien des espaces verts,\n- Gérer les commandes et les stocks des consommables et outillages nécessaire à la maintenance du bâtiment.\n- Assurer une bonne communication et un reporting auprès de sa Direction et du chargé d'affaire maintenance,\n- Piloter les consommations énergétiques en lien avec la Direction d'établissement et le chargé d'affaires maintenance.\n\nRejoindre emeis, c'est aussi trouver :\n\n- Le sens et l'utilité de vos missions au quotidien ;\n- Une équipe solidaire dans laquelle chacun compte ;\n- L'opportunité de contribuer à la santé et au bien-être des plus fragiles ;\n- La possibilité de développer vos compétences, diversifier vos connaissances et enrichir votre parcours à travers des formations personnalisées ;\n- Des possibilités d'évoluer dans votre métier.",
-      "target_diploma": {
-        "european": "3",
-        "label": "CAP, BEP (Infrabac)"
-      },
+      "description": "Agent.e de maintenance ou futur.e Agent.e de maintenance, et si c'était vous notre talent de demain ?\n\nVous aimez la polyvalence de votre métier et souhaitez contribuer au bien-être et confort de nos résidents/patients ? Vous êtes au bon endroit !\n\nQuel que soit votre parcours ou vos diplômes, nous avons une opportunité pour vous ! Nous accompagnons, grâce à la formation, les personnes désireuses d'apprendre un nouveau métier ou souhaitant entreprendre une reconversion professionnelle.\n\nAu sein d'emeis, nous recherchons avant tout des personnes engagées et enthousiastes pour rejoindre nos équipes et exercer à nos côtés une mission porteuse de sens !\n\nVos missions :\n\n- Veiller aux respect des normes de sécurité et au confort des personnes,\n- Tenir à jour le registre de sécurité et le carnet sanitaire,  \nMise en oeuvre des activités de prévention et sensibilisation du personnel au risque incendie,\n- Assurer le bon fonctionnement des équipements des installations concourant à la sécurité des personnes, des biens et de l'environnement,\n- Piloter et assurer le suivi des entretiens préventifs prévus avec les sociétés de maintenance et les visites des bureaux de contrôle,\n- Utiliser un logiciel GMAO dans le cadre des opérations de maintenance,\n- Faire chiffrer les travaux correctifs pour son établissement,\n- Assister le chargé d'affaires maintenance pour faire chiffrer les travaux d'investissement (visite avec entreprise, métrés...),\n- Organiser, suivre et réceptionner des travaux ou des levées de réserves auprès des prestataires externes et sociétés de maintenance,\n- Piloter l'entretien des espaces verts,\n- Gérer les commandes et les stocks des consommables et outillages nécessaire à la maintenance du bâtiment.\n- Assurer une bonne communication et un reporting auprès de sa Direction et du chargé d'affaire maintenance,\n- Piloter les consommations énergétiques en lien avec la Direction d'établissement et le chargé d'affaires maintenance.\n\nRejoindre emeis, c'est aussi trouver :\n\n- Le sens et l'utilité de vos missions au quotidien ;\n- Une équipe solidaire dans laquelle chacun compte ;\n- L'opportunité de contribuer à la santé et au bien-être des plus fragiles ;\n- La possibilité de développer vos compétences, diversifier vos connaissances et enrichir votre parcours à travers des formations personnalisées ;\n- Des possibilités d'évoluer dans votre métier.\n\nLa Clinique La Lironde est un établissement de psychiatrie générale, situé en périphérie de Montpellier. Implanté au coeur d'un agréable parc arboré de 4 hectares, notre établissement offre à ses patients un accueil de qualité dans un environnement privilégié.  \nNotre clinique psychiatrique assure le suivi psychiatrique et le traitement psychothérapeutique des maladies psychiques de l'adulte et dispose également d'un service d'hospitalisation dédié aux adolescents âgés de 12 à 18 ans.  \nNotre équipe médicale expérimentée dans les différents secteurs de la pathologie mentale et des suivis thérapeutiques, collabore avec un réseau de soins, en vue d'une prise en charge globale du patient.",
+      "target_diploma": null,
       "desired_skills": [
         "Vous êtes étudiant.e et vous préparez un diplôme dans le domaine de la maintenance ?  \nUne formation en alternance, un diplôme, et avec ceci... l'accès à un poste en CDI à la fin de votre formation !\n\nVos atouts pour réussir :\n\nSi vous êtes souriant.e, dynamique, avec un fort esprit d'équipe et que vous êtes également reconnu.e pour les compétences suivantes :\n\n- Votre polyvalence.\n- Votre conscience professionnelle.\n- Votre sens de l'organisation.\n- Votre capacité à vous adapter aux situations d'urgences liées au fonctionnement de l'établissement.\n\nVotre profil nous intéresse !\n\nPour aller plus loin :\n\n- Postulez dès maintenant !\n- Nous avons plus de 350 établissements répartis sur la France, il y en a forcément un près de chez vous !\n- Nous recrutons en alternance en contrat d'apprentissage ou de professionnalisation. Selon votre profil, et vos envies, nous vous proposons le parcours qui vous correspond.\n\nRejoindre emeis, c'est participer à une aventure pleine de défis au coeur de nos résidences et cliniques."
       ],
@@ -11683,7 +11817,7 @@
       "legal_name": "EMEIS",
       "website": null,
       "name": "EMEIS",
-      "description": "La Clinique La Lironde est un établissement de psychiatrie générale, situé en périphérie de Montpellier. Implanté au coeur d'un agréable parc arboré de 4 hectares, notre établissement offre à ses patients un accueil de qualité dans un environnement privilégié.\nNotre clinique psychiatrique assure le suivi psychiatrique et le traitement psychothérapeutique des maladies psychiques de l'adulte et dispose également d'un service d'hospitalisation dédié aux adolescents âgés de 12 à 18 ans.\nNotre équipe médicale expérimentée dans les différents secteurs de la pathologie mentale et des suivis thérapeutiques, collabore avec un réseau de soins, en vue d'une prise en charge globale du patient.",
+      "description": "La Clinique La Lironde est un établissement de psychiatrie générale, situé en périphérie de Montpellier. Implanté au coeur d'un agréable parc arboré de 4 hectares, notre établissement offre à ses patients un accueil de qualité dans un environnement privilégié.  \nNotre clinique psychiatrique assure le suivi psychiatrique et le traitement psychothérapeutique des maladies psychiques de l'adulte et dispose également d'un service d'hospitalisation dédié aux adolescents âgés de 12 à 18 ans.  \nNotre équipe médicale expérimentée dans les différents secteurs de la pathologie mentale et des suivis thérapeutiques, collabore avec un réseau de soins, en vue d'une prise en charge globale du patient.",
       "size": "10 000 salariés et plus",
       "location": {
         "address": "34980 Montferrier-sur-Lez",
@@ -11726,7 +11860,7 @@
       "rome_codes": [
         "G1609"
       ],
-      "description": "Nous mettons les petits plats dans les grands pour nos alternant.e.s en restauration !\n\nQui sommes-nous ?\n\nL'accompagnement et le soin personnalisés pour chaque personne fragilisée\n\nNous sommes 83 500 médecins, infirmier.ère.s, aides-soignant.e.s, auxiliaires de vie, rééducateur.trice.s, psychologues, cuisinier.ère.s, gouvernant.e.s, et métiers d'appui... engagé.e.s chaque jour auprès des plus fragiles :\n\n·       Au sein de nos maisons de retraite (EHPAD)\n\n·       Au sein de nos cliniques de soins médicaux et de réadaptation\n\n·       Au sein de nos cliniques de santé mentale\n\n·       Avec des services d'aide à domicile.\n\nNous proposons à chacune des personnes dont nous prenons soin un parcours sur-mesure, avec une réponse à chaque étape (de la prévention au traitement et jusqu'à la réadaptation).\n\nNous construisons avec et pour chacune d'elles un projet de soins personnalisé qui intègre tous ses besoins (médical, psychique, humain et social) car chaque résident.e, patient.e et bénéficiaire est unique.\n\nChez emeis, nous sommes forces de vie.\n\nVos missions, si vous les acceptez :\n\nVous participez à la qualité de la prestation de restauration pour nos patients et assurez leur sécurité alimentaire (contrôles de T°, traçabilité...).\n\nAu cours de votre alternance, vous pourrez être amené.e selon votre niveau de formation :\n\n- Apprendre et respecter les normes HACCP en cuisine,\n- Participer à la plonge et au nettoyage de la cuisine,\n- Participer à la fabrication des plats en tenant compte des régimes particuliers et des préconisations de l'équipe soignante,\n- Respecter les conditions de fabrication (traçabilité, températures et refroidissement),\n- Dresser les préparations en respectant les zones de fabrication,\n- Respecter les recettes mises à disposition par le.la chef.fe de cuisine,\n- Participerez à l'amélioration de la prestation de cuisine en collaboration avec l'équipe\n\nCe que vous aimerez chez nous :\n\n- Exercer des missions utiles, porteuses de sens et d'impact ;\n- Construire une carrière épanouissante et riche d'opportunités dans le secteur du soin ;\n- Travailler au sein d'une équipe solidaire dans laquelle chacun compte, apprend des autres et s'entraide ;\n- Être accompagné par un tuteur dédié, mais aussi bénéficier de l'expérience de toute une équipe ;\n- Rejoindre une communauté d'alternant.e.s qui, comme vous, s'investit dans un métier d'avenir.\n\nPlus qu'une alternance, c'est un parcours que nous vous proposons et nous serons là pour vous aider à le construire.",
+      "description": "Nous mettons les petits plats dans les grands pour nos alternant.e.s en restauration !\n\nQui sommes-nous ?\n\nL'accompagnement et le soin personnalisés pour chaque personne fragilisée\n\nNous sommes 83 500 médecins, infirmier.ère.s, aides-soignant.e.s, auxiliaires de vie, rééducateur.trice.s, psychologues, cuisinier.ère.s, gouvernant.e.s, et métiers d'appui... engagé.e.s chaque jour auprès des plus fragiles :\n\n·       Au sein de nos maisons de retraite (EHPAD)\n\n·       Au sein de nos cliniques de soins médicaux et de réadaptation\n\n·       Au sein de nos cliniques de santé mentale\n\n·       Avec des services d'aide à domicile.\n\nNous proposons à chacune des personnes dont nous prenons soin un parcours sur-mesure, avec une réponse à chaque étape (de la prévention au traitement et jusqu'à la réadaptation).\n\nNous construisons avec et pour chacune d'elles un projet de soins personnalisé qui intègre tous ses besoins (médical, psychique, humain et social) car chaque résident.e, patient.e et bénéficiaire est unique.\n\nChez emeis, nous sommes forces de vie.\n\nVos missions, si vous les acceptez :\n\nVous participez à la qualité de la prestation de restauration pour nos patients et assurez leur sécurité alimentaire (contrôles de T°, traçabilité...).\n\nAu cours de votre alternance, vous pourrez être amené.e selon votre niveau de formation :\n\n- Apprendre et respecter les normes HACCP en cuisine,\n- Participer à la plonge et au nettoyage de la cuisine,\n- Participer à la fabrication des plats en tenant compte des régimes particuliers et des préconisations de l'équipe soignante,\n- Respecter les conditions de fabrication (traçabilité, températures et refroidissement),\n- Dresser les préparations en respectant les zones de fabrication,\n- Respecter les recettes mises à disposition par le.la chef.fe de cuisine,\n- Participerez à l'amélioration de la prestation de cuisine en collaboration avec l'équipe\n\nCe que vous aimerez chez nous :\n\n- Exercer des missions utiles, porteuses de sens et d'impact ;\n- Construire une carrière épanouissante et riche d'opportunités dans le secteur du soin ;\n- Travailler au sein d'une équipe solidaire dans laquelle chacun compte, apprend des autres et s'entraide ;\n- Être accompagné par un tuteur dédié, mais aussi bénéficier de l'expérience de toute une équipe ;\n- Rejoindre une communauté d'alternant.e.s qui, comme vous, s'investit dans un métier d'avenir.\n\nPlus qu'une alternance, c'est un parcours que nous vous proposons et nous serons là pour vous aider à le construire.\n\nLa Clinique La Lironde est un établissement de psychiatrie générale, situé en périphérie de Montpellier. Implanté au coeur d'un agréable parc arboré de 4 hectares, notre établissement offre à ses patients un accueil de qualité dans un environnement privilégié.  \nNotre clinique psychiatrique assure le suivi psychiatrique et le traitement psychothérapeutique des maladies psychiques de l'adulte et dispose également d'un service d'hospitalisation dédié aux adolescents âgés de 12 à 18 ans.  \nNotre équipe médicale expérimentée dans les différents secteurs de la pathologie mentale et des suivis thérapeutiques, collabore avec un réseau de soins, en vue d'une prise en charge globale du patient.",
       "target_diploma": {
         "european": "5",
         "label": "BTS, DEUST (Bac+2)"
@@ -12495,82 +12629,6 @@
   },
   {
     "identifier": {
-      "id": "6a346e637f27726a049712a5",
-      "partner_label": "Hellowork",
-      "partner_job_id": "7d452343-18f0-44e1-b6d5-17505fa7cb85"
-    },
-    "lba_url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6a346e637f27726a049712a5/apprenti-employe-commercial-h-f",
-    "workplace": {
-      "siret": "78916932300019",
-      "brand": null,
-      "legal_name": "LES MOUSQUETAIRES",
-      "website": null,
-      "name": "LES MOUSQUETAIRES",
-      "description": "Le Groupement Les Mousquetaires, ce sont 7 enseignes de la grande distribution, 150 000 collaborateurs et plus de 3 000 chefs d'entreprise indépendants !\n\nNetto propose des références créées en marque propre et majoritairement fabriquées en France. Frais, bio, premium, snacking : nos clients peuvent faire un VRAI plein de courses toute l'année à prix imbattables.",
-      "size": "Non diffusé",
-      "location": {
-        "address": "34000 Montpellier",
-        "geopoint": {
-          "coordinates": [
-            3.87048,
-            43.610476
-          ],
-          "type": "Point"
-        }
-      },
-      "domain": {
-        "idcc": null,
-        "opco": "inconnu",
-        "naf": {
-          "code": "70.10Z",
-          "label": "Activités des sièges sociaux"
-        }
-      }
-    },
-    "apply": {
-      "url": "https://r.holeest.com/redirect?jd_token=HeCKDG&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F80278369.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Bdistribution%26utm_content%3Dfluxbonnealternance%26utm_term%3D80278369",
-      "phone": null,
-      "recipient_id": null
-    },
-    "contract": {
-      "start": null,
-      "start_type": null,
-      "start_is_flexible": null,
-      "duration": null,
-      "type": [
-        "Apprentissage",
-        "Professionnalisation"
-      ],
-      "remote": "onsite"
-    },
-    "offer": {
-      "title": "Apprenti Employe Commercial H/F",
-      "multicast": true,
-      "rome_codes": [
-        "D1507"
-      ],
-      "description": "Après une période d'intégration et de formation aux méthodes de notre magasin, vous serez chargé de la mise en rayon, du conseil de vos clients et de leur encaissement. Nous vous proposons un contrat d'apprentissage au sein de notre structure. Si vous avez une école qui vous propose un jour de formation par semaine et le reste en entreprise, alors n'hésitez pas à postuler pour nous rejoindre.",
-      "target_diploma": {
-        "european": "3",
-        "label": "CAP, BEP (Infrabac)"
-      },
-      "desired_skills": [
-        "Chez Netto, et pour le Groupement Les Mousquetaires, l'audace et l'envie d'entreprendre sont un véritable état d'esprit. Vous avez envie de vous investir et d'évoluer au sein d'une équipe de passionnés et qui saura reconnaître votre talent ? Grâce à vos qualités relationnelles et à votre sens de l'écoute, vous savez créer des liens de confiance et de proximité avec vos clients et vos coéquipiers au quotidien. Avec ou sans expérience de vente en grande distribution, vous avez le goût du contact client.\n\nNos parcours de développement des compétences vous aideront à évoluer rapidement.  \n Engagez-vous à nos côtés au sein d'une équipe humaine et conviviale !"
-      ],
-      "to_be_acquired_skills": [],
-      "access_conditions": [],
-      "publication": {
-        "creation": "2026-11-16T22:13:06.000Z",
-        "expiration": "2027-01-16T22:13:06.000Z"
-      },
-      "opening_count": 1,
-      "status": "Active",
-      "to_applicant_questions": null
-    },
-    "is_delegated": false
-  },
-  {
-    "identifier": {
       "id": "6af96f5b12a2ab770719585b",
       "partner_label": "Direct Emploi",
       "partner_job_id": "57057648"
@@ -13235,7 +13293,7 @@
       },
       "domain": {
         "idcc": null,
-        "opco": "inconnu",
+        "opco": "ATLAS",
         "naf": {
           "code": "78.10Z",
           "label": "Activités des agences de placement de main-d'œuvre"
@@ -13499,80 +13557,6 @@
       "publication": {
         "creation": "2026-11-06T22:15:04.000Z",
         "expiration": "2027-01-06T22:15:04.000Z"
-      },
-      "opening_count": 1,
-      "status": "Active",
-      "to_applicant_questions": null
-    },
-    "is_delegated": false
-  },
-  {
-    "identifier": {
-      "id": "6aee5d2bcc766074572b6846",
-      "partner_label": "Hellowork",
-      "partner_job_id": "bd2fd09a-7665-4e12-816a-e7a9309a8b92"
-    },
-    "lba_url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6aee5d2bcc766074572b6846/technicien-courant-fort-faible-en-alternance-h-f",
-    "workplace": {
-      "siret": "43390264000021",
-      "brand": null,
-      "legal_name": "HOLDING GALAXITY",
-      "website": null,
-      "name": "HOLDING GALAXITY",
-      "description": null,
-      "size": "10 à 19 salariés",
-      "location": {
-        "address": "34130 Saint-Aunès",
-        "geopoint": {
-          "coordinates": [
-            3.962108,
-            43.63586
-          ],
-          "type": "Point"
-        }
-      },
-      "domain": {
-        "idcc": 1486,
-        "opco": "ATLAS",
-        "naf": {
-          "code": "64.20Z",
-          "label": "Activités des sociétés holding"
-        }
-      }
-    },
-    "apply": {
-      "url": "https://r.holeest.com/redirect?jd_token=DKNKlu&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F85237540.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2B%7Bseo_domain%7D%26utm_content%3Dfluxbonnealternance%26utm_term%3D85237540",
-      "phone": null,
-      "recipient_id": null
-    },
-    "contract": {
-      "start": null,
-      "start_type": null,
-      "start_is_flexible": null,
-      "duration": null,
-      "type": [
-        "Apprentissage",
-        "Professionnalisation"
-      ],
-      "remote": "onsite"
-    },
-    "offer": {
-      "title": "Technicien Courant Fort - Faible en Alternance H/F",
-      "multicast": true,
-      "rome_codes": [
-        "I1312"
-      ],
-      "description": "Si nous devions choisir un mot pour définir l'expérience XEFI ce serait \"performance\".\n\n Performance d'entreprise, car depuis plus de 25 ans, XEFI affiche une croissance exponentielle et ambitionne de construire un réseau de 400 agences de proximité réparties dans 7 pays européens. Nous avons développé un modèle de franchise puissant qui a fait ses preuves en France et à l'étranger.\n\n Performance informatique, car nous maitrisons les plus hautes technologies du marché destinées aux TPE / PME.\n\n Performance sportive, à travers notre programme Santé Sport, chaque collaborateur a la possibilité de profiter d'un accompagnement personnalisé (sportif, nutrition et posture au travail) dans le but de maintenir un bon état de forme au quotidien ou pour atteindre ses objectifs sportifs.\n\n Performance professionnelle grâce à notre centre de formation et notre plateforme e-learning 24/7, nos collaborateurs ont la possibilité de développer leurs compétences professionnelles grâce à un accompagnement assisté par nos experts métier.\n\n Performance collective car c'est ensemble, au sein de nos équipes, que nous co-construisons tous les projets. Chaque collaborateur a une mission clé qui mène le groupe vers sa croissance. Chez XEFI, nous avons le culte du résultat mais nous travaillerons dans la bonne entente et la bienveillance. L'expérience collaborateur est une de nos priorités et nous vous préparons un accueil 5 étoiles.\n\nCe que nous allons vous apporter :\n\n Privilégiant le savoir-être au savoir-faire, le groupe XEFI est réputé pour son recrutement sans CV. Nous proposons des formations dès l'entrée en poste via notre centre de formation, la XEFI Academy, pour vous faire monter en compétences rapidement et sereinement.\n\n Chez XEFI, la valeur travail est essentielle et nous fonctionnons à la méritocratie. Vous êtes motivés et vous vous donnez les moyens de réussir ? Alors, vous évoluerez et construirez votre carrière chez nous !\n\n Le groupe XEFI est un groupe humain qui prend soin de ses collaborateurs à travers diverses actions mises en place au quotidien. Chez XEFI, la solidarité et l'esprit d'équipe sont de rigueur. Nous avons à coeur de proposer à nos collaborateurs des carrières dans laquelle ils pourront concilier vie professionnelle et vie personnelle.\n\n Les étapes du recrutement chez XEFI :\n\nChez XEFI, nous nous engageons à mettre en place un processus de recrutement clair et tenu et de vous faire une réponse entre chaque étape en 48h maximum. Les différentes étapes à valider avant de pousser la porte de votre nouveau job sont les suivantes :\n\n- Préqualification : appel téléphonique avec une personne de notre équipe recrutement\n\n- Entretien 1 avec votre futur manager\n\n- Entretien RH avec la personne traitant votre dossier de recrutement\n\nSi vous êtes retenus, votre interlocutrice vous transmettra une promesse d'embauche à laquelle vous devrez répondre en transmettant l'intégralité des pièces administratives demandées.\n\nVous serez ensuite officiellement un collaborateur XEFI \n\nMISSIONS:\n\nRattaché à la Direction, vous serez accompagné par un tuteur.  \n  \nVos missions seront les suivantes :  \n  \n- se former en courant fort (tertiaire), en courant faible (réseau courant faible, flectométrie)  \n- architecture de réseau WIFI  \n- mise en place et installation des infrastructures électricité / câblages\n\nPROFIL :\n\n\"Le savoir être avant le savoir-faire\", telle est notre devise chez XEFI.\n\nNous recherchons donc des personnes ayant un niveau baccalauréat :\n\n Curieuses\n\n Dynamiques\n\n Proactives\n\n Souriantes\n\nPermis B obligatoire.",
-      "target_diploma": {
-        "european": "5",
-        "label": "BTS, DEUST (Bac+2)"
-      },
-      "desired_skills": [],
-      "to_be_acquired_skills": [],
-      "access_conditions": [],
-      "publication": {
-        "creation": "2026-11-06T11:14:08.000Z",
-        "expiration": "2027-01-06T11:14:08.000Z"
       },
       "opening_count": 1,
       "status": "Active",
@@ -18201,76 +18185,6 @@
       "publication": {
         "creation": "2026-10-12T06:16:09.531Z",
         "expiration": "2026-12-11T06:16:09.531Z"
-      },
-      "opening_count": 1,
-      "status": "Active",
-      "to_applicant_questions": null
-    },
-    "is_delegated": false
-  },
-  {
-    "identifier": {
-      "id": "6ac9026db04137db7400de43",
-      "partner_label": "OPCO EP",
-      "partner_job_id": "6ac9026db04137db7400de43"
-    },
-    "lba_url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6ac9026db04137db7400de43/boucher-charcutier-bouchère-charcutière",
-    "workplace": {
-      "siret": "83199097300016",
-      "brand": null,
-      "legal_name": "MAISON RENAULT",
-      "website": null,
-      "name": "MAISON RENAULT",
-      "description": null,
-      "size": "6 à 9 salariés",
-      "location": {
-        "address": "34830 Jacou",
-        "geopoint": {
-          "coordinates": [
-            3.904118,
-            43.661719
-          ],
-          "type": "Point"
-        }
-      },
-      "domain": {
-        "idcc": 953,
-        "opco": "Opco entreprises de proximité",
-        "naf": {
-          "code": "56.21Z",
-          "label": "Services des traiteurs"
-        }
-      }
-    },
-    "apply": {
-      "url": "https://hub-alternance.opcoep.fr/jeune/je-cherche-un-emploi/offre-emploi/6ac9026d4bc5282510f66ab4",
-      "phone": null,
-      "recipient_id": "partners_6ac9026db04137db7400de43"
-    },
-    "contract": {
-      "start": "2026-10-12T00:00:00.000Z",
-      "start_type": null,
-      "start_is_flexible": null,
-      "duration": 24,
-      "type": [
-        "Apprentissage"
-      ],
-      "remote": null
-    },
-    "offer": {
-      "title": "Boucher-charcutier / Bouchère-charcutière",
-      "multicast": true,
-      "rome_codes": [
-        "D1109"
-      ],
-      "description": "Doté(e) d'un sens aigu du détail, cet artisan de la viande garantit des produits de qualité.\\nSélectionne et achète les carcasses de viande chez les grossistes ou les abattoirs\\nDécoupe, désosse et prépare les pièces de viande\\nPrésente et vend la viande en respectant les normes d'hygiène et de sécurité alimentaires\\nConseille les clients sur le choix des produits et leur préparation\\nPeut préparer des plats cuisinés ou des spécialités bouchères\\nGère les stocks et l'approvisionnement de son commerce",
-      "target_diploma": null,
-      "desired_skills": [],
-      "to_be_acquired_skills": [],
-      "access_conditions": [],
-      "publication": {
-        "creation": "2026-10-09T15:04:13.807Z",
-        "expiration": "2026-12-08T15:04:13.807Z"
       },
       "opening_count": 1,
       "status": "Active",
