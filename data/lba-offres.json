@@ -4703,119 +4703,6 @@
   },
   {
     "identifier": {
-      "id": "6accadc6f09ad73ee4629dba",
-      "partner_label": "offres_emploi_lba",
-      "partner_job_id": "6accadc6f09ad73ee4629dba"
-    },
-    "lba_url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6accadc6f09ad73ee4629dba/employé-polyvalent-en-bureau-de-tabac",
-    "workplace": {
-      "siret": "90295655600010",
-      "brand": null,
-      "legal_name": "SNC MONTAGNAC SERVICES",
-      "website": null,
-      "name": "SNC MONTAGNAC SERVICES",
-      "description": null,
-      "size": "1 ou 2 salariés",
-      "location": {
-        "address": "128 AVENUE PIERRE AZEMA 34530 MONTAGNAC",
-        "geopoint": {
-          "coordinates": [
-            3.489331,
-            43.475709
-          ],
-          "type": "Point"
-        }
-      },
-      "domain": {
-        "idcc": null,
-        "opco": "inconnu",
-        "naf": {
-          "code": "47.30Z",
-          "label": "Commerce de détail de carburants en magasin spécialisé"
-        }
-      }
-    },
-    "apply": {
-      "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6accadc6f09ad73ee4629dba/employé-polyvalent-en-bureau-de-tabac",
-      "phone": null,
-      "recipient_id": "partners_6accadc6f09ad73ee4629dba"
-    },
-    "contract": {
-      "start": "2026-10-12T09:52:06.431Z",
-      "start_type": "des_que_possible",
-      "start_is_flexible": false,
-      "duration": 36,
-      "type": [
-        "Apprentissage"
-      ],
-      "remote": null
-    },
-    "offer": {
-      "title": "Employé polyvalent en Bureau de Tabac",
-      "multicast": true,
-      "rome_codes": [
-        "D1507"
-      ],
-      "description": "L'Employé de rayon libre-service est en charge de la présentation, la mise en rayon des produits et la gestion de l'espace de vente dans un magasin. Approvisionne et organise les produits en rayon selon la politique du magasin Veille à la propreté et à l'ordre de son espace de travail pour garantir un environnement agréable Contrôle les dates de péremption, la signalétique des prix et retire les produits non conformes Renseigne et oriente les clients dans le magasin pour faciliter leurs achats Participe aux inventaires et à la gestion des stocks pour optimiser la disponibilité des produits Peut effectuer des opérations de caisse et contribuer à l'accueil des clients",
-      "target_diploma": {
-        "european": "3",
-        "label": "CAP, BEP (Infrabac)"
-      },
-      "desired_skills": [
-        "Faire preuve d'autonomie",
-        "Faire preuve de rigueur et de précision",
-        "Organiser son travail selon les priorités et les objectifs"
-      ],
-      "to_be_acquired_skills": [
-        "Production, Fabrication\tVérifier la température des réfrigérateurs, des chambres froides en réserve et en rayon",
-        "Maintenance, Réparation\tEntretenir, nettoyer un espace, un lieu, un local",
-        "Qualité\tContrôler l'état de conservation d'un produit périssable",
-        "Qualité\tContrôler la mise en rayon des articles",
-        "Qualité\tContrôler le balisage et l'étiquetage des produits en rayon",
-        "Qualité\tRetirer des produits non conformes",
-        "Gestion des stocks\tAgir rapidement en cas de rupture de stock",
-        "Gestion des stocks\tApprovisionner un rayon en respectant les rotations des produits",
-        "Gestion des stocks\tAssurer le suivi des stocks en temps réel",
-        "Gestion des stocks\tDéfinir des besoins en approvisionnement",
-        "Gestion des stocks\tOrganiser le stockage des denrées, en les triant par dates de péremption par exemple",
-        "Gestion des stocks\tRéaliser l'étiquetage de produits",
-        "Gestion des stocks\tRéaliser le réassort",
-        "Gestion des stocks\tRéceptionner des produits, des matières premières, vérifier la conformité d'une livraison",
-        "Gestion des stocks\tSurveiller les dates de péremption et retirer les produits obsolètes",
-        "Gestion des stocks\tTrier, ranger des produits, des matières premières",
-        "Gestion des stocks\tVérifier le réassort d'un rayon",
-        "Gestion administrative et comptable\tGérer une caisse",
-        "Gestion administrative et comptable\tProcéder à l'encaissement",
-        "Relation client\tAccueillir et conseiller les clients sur les produits du rayon",
-        "Relation client\tAccueillir, orienter et renseigner un client",
-        "Relation client\tInformer, renseigner une personne sur les articles en vente",
-        "Développement commercial\tGérer les retours de produits et les échanges avec les clients",
-        "Développement commercial\tOrganiser, aménager un espace de vente",
-        "Développement commercial\tPrésenter et valoriser un produit ou un service",
-        "Développement commercial\tRéaliser la mise en rayon",
-        "Organisation\tAssurer la propreté du rayon selon les normes sanitaires",
-        "Organisation\tEffectuer des tâches multiples et s'adapter aux changements rapides",
-        "Organisation\tRespecter les normes de sécurité et d'hygiène en vigueur"
-      ],
-      "access_conditions": [
-        "Cet emploi est accessible sans qualification particulière, mais un CAP Employé de commerce multi-spécialités serait un plus. Un certificat d'aptitude à la conduite en sécurité-CACES- peut être requis."
-      ],
-      "publication": {
-        "creation": "2026-10-12T09:52:06.431Z",
-        "expiration": "2026-12-12T00:00:00.000Z"
-      },
-      "opening_count": 1,
-      "status": "Active",
-      "to_applicant_questions": [
-        "Pourquoi souhaitez-vous rejoindre notre entreprise ?",
-        "Décrivez vos expériences passées (stage, job, bénévolat) en lien avec ce poste.",
-        "Pourquoi souhaitez-vous effectuer votre alternance dans ce secteur d'activité ?"
-      ]
-    },
-    "is_delegated": false
-  },
-  {
-    "identifier": {
       "id": "6aad7c4e280867a51a5edcde",
       "partner_label": "offres_emploi_lba",
       "partner_job_id": "6aad7c4e280867a51a5edcde"
@@ -5512,6 +5399,151 @@
         "Qu’aimeriez-vous apprendre à travers cette alternance ?",
         "Avez-vous déjà réalisé une expérience (stage, job, bénévolat) en lien avec ce poste ?"
       ]
+    },
+    "is_delegated": false
+  },
+  {
+    "identifier": {
+      "id": "6b1c83862520638729899798",
+      "partner_label": "France Travail",
+      "partner_job_id": "9708112"
+    },
+    "lba_url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6b1c83862520638729899798/info-u-technicien-technicienne-support-informatique-h-f",
+    "workplace": {
+      "siret": null,
+      "brand": null,
+      "legal_name": null,
+      "website": null,
+      "name": "Info U",
+      "description": null,
+      "size": null,
+      "location": {
+        "address": "34740 Vendargues",
+        "geopoint": {
+          "coordinates": [
+            3.963982,
+            43.658046
+          ],
+          "type": "Point"
+        }
+      },
+      "domain": {
+        "idcc": null,
+        "opco": null,
+        "naf": {
+          "code": "46.17A",
+          "label": "Centrales d'achat alimentaires"
+        }
+      }
+    },
+    "apply": {
+      "url": "https://offres.u-emploi.com/fr/annonce/4308745-alternance-technicien-support-it-fh-34740-vendargues?s_o=France+Travail&s_b=DigitalRecruiters",
+      "phone": null,
+      "recipient_id": null
+    },
+    "contract": {
+      "start": null,
+      "start_type": null,
+      "start_is_flexible": null,
+      "duration": 24,
+      "type": [
+        "Professionnalisation"
+      ],
+      "remote": null
+    },
+    "offer": {
+      "title": "Info U - Technicien / Technicienne support informatique (H/F)",
+      "multicast": true,
+      "rome_codes": [
+        "I1404"
+      ],
+      "description": "Chez U TECH, chaque talent compte, aussi nos offres d'emploi sont accessibles à toutes et à tous. Ensemble, cultivons la diversité, l'inclusion et la mixité.\nChez U TECH et INFO U, on est faits pour coopérer, et vous ?\nNous cherchons des collaborateurs authentiques fiers de la robustesse de leurs solutions. Ici, la tech se vit sans artifice, dans le culte de la donnée et l'agilité du collectif. Si vous croyez qu'un écosystème coopératif est le meilleur fonctionnement pour réussir, alors coopérons ensemble.\nIntégrez la DSI de la Coopérative U, acteur majeur de la grande distribution en France. Nos plus de 600 collaborateurs PEPS (Passionnés, Engagés, Professionnels, Sincères) sont les moteurs de notre performance : du développement informatique, en passant par la Data, la cybersécurité et le pilotage de projets.\nImaginez l'impact de vos compétences au service de 1900 magasins, 5 établissements et 28 entrepôts ! Et ce n'est pas tout : avec Info.U, nous assurons aussi l'assistance informatique de nos magasins, pour que rien ne freine leur performance.\nRejoignez INFO U !\nNotre équipe Support Encaissement et Réseau, composée de 25 techniciens support hotline, est chargée de répondre aux demandes d'aides de nos magasins U autour de toutes les problématiques liées à l'encaissement, logicielles ou matérielles et au réseau du point de vente.\nAfin d'assister au mieux nos points de vente, l'amplitude horaire du service est de 6h à 21h du lundi au dimanche. Le planning est tournant avec des horaires et jours de repos variables, un samedi sur deux est travaillé ainsi qu'une semaine démarrée à 6h le matin toutes les 11 semaines de travail. Concernant le dimanche, il est travaillé par roulement toutes les 6 à 8 semaines avec un effectif minimum présent sur site.\nLes jours fériés sont travaillés sur la base du volontariat.\nLe poste de technicien support IT est à pourvoir sur Vendargues.\nVos missions seront les suivantes :\n\nRéception et diagnostic N1 : Prendre en charge les appels des points de vente pour diagnostiquer les incidents sur le système d'encaissement (caisses figées, problèmes tactiles.), sur l'infrastructure réseau du point de vente (opérateur, interne, etc) et les équipements spécifiques (bornes Drive, terminaux mobiles).\nRésolution technique immédiate : Guider l'utilisateur dans les manipulations de premier niveau (reboot, vérification des connectiques, etc) et assurer le paramétrage applicatif, comme la création d'opérateurs et l'attribution des droits de caisse.\nGestion des incidents monétiques : Intervenir spécifiquement sur les automates de paiement, notamment les problématiques de rendu de monnaie sur les caisses automatiques.\nEscalade et pilotage prestataire : Identifier les pannes complexes nécessitant une intervention externe et assurer le suivi rigoureux de l'envoi des dossiers jusqu'à la résolution.\nDétection des urgences : Identifier les incidents majeurs ou récurrents pour alerter rapidement les niveaux supérieurs et limiter l'impact sur le chiffre d'affaires des magasins.\nGarantie de satisfaction : Maintenir un discours bienveillant et professionnel afin de rassurer les collaborateurs en magasin, souvent en situation de stress lors d'incidents majeurs.\nDocumentation et traçabilité : Rédiger des tickets d'incidents précis et lisibles pour permettre un suivi fluide par les collègues et les prestataires.\nAmélioration continue : Participer à la qualité de service globale en partageant vos retours d'expérience avec l'équipe pour optimiser les procédures de dépannage.\n\nCe poste est fait pour vous si.\n\nExpérience : Vous justifiez d'une première expérience réussie en support informatique (Hotline ou Helpdesk). Une connaissance de l'environnement métier de la grande distribution est un atout majeur.\nCompétences techniques : Vous maîtrisez les bases des systèmes et réseaux et savez manipuler des outils de gestion de tickets.\nSavoir-être et Résilience : Doté d'une grande empathie, vous savez garder votre calme et rassurer vos interlocuteurs, même face à des situations de stress ou d'interlocuteurs impatients.\nEsprit d'équipe : Fiable et ponctuel, vous appréciez l'entraide et savez solliciter de l'aide auprès de vos pairs lorsque la situation le nécessite.\nAdaptabilité : Vous êtes capable de basculer rapidement d'un sujet technique à un autre et faites preuve de rigueur rédactionnelle pour assurer la lisibilité de vos dossiers.\nFlexibilité horaire : Vous êtes prêt à vous investir sur des roulements de planning avec une amplitude horaire de 6h à 21h, un samedi sur deux ainsi que quelques dimanches et jours fériés.\n\nEt surtout si pour vous la coopération ça change tout, on est peut-être faits pour coopérer et grandir ensemble.\nComment postuler ?Les étapes de votre futur recrutement  \n\nLe premier pas : Envoyez votre CV et laissez-nous un petit mot.\nLa rencontre RH : Vous êtes toujours intéressé et disponible et le courant passe ? RDV pour un entretien RH avec Coline, chargée de recrutement.\nL'échange métier ...",
+      "target_diploma": null,
+      "desired_skills": [],
+      "to_be_acquired_skills": [],
+      "access_conditions": [],
+      "publication": {
+        "creation": "2026-12-11T21:16:23.819Z",
+        "expiration": "2027-02-11T21:16:23.819Z"
+      },
+      "opening_count": 1,
+      "status": "Active",
+      "to_applicant_questions": null
+    },
+    "is_delegated": false
+  },
+  {
+    "identifier": {
+      "id": "6b1c83862520638729899794",
+      "partner_label": "France Travail",
+      "partner_job_id": "217NPNV"
+    },
+    "lba_url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6b1c83862520638729899794/alternant-en-maintenance-des-bâtiments-h-f",
+    "workplace": {
+      "siret": "47080135800016",
+      "brand": null,
+      "legal_name": "CLINIQUE CLEMENTVILLE",
+      "website": null,
+      "name": "CLINIQUE CLEMENTVILLE",
+      "description": null,
+      "size": "250 à 499 salariés",
+      "location": {
+        "address": "34000 Montpellier",
+        "geopoint": {
+          "coordinates": [
+            3.87048,
+            43.610476
+          ],
+          "type": "Point"
+        }
+      },
+      "domain": {
+        "idcc": null,
+        "opco": "Opco Santé",
+        "naf": {
+          "code": "86.10Z",
+          "label": "Activités hospitalières"
+        }
+      }
+    },
+    "apply": {
+      "url": "https://candidat.francetravail.fr/offres/recherche/detail/217NPNV",
+      "phone": null,
+      "recipient_id": null
+    },
+    "contract": {
+      "start": null,
+      "start_type": null,
+      "start_is_flexible": null,
+      "duration": 12,
+      "type": [
+        "Apprentissage"
+      ],
+      "remote": null
+    },
+    "offer": {
+      "title": "Alternant en maintenance des bâtiments (H/F)",
+      "multicast": true,
+      "rome_codes": [
+        "I1203"
+      ],
+      "description": "Au sein du service technique, vous participerez aux missions suivantes :\n- Maintenance générale des bâtiments,\n- Relevé et suivi des travaux à effectuer inscrits sur le logiciel des pannes,\n- Assistance, conseil et formation des équipes, des utilisateurs, spécifiques au domaine d'activité,\n- Établissement / actualisation et mise en œuvre de procédures, protocoles, consignes, spécifiques à son domaine,\n- Maintenance / prévention des matériels, équipements, systèmes, dans son domaine,\n- Mise en conformité des installations, en application des normes et règlementations en vigueur,\n- Planification des activités / interventions internes/externes, spécifiques au domaine d'activité,\n- Tenue à jour des données / des fichiers relatifs au domaine d'activité,\n- Réalisation de divers travaux de remplacement d'appareillages électriques ( en fonction de l'habilitation), pose d'ampoules...,\n- Recensement / constat et analyse d'anomalies, de pannes, de dysfonctionnements des matériels, équipements, installations spécifiques au domaine d'activité,\n- Suivi des contrôles et des organismes agréés,\n- Veille spécifique à son domaine d'activité,\n- Manutention diverses.",
+      "target_diploma": null,
+      "desired_skills": [],
+      "to_be_acquired_skills": [
+        "Constater une panne sur une installation (éclairage, chauffage, sanitaires)",
+        "Contrôler la qualité des installations électriques",
+        "Entretenir l'installation sanitaire, de chauffage et de production d'eau chaude",
+        "Réparer ou remplacer les poignées, vitres, rails de portes ou de fenêtres"
+      ],
+      "access_conditions": [],
+      "publication": {
+        "creation": "2026-12-11T12:20:48.489Z",
+        "expiration": "2027-02-11T12:20:48.489Z"
+      },
+      "opening_count": 1,
+      "status": "Active",
+      "to_applicant_questions": null
     },
     "is_delegated": false
   },
@@ -6316,84 +6348,6 @@
   },
   {
     "identifier": {
-      "id": "6b0a0f78dfc2c41b753ed57d",
-      "partner_label": "France Travail",
-      "partner_job_id": "216YBDX"
-    },
-    "lba_url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6b0a0f78dfc2c41b753ed57d/alternant-en-maintenance-des-bâtiments-h-f",
-    "workplace": {
-      "siret": "47080135800016",
-      "brand": null,
-      "legal_name": "CLINIQUE CLEMENTVILLE",
-      "website": null,
-      "name": "CLINIQUE CLEMENTVILLE",
-      "description": null,
-      "size": "250 à 499 salariés",
-      "location": {
-        "address": "34000 Montpellier",
-        "geopoint": {
-          "coordinates": [
-            3.87048,
-            43.610476
-          ],
-          "type": "Point"
-        }
-      },
-      "domain": {
-        "idcc": null,
-        "opco": "Opco Santé",
-        "naf": {
-          "code": "86.10Z",
-          "label": "Activités hospitalières"
-        }
-      }
-    },
-    "apply": {
-      "url": "https://candidat.francetravail.fr/offres/recherche/detail/216YBDX",
-      "phone": null,
-      "recipient_id": null
-    },
-    "contract": {
-      "start": null,
-      "start_type": null,
-      "start_is_flexible": null,
-      "duration": 12,
-      "type": [
-        "Apprentissage"
-      ],
-      "remote": null
-    },
-    "offer": {
-      "title": "Alternant en maintenance des bâtiments (H/F)",
-      "multicast": true,
-      "rome_codes": [
-        "I1203"
-      ],
-      "description": "Au sein du service technique, vous participerez aux missions suivantes :\n- Maintenance générale des bâtiments,\n- Relevé et suivi des travaux à effectuer inscrits sur le logiciel des pannes,\n- Assistance, conseil et formation des équipes, des utilisateurs, spécifiques au domaine d'activité,\n- Établissement / actualisation et mise en œuvre de procédures, protocoles, consignes, spécifiques à son domaine,\n- Maintenance / prévention des matériels, équipements, systèmes, dans son domaine,\n- Mise en conformité des installations, en application des normes et règlementations en vigueur,\n- Planification des activités / interventions internes/externes, spécifiques au domaine d'activité,\n- Tenue à jour des données / des fichiers relatifs au domaine d'activité,\n- Réalisation de divers travaux de remplacement d'appareillages électriques ( en fonction de l'habilitation), pose d'ampoules...,\n- Recensement / constat et analyse d'anomalies, de pannes, de dysfonctionnements des matériels, équipements, installations spécifiques au domaine d'activité,\n- Suivi des contrôles et des organismes agréés,\n- Veille spécifique à son domaine d'activité,\n- Manutention diverses.",
-      "target_diploma": {
-        "european": "4",
-        "label": "Bac, Bac Pro, BP (Bac)"
-      },
-      "desired_skills": [],
-      "to_be_acquired_skills": [
-        "Constater une panne sur une installation (éclairage, chauffage, sanitaires)",
-        "Contrôler la qualité des installations électriques",
-        "Entretenir l'installation sanitaire, de chauffage et de production d'eau chaude",
-        "Réparer ou remplacer les poignées, vitres, rails de portes ou de fenêtres"
-      ],
-      "access_conditions": [],
-      "publication": {
-        "creation": "2026-11-27T09:11:54.592Z",
-        "expiration": "2027-01-27T09:11:54.592Z"
-      },
-      "opening_count": 1,
-      "status": "Active",
-      "to_applicant_questions": null
-    },
-    "is_delegated": false
-  },
-  {
-    "identifier": {
       "id": "6b08bdc901bbb0090c4b448d",
       "partner_label": "France Travail",
       "partner_job_id": "216WZSN"
@@ -7076,6 +7030,82 @@
   },
   {
     "identifier": {
+      "id": "6ae52575bfbdb64c1a6ae2c6",
+      "partner_label": "France Travail",
+      "partner_job_id": "215WGDL"
+    },
+    "lba_url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6ae52575bfbdb64c1a6ae2c6/apprenti-boulanger-h-f",
+    "workplace": {
+      "siret": "99251902500017",
+      "brand": "BOULANGERIE FEUILLETTE",
+      "legal_name": "BOULANGERIE -F- BALARUC LES BAINS",
+      "website": null,
+      "name": "BOULANGERIE -F- BALARUC LES BAINS",
+      "description": null,
+      "size": "Non diffusé",
+      "location": {
+        "address": "34540 Balaruc-les-Bains",
+        "geopoint": {
+          "coordinates": [
+            3.690774,
+            43.446804
+          ],
+          "type": "Point"
+        }
+      },
+      "domain": {
+        "idcc": null,
+        "opco": "AKTO / Opco entreprises et salariés des services à forte intensité de main d'oeuvre",
+        "naf": {
+          "code": "56.10C",
+          "label": "Restauration de type rapide"
+        }
+      }
+    },
+    "apply": {
+      "url": "https://candidat.francetravail.fr/offres/recherche/detail/215WGDL",
+      "phone": null,
+      "recipient_id": null
+    },
+    "contract": {
+      "start": null,
+      "start_type": null,
+      "start_is_flexible": null,
+      "duration": 24,
+      "type": [
+        "Apprentissage"
+      ],
+      "remote": null
+    },
+    "offer": {
+      "title": "Apprenti boulanger (H/F)",
+      "multicast": true,
+      "rome_codes": [
+        "D1102"
+      ],
+      "description": "CONTRAT D'APPRENTISSAGE\n\nRejoignez une équipe dynamique et passionnée chez « Feuillette », la célèbre enseigne de boulangerie pâtisserie. Depuis 10 ans, Feuillette se développe dans toute la France. Nous comptons plus de 100 magasins sur tout le territoire.\n\nNous recrutons 1 apprenti boulanger (H/F)\nVous souhaitez apprendre le métier de boulanger dans un environnement structuré, exigeant et bienveillant. Vous êtes motivé(e), curieux(se) et avez envie de progresser aux côtés de professionnels passionnés ? Rejoignez l'aventure Feuillette !\n\nAccompagné(e) par l'équipe boulangerie, vous participerez progressivement à :\nLa fabrication des produits de boulangerie dans le respect des fiches techniques.\nLe pétrissage, le façonnage et la cuisson des pains et viennoiseries.\nLe respect des règles d'hygiène et de sécurité alimentaire (HACCP).\nL'organisation et le nettoyage du laboratoire.\nLa coordination avec l'équipe de vente pour assurer la fraîcheur et la disponibilité des produits.\n\nIntégration :\nVous bénéficierez d'un parcours de formation et d'accompagnement adapté à votre diplôme et à votre niveau, en lien avec votre centre de formation.\nChez Feuillette, l'apprentissage est un véritable tremplin vers l'emploi : une embauche en CDI pourra être envisagée à l'issue de votre contrat, selon votre engagement.\n\nAvantages :\n-30 % de réduction sur les produits Feuillette (hors promotions)\n1 baguette offerte chaque jour travaillé\nIndemnité de blanchissage\n\nMerci de préciser votre motivation pour l'apprentissage du métier de boulanger par une lettre de motivation avec arguments",
+      "target_diploma": null,
+      "desired_skills": [],
+      "to_be_acquired_skills": [
+        "Caractéristiques des farines levure, additifs",
+        "Entretenir, nettoyer un espace, un lieu, un local",
+        "Entretenir un équipement, une machine, une installation",
+        "Bouler et effectuer la tourne ou le façonnage des pâtons",
+        "Cuire des pièces de viennoiserie"
+      ],
+      "access_conditions": [],
+      "publication": {
+        "creation": "2026-10-30T11:13:33.292Z",
+        "expiration": "2026-12-30T11:13:33.292Z"
+      },
+      "opening_count": 1,
+      "status": "Active",
+      "to_applicant_questions": null
+    },
+    "is_delegated": false
+  },
+  {
+    "identifier": {
       "id": "6ae52575bfbdb64c1a6ae2c4",
       "partner_label": "France Travail",
       "partner_job_id": "215WBLR"
@@ -7359,6 +7389,732 @@
       "publication": {
         "creation": "2026-10-21T19:22:13.389Z",
         "expiration": "2026-12-21T19:22:13.389Z"
+      },
+      "opening_count": 1,
+      "status": "Active",
+      "to_applicant_questions": null
+    },
+    "is_delegated": false
+  },
+  {
+    "identifier": {
+      "id": "6b1d06a0285fb2371c223ad7",
+      "partner_label": "Direct Emploi",
+      "partner_job_id": "57356524"
+    },
+    "lba_url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6b1d06a0285fb2371c223ad7/assistant-e-de-vie-aux-familles-en-alternance-h-f",
+    "workplace": {
+      "siret": "45105338300837",
+      "brand": null,
+      "legal_name": "VITALLIANCE",
+      "website": null,
+      "name": "VITALLIANCE",
+      "description": "<p>Vitalliance est un acteur majeur des services à la personne en France, spécialisé dans l’aide à domicile pour les personnes âgées et les personnes en situation de handicap.</p><p>Elle propose des prestations sur mesure 24h/24 et 7j/7, telles que l’aide au quotidien, l’habitat inclusif, la téléassistance, ainsi que des accompagnements pour le sport ou les loisirs. Il s'agit d'une société à mission, engagée dans la qualité humaine et sociétale de ses services</p>",
+      "size": "5 000 à 9 999 salariés",
+      "location": {
+        "address": "34200 Sète",
+        "geopoint": {
+          "coordinates": [
+            3.687298,
+            43.40682
+          ],
+          "type": "Point"
+        }
+      },
+      "domain": {
+        "idcc": 3127,
+        "opco": "Opco entreprises de proximité",
+        "naf": {
+          "code": "88.10A",
+          "label": "Aide à domicile"
+        }
+      }
+    },
+    "apply": {
+      "url": "https://www.directemploi.com/candidatOffre/57356524?utm_source=labonnealternance&utm_medium=referral&utm_campaign=La-bonne-alternance",
+      "phone": null,
+      "recipient_id": "partners_6b1d06a0285fb2371c223ad7"
+    },
+    "contract": {
+      "start": null,
+      "start_type": null,
+      "start_is_flexible": null,
+      "duration": null,
+      "type": [
+        "Apprentissage",
+        "Professionnalisation"
+      ],
+      "remote": null
+    },
+    "offer": {
+      "title": "Assistant(e) de vie aux familles en alternance H/F",
+      "multicast": true,
+      "rome_codes": [
+        "K1311"
+      ],
+      "description": "<p>À Propos de Nous<br />Rejoignez Vitalliance, le leader de l'aide à domicile en France ! Avec plus de 237 agences et 11000 collaborateurs.Vitalliance est une société à mission notre raison d’être est :<br />\"Prendre soin des personnes en perte d’autonomie et bâtir ensemble une société du mieux vivre à domicile accessible à tous.\"<br />Notre mot d’ordre : Savoir être là.</p><p>Missions<br />Vous souhaitez donner un nouveau sens à votre carrière ?</p><p>Votre mission, en tant qu’auxiliaire de vie (ADV) en contrat d’apprentissage ou professionnalisation, vous êtes un véritable partenaire de vie pour les personnes accompagnées. Concrètement, vous serez amené(e) à en binôme :</p><p>- Accompagner les personnes en situation de handicap ou âgées dans les actes de la vie quotidienne : lever, coucher, hygiène, mobilité, repas, courses, soutien moral...</p><p>- Adapter votre communication, votre rythme et vos gestes selon les besoins uniques de chaque bénéficiaire, dans le respect de sa dignité et de son intimité.</p><p>- Être attentif(ve) aux attentes de la personne et de ses proches, et contribuer à son bien-être et à son autonomie.</p><p>- Incarner au quotidien notre raison d’être : « Savoir être là », avec écoute, respect et bienveillance.</p><p>Profil recherché<br />Même sans expérience ni diplôme, nous vous accompagnons pas à pas dans votre reconversion vers un métier humain et porteur de sens.Nous recherchons des personnes capables de :</p><p>- Faire preuve d’empathie, de patience et de respect</p><p>- Être à l’écoute et savoir s’adapter aux situations imprévues</p><p>- Être fiable, ponctuel(le) et responsable</p><p>- Permis B + véhicule indispensable</p><p>Contrat et avantages<br />Ce que nous offrons : Chez Vitalliance, nous savons que prendre soin des autres commence par prendre soin de vous .</p><p>- Un contrat d’apprentissage ou professionnalisation : temps plein</p><p>- Une rémunération valorisante : salaire en fonction du smic 78 à 100 %</p><p>- Des déplacements indemnisés : remboursement intégral du titre de transport ou 0,40<br />€/km + temps de trajet payé (selon règles internes)</p><p>- Une mutuelle moderne, avantageuse et rapide, prise en charge à 50 %.</p><p>- Un service social dédié pour vous accompagner dans vos démarches personnelles<br />et professionnelles.</p><p>- Des événements réguliers pour rencontrer, échanger et créer du lien avec vos<br />collègues.</p><p>- De vraies perspectives d’évolution grâce à notre centre de formation interne. (ADV<br />Formateur, ADV Référent, ADV Contrôleur Qualité)</p><p>Rejoindre Vitalliance, c’est intégrer une équipe engagée, humaine et solidaire.<br />C’est donner du sens à votre métier, et participer à une aventure collective : construire une société plus inclusive et bienveillante.</p><p>Chez Vitalliance, nous reconnaissons les compétences des personnes en situation de handicap et leur donnons les moyens d'exprimer tous leurs talents.</p><p>Dans le cadre de notre processus de recrutement, un premier échange téléphonique peut être réalisé par un assistant virtuel. Cet échange nous permet de mieux comprendre votre profil avant un contact avec notre équipe, qui reste pleinement impliquée dans le suivi de votre candidature.</p>",
+      "target_diploma": null,
+      "desired_skills": [],
+      "to_be_acquired_skills": [],
+      "access_conditions": [],
+      "publication": {
+        "creation": "2026-12-12T08:32:32.378Z",
+        "expiration": "2027-01-11T08:30:01.000Z"
+      },
+      "opening_count": 1,
+      "status": "Active",
+      "to_applicant_questions": null
+    },
+    "is_delegated": false
+  },
+  {
+    "identifier": {
+      "id": "6b1d069e67cd10e2de917f12",
+      "partner_label": "Direct Emploi",
+      "partner_job_id": "57356522"
+    },
+    "lba_url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6b1d069e67cd10e2de917f12/auxiliaire-de-vie-en-alternance-h-f",
+    "workplace": {
+      "siret": "45105338300837",
+      "brand": null,
+      "legal_name": "VITALLIANCE",
+      "website": null,
+      "name": "VITALLIANCE",
+      "description": "<p>Vitalliance est un acteur majeur des services à la personne en France, spécialisé dans l’aide à domicile pour les personnes âgées et les personnes en situation de handicap.</p><p>Elle propose des prestations sur mesure 24h/24 et 7j/7, telles que l’aide au quotidien, l’habitat inclusif, la téléassistance, ainsi que des accompagnements pour le sport ou les loisirs. Il s'agit d'une société à mission, engagée dans la qualité humaine et sociétale de ses services</p>",
+      "size": "5 000 à 9 999 salariés",
+      "location": {
+        "address": "34540 Balaruc-le-Vieux",
+        "geopoint": {
+          "coordinates": [
+            3.689893,
+            43.466263
+          ],
+          "type": "Point"
+        }
+      },
+      "domain": {
+        "idcc": 3127,
+        "opco": "Opco entreprises de proximité",
+        "naf": {
+          "code": "88.10A",
+          "label": "Aide à domicile"
+        }
+      }
+    },
+    "apply": {
+      "url": "https://www.directemploi.com/candidatOffre/57356522?utm_source=labonnealternance&utm_medium=referral&utm_campaign=La-bonne-alternance",
+      "phone": null,
+      "recipient_id": "partners_6b1d069e67cd10e2de917f12"
+    },
+    "contract": {
+      "start": null,
+      "start_type": null,
+      "start_is_flexible": null,
+      "duration": null,
+      "type": [
+        "Apprentissage",
+        "Professionnalisation"
+      ],
+      "remote": null
+    },
+    "offer": {
+      "title": "Auxiliaire de vie en alternance H/F",
+      "multicast": true,
+      "rome_codes": [
+        "K1302"
+      ],
+      "description": "<p>À Propos de Nous<br />Rejoignez Vitalliance, le leader de l'aide à domicile en France ! Avec plus de 237 agences et 11000 collaborateurs.Vitalliance est une société à mission notre raison d’être est :<br />\"Prendre soin des personnes en perte d’autonomie et bâtir ensemble une société du mieux vivre à domicile accessible à tous.\"<br />Notre mot d’ordre : Savoir être là.</p><p>Missions<br />Vous souhaitez donner un nouveau sens à votre carrière ?</p><p>Votre mission, en tant qu’auxiliaire de vie (ADV) en contrat d’apprentissage ou professionnalisation, vous êtes un véritable partenaire de vie pour les personnes accompagnées. Concrètement, vous serez amené(e) à en binôme :</p><p>- Accompagner les personnes en situation de handicap ou âgées dans les actes de la vie quotidienne : lever, coucher, hygiène, mobilité, repas, courses, soutien moral...</p><p>- Adapter votre communication, votre rythme et vos gestes selon les besoins uniques de chaque bénéficiaire, dans le respect de sa dignité et de son intimité.</p><p>- Être attentif(ve) aux attentes de la personne et de ses proches, et contribuer à son bien-être et à son autonomie.</p><p>- Incarner au quotidien notre raison d’être : « Savoir être là », avec écoute, respect et bienveillance.</p><p>Profil recherché<br />Même sans expérience ni diplôme, nous vous accompagnons pas à pas dans votre reconversion vers un métier humain et porteur de sens.Nous recherchons des personnes capables de :</p><p>- Faire preuve d’empathie, de patience et de respect</p><p>- Être à l’écoute et savoir s’adapter aux situations imprévues</p><p>- Être fiable, ponctuel(le) et responsable</p><p>- Permis B + véhicule indispensable</p><p>Contrat et avantages<br />Ce que nous offrons : Chez Vitalliance, nous savons que prendre soin des autres commence par prendre soin de vous .</p><p>- Un contrat d’apprentissage ou professionnalisation : temps plein</p><p>- Une rémunération valorisante : salaire en fonction du smic 78 à 100 %</p><p>- Des déplacements indemnisés : remboursement intégral du titre de transport ou 0,40<br />€/km + temps de trajet payé (selon règles internes)</p><p>- Une mutuelle moderne, avantageuse et rapide, prise en charge à 50 %.</p><p>- Un service social dédié pour vous accompagner dans vos démarches personnelles<br />et professionnelles.</p><p>- Des événements réguliers pour rencontrer, échanger et créer du lien avec vos<br />collègues.</p><p>- De vraies perspectives d’évolution grâce à notre centre de formation interne. (ADV<br />Formateur, ADV Référent, ADV Contrôleur Qualité)</p><p>Rejoindre Vitalliance, c’est intégrer une équipe engagée, humaine et solidaire.<br />C’est donner du sens à votre métier, et participer à une aventure collective : construire une société plus inclusive et bienveillante.</p><p>Chez Vitalliance, nous reconnaissons les compétences des personnes en situation de handicap et leur donnons les moyens d'exprimer tous leurs talents.</p><p>Dans le cadre de notre processus de recrutement, un premier échange téléphonique peut être réalisé par un assistant virtuel. Cet échange nous permet de mieux comprendre votre profil avant un contact avec notre équipe, qui reste pleinement impliquée dans le suivi de votre candidature.</p>",
+      "target_diploma": null,
+      "desired_skills": [],
+      "to_be_acquired_skills": [],
+      "access_conditions": [],
+      "publication": {
+        "creation": "2026-12-12T08:32:30.176Z",
+        "expiration": "2027-01-11T08:30:01.000Z"
+      },
+      "opening_count": 1,
+      "status": "Active",
+      "to_applicant_questions": null
+    },
+    "is_delegated": false
+  },
+  {
+    "identifier": {
+      "id": "6b1d068367cd10e2de917f0e",
+      "partner_label": "Direct Emploi",
+      "partner_job_id": "57356486"
+    },
+    "lba_url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6b1d068367cd10e2de917f0e/auxiliaire-de-vie-h-f",
+    "workplace": {
+      "siret": "45105338300837",
+      "brand": null,
+      "legal_name": "VITALLIANCE",
+      "website": null,
+      "name": "VITALLIANCE",
+      "description": "<p>Vitalliance est un acteur majeur des services à la personne en France, spécialisé dans l’aide à domicile pour les personnes âgées et les personnes en situation de handicap.</p><p>Elle propose des prestations sur mesure 24h/24 et 7j/7, telles que l’aide au quotidien, l’habitat inclusif, la téléassistance, ainsi que des accompagnements pour le sport ou les loisirs. Il s'agit d'une société à mission, engagée dans la qualité humaine et sociétale de ses services</p>",
+      "size": "5 000 à 9 999 salariés",
+      "location": {
+        "address": "34130 Mauguio",
+        "geopoint": {
+          "coordinates": [
+            3.976877,
+            43.587984
+          ],
+          "type": "Point"
+        }
+      },
+      "domain": {
+        "idcc": 3127,
+        "opco": "Opco entreprises de proximité",
+        "naf": {
+          "code": "88.10A",
+          "label": "Aide à domicile"
+        }
+      }
+    },
+    "apply": {
+      "url": "https://www.directemploi.com/candidatOffre/57356486?utm_source=labonnealternance&utm_medium=referral&utm_campaign=La-bonne-alternance",
+      "phone": null,
+      "recipient_id": "partners_6b1d068367cd10e2de917f0e"
+    },
+    "contract": {
+      "start": null,
+      "start_type": null,
+      "start_is_flexible": null,
+      "duration": null,
+      "type": [
+        "Apprentissage",
+        "Professionnalisation"
+      ],
+      "remote": null
+    },
+    "offer": {
+      "title": "Auxiliaire de vie H/F",
+      "multicast": true,
+      "rome_codes": [
+        "K1302"
+      ],
+      "description": "<p>À Propos de Nous<br />Rejoignez Vitalliance, le leader de l'aide à domicile en France ! Avec plus de 180 agences et 10000 collaborateurs.Vitalliance est une société à mission notre raison d’être est :<br />\"Prendre soin des personnes en perte d’autonomie et bâtir ensemble une société du mieux vivre à domicile accessible à tous.\"<br />Notre mot d’ordre : Savoir être là.</p><p>Missions<br />Vous souhaitez donner un nouveau sens à votre carrière ?</p><p>Votre mission, en tant qu’auxiliaire de vie (ADV) en contrat d’apprentissage ou professionnalisation, vous êtes un véritable partenaire de vie pour les personnes accompagnées. Concrètement, vous serez amené(e) à en binôme :</p><p>- Accompagner les personnes en situation de handicap ou âgées dans les actes de la vie quotidienne : lever, coucher, hygiène, mobilité, repas, courses, soutien moral...</p><p>- Adapter votre communication, votre rythme et vos gestes selon les besoins uniques de chaque bénéficiaire, dans le respect de sa dignité et de son intimité.</p><p>- Être attentif(ve) aux attentes de la personne et de ses proches, et contribuer à son bien-être et à son autonomie.</p><p>- Incarner au quotidien notre raison d’être : « Savoir être là », avec écoute, respect et bienveillance.</p><p>Profil recherché<br />Même sans expérience ni diplôme, nous vous accompagnons pas à pas dans votre reconversion vers un métier humain et porteur de sens.Nous recherchons des personnes capables de :</p><p>- Faire preuve d’empathie, de patience et de respect</p><p>- Être à l’écoute et savoir s’adapter aux situations imprévues</p><p>- Être fiable, ponctuel(le) et responsable</p><p>Contrat et avantages<br />Ce que nous offrons : Chez Vitalliance, nous savons que prendre soin des autres commence par prendre soin de vous .</p><p>- Un contrat d’apprentissage ou professionnalisation : temps plein</p><p>- Une rémunération valorisante : salaire en fonction du smic 78 à 100 %</p><p>- Des déplacements indemnisés : remboursement intégral du titre de transport ou 0,40<br />€/km + temps de trajet payé</p><p>- Une mutuelle moderne, avantageuse et rapide, prise en charge à 50 %.</p><p>- Un service social dédié pour vous accompagner dans vos démarches personnelles<br />et professionnelles.</p><p>- Des événements réguliers pour rencontrer, échanger et créer du lien avec vos<br />collègues.</p><p>- De vraies perspectives d’évolution grâce à notre centre de formation interne. (ADV<br />Formateur, ADV Référent, ADV Contrôleur Qualité)</p>",
+      "target_diploma": null,
+      "desired_skills": [],
+      "to_be_acquired_skills": [],
+      "access_conditions": [],
+      "publication": {
+        "creation": "2026-12-12T08:32:03.796Z",
+        "expiration": "2027-01-11T08:30:01.000Z"
+      },
+      "opening_count": 1,
+      "status": "Active",
+      "to_applicant_questions": null
+    },
+    "is_delegated": false
+  },
+  {
+    "identifier": {
+      "id": "6b1d066b67cd10e2de917f09",
+      "partner_label": "Direct Emploi",
+      "partner_job_id": "57356383"
+    },
+    "lba_url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6b1d066b67cd10e2de917f09/auxiliaire-de-vie-h-f",
+    "workplace": {
+      "siret": "45105338300837",
+      "brand": null,
+      "legal_name": "VITALLIANCE",
+      "website": null,
+      "name": "VITALLIANCE",
+      "description": "<p>Vitalliance est un acteur majeur des services à la personne en France, spécialisé dans l’aide à domicile pour les personnes âgées et les personnes en situation de handicap.</p><p>Elle propose des prestations sur mesure 24h/24 et 7j/7, telles que l’aide au quotidien, l’habitat inclusif, la téléassistance, ainsi que des accompagnements pour le sport ou les loisirs. Il s'agit d'une société à mission, engagée dans la qualité humaine et sociétale de ses services</p>",
+      "size": "5 000 à 9 999 salariés",
+      "location": {
+        "address": "34000 Montpellier",
+        "geopoint": {
+          "coordinates": [
+            3.87048,
+            43.610476
+          ],
+          "type": "Point"
+        }
+      },
+      "domain": {
+        "idcc": 3127,
+        "opco": "Opco entreprises de proximité",
+        "naf": {
+          "code": "88.10A",
+          "label": "Aide à domicile"
+        }
+      }
+    },
+    "apply": {
+      "url": "https://www.directemploi.com/candidatOffre/57356383?utm_source=labonnealternance&utm_medium=referral&utm_campaign=La-bonne-alternance",
+      "phone": null,
+      "recipient_id": "partners_6b1d066b67cd10e2de917f09"
+    },
+    "contract": {
+      "start": null,
+      "start_type": null,
+      "start_is_flexible": null,
+      "duration": null,
+      "type": [
+        "Apprentissage",
+        "Professionnalisation"
+      ],
+      "remote": null
+    },
+    "offer": {
+      "title": "Auxiliaire de vie H/F",
+      "multicast": true,
+      "rome_codes": [
+        "K1302"
+      ],
+      "description": "<p>À Propos de Nous<br />Rejoignez Vitalliance, le leader de l'aide à domicile en France ! Avec plus de 180 agences et 10000 collaborateurs.Vitalliance est une société à mission notre raison d’être est :<br />\"Prendre soin des personnes en perte d’autonomie et bâtir ensemble une société du mieux vivre à domicile accessible à tous.\"<br />Notre mot d’ordre : Savoir être là.</p><p>Missions<br />Vous souhaitez donner un nouveau sens à votre carrière ?</p><p>Votre mission, en tant qu’auxiliaire de vie (ADV) en contrat d’apprentissage ou professionnalisation, vous êtes un véritable partenaire de vie pour les personnes accompagnées. Concrètement, vous serez amené(e) à en binôme :</p><p>- Accompagner les personnes en situation de handicap ou âgées dans les actes de la vie quotidienne : lever, coucher, hygiène, mobilité, repas, courses, soutien moral...</p><p>- Adapter votre communication, votre rythme et vos gestes selon les besoins uniques de chaque bénéficiaire, dans le respect de sa dignité et de son intimité.</p><p>- Être attentif(ve) aux attentes de la personne et de ses proches, et contribuer à son bien-être et à son autonomie.</p><p>- Incarner au quotidien notre raison d’être : « Savoir être là », avec écoute, respect et bienveillance.</p><p>Profil recherché<br />Même sans expérience ni diplôme, nous vous accompagnons pas à pas dans votre reconversion vers un métier humain et porteur de sens.Nous recherchons des personnes capables de :</p><p>- Faire preuve d’empathie, de patience et de respect</p><p>- Être à l’écoute et savoir s’adapter aux situations imprévues</p><p>- Être fiable, ponctuel(le) et responsable</p><p>Contrat et avantages<br />Ce que nous offrons : Chez Vitalliance, nous savons que prendre soin des autres commence par prendre soin de vous .</p><p>- Un contrat d’apprentissage ou professionnalisation : temps plein</p><p>- Une rémunération valorisante : salaire en fonction du smic 78 à 100 %</p><p>- Des déplacements indemnisés : remboursement intégral du titre de transport ou 0,40<br />€/km + temps de trajet payé</p><p>- Une mutuelle moderne, avantageuse et rapide, prise en charge à 50 %.</p><p>- Un service social dédié pour vous accompagner dans vos démarches personnelles<br />et professionnelles.</p><p>- Des événements réguliers pour rencontrer, échanger et créer du lien avec vos<br />collègues.</p><p>- De vraies perspectives d’évolution grâce à notre centre de formation interne. (ADV<br />Formateur, ADV Référent, ADV Contrôleur Qualité)</p>",
+      "target_diploma": null,
+      "desired_skills": [],
+      "to_be_acquired_skills": [],
+      "access_conditions": [],
+      "publication": {
+        "creation": "2026-12-12T08:31:39.595Z",
+        "expiration": "2027-01-11T08:30:01.000Z"
+      },
+      "opening_count": 1,
+      "status": "Active",
+      "to_applicant_questions": null
+    },
+    "is_delegated": false
+  },
+  {
+    "identifier": {
+      "id": "6b1d0667285fb2371c223abe",
+      "partner_label": "Direct Emploi",
+      "partner_job_id": "57356379"
+    },
+    "lba_url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6b1d0667285fb2371c223abe/auxiliaire-de-vie-h-f",
+    "workplace": {
+      "siret": "45105338300837",
+      "brand": null,
+      "legal_name": "VITALLIANCE",
+      "website": null,
+      "name": "VITALLIANCE",
+      "description": "<p>Vitalliance est un acteur majeur des services à la personne en France, spécialisé dans l’aide à domicile pour les personnes âgées et les personnes en situation de handicap.</p><p>Elle propose des prestations sur mesure 24h/24 et 7j/7, telles que l’aide au quotidien, l’habitat inclusif, la téléassistance, ainsi que des accompagnements pour le sport ou les loisirs. Il s'agit d'une société à mission, engagée dans la qualité humaine et sociétale de ses services</p>",
+      "size": "5 000 à 9 999 salariés",
+      "location": {
+        "address": "34000 Montpellier",
+        "geopoint": {
+          "coordinates": [
+            3.87048,
+            43.610476
+          ],
+          "type": "Point"
+        }
+      },
+      "domain": {
+        "idcc": 3127,
+        "opco": "Opco entreprises de proximité",
+        "naf": {
+          "code": "88.10A",
+          "label": "Aide à domicile"
+        }
+      }
+    },
+    "apply": {
+      "url": "https://www.directemploi.com/candidatOffre/57356379?utm_source=labonnealternance&utm_medium=referral&utm_campaign=La-bonne-alternance",
+      "phone": null,
+      "recipient_id": "partners_6b1d0667285fb2371c223abe"
+    },
+    "contract": {
+      "start": null,
+      "start_type": null,
+      "start_is_flexible": null,
+      "duration": null,
+      "type": [
+        "Apprentissage",
+        "Professionnalisation"
+      ],
+      "remote": null
+    },
+    "offer": {
+      "title": "Auxiliaire de vie H/F",
+      "multicast": true,
+      "rome_codes": [
+        "K1302"
+      ],
+      "description": "<p>À Propos de Nous<br />Rejoignez Vitalliance, le leader de l'aide à domicile en France ! Avec plus de 237 agences et 11000 collaborateurs.Vitalliance est une société à mission notre raison d’être est :<br />\"Prendre soin des personnes en perte d’autonomie et bâtir ensemble une société du mieux vivre à domicile accessible à tous.\"<br />Notre mot d’ordre : Savoir être là.</p><p>Missions<br />Vous souhaitez donner un nouveau sens à votre carrière ?</p><p>Votre mission, en tant qu’auxiliaire de vie (ADV) en contrat d’apprentissage ou professionnalisation, vous êtes un véritable partenaire de vie pour les personnes accompagnées. Concrètement, vous serez amené(e) à en binôme :</p><p>- Accompagner les personnes en situation de handicap ou âgées dans les actes de la vie quotidienne : lever, coucher, hygiène, mobilité, repas, courses, soutien moral...</p><p>- Adapter votre communication, votre rythme et vos gestes selon les besoins uniques de chaque bénéficiaire, dans le respect de sa dignité et de son intimité.</p><p>- Être attentif(ve) aux attentes de la personne et de ses proches, et contribuer à son bien-être et à son autonomie.</p><p>- Incarner au quotidien notre raison d’être : « Savoir être là », avec écoute, respect et bienveillance.</p><p>Profil recherché<br />Même sans expérience ni diplôme, nous vous accompagnons pas à pas dans votre reconversion vers un métier humain et porteur de sens.Nous recherchons des personnes capables de :<br />Faire preuve d’empathie, de patience et de respect<br />Être à l’écoute et savoir s’adapter aux situations imprévues<br />Être fiable, ponctuel(le) et responsable</p><p>Contrat et avantages<br />Ce que nous offrons : Chez Vitalliance, nous savons que prendre soin des autres commence par prendre soin de vous .</p><p>- Un contrat d’apprentissage ou professionnalisation : temps plein</p><p>- Une rémunération valorisante : salaire en fonction du smic 78 à 100 %</p><p>- Des déplacements indemnisés : remboursement intégral du titre de transport ou 0,40<br />€/km + temps de trajet payé (selon règles internes)</p><p>- Une mutuelle moderne, avantageuse et rapide, prise en charge à 50 %.</p><p>- Un service social dédié pour vous accompagner dans vos démarches personnelles<br />et professionnelles.</p><p>- Des événements réguliers pour rencontrer, échanger et créer du lien avec vos<br />collègues.</p><p>- De vraies perspectives d’évolution grâce à notre centre de formation interne. (ADV<br />Formateur, ADV Référent, ADV Contrôleur Qualité)</p><p>Rejoindre Vitalliance, c’est intégrer une équipe engagée, humaine et solidaire.<br />C’est donner du sens à votre métier, et participer à une aventure collective : construire une société plus inclusive et bienveillante.</p><p>Chez Vitalliance, nous reconnaissons les compétences des personnes en situation de handicap et leur donnons les moyens d'exprimer tous leurs talents.</p><p>Dans le cadre de notre processus de recrutement, un premier échange téléphonique peut être réalisé par un assistant virtuel. Cet échange nous permet de mieux comprendre votre profil avant un contact avec notre équipe, qui reste pleinement impliquée dans le suivi de votre candidature.</p>",
+      "target_diploma": null,
+      "desired_skills": [],
+      "to_be_acquired_skills": [],
+      "access_conditions": [],
+      "publication": {
+        "creation": "2026-12-12T08:31:35.181Z",
+        "expiration": "2027-01-11T08:30:01.000Z"
+      },
+      "opening_count": 1,
+      "status": "Active",
+      "to_applicant_questions": null
+    },
+    "is_delegated": false
+  },
+  {
+    "identifier": {
+      "id": "6b1c83862520638729899798",
+      "partner_label": "France Travail",
+      "partner_job_id": "9708112"
+    },
+    "lba_url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6b1c83862520638729899798/info-u-technicien-technicienne-support-informatique-h-f",
+    "workplace": {
+      "siret": null,
+      "brand": null,
+      "legal_name": null,
+      "website": null,
+      "name": "Info U",
+      "description": null,
+      "size": null,
+      "location": {
+        "address": "34740 Vendargues",
+        "geopoint": {
+          "coordinates": [
+            3.963982,
+            43.658046
+          ],
+          "type": "Point"
+        }
+      },
+      "domain": {
+        "idcc": null,
+        "opco": null,
+        "naf": {
+          "code": "46.17A",
+          "label": "Centrales d'achat alimentaires"
+        }
+      }
+    },
+    "apply": {
+      "url": "https://offres.u-emploi.com/fr/annonce/4308745-alternance-technicien-support-it-fh-34740-vendargues?s_o=France+Travail&s_b=DigitalRecruiters",
+      "phone": null,
+      "recipient_id": null
+    },
+    "contract": {
+      "start": null,
+      "start_type": null,
+      "start_is_flexible": null,
+      "duration": 24,
+      "type": [
+        "Professionnalisation"
+      ],
+      "remote": null
+    },
+    "offer": {
+      "title": "Info U - Technicien / Technicienne support informatique (H/F)",
+      "multicast": true,
+      "rome_codes": [
+        "I1404"
+      ],
+      "description": "Chez U TECH, chaque talent compte, aussi nos offres d'emploi sont accessibles à toutes et à tous. Ensemble, cultivons la diversité, l'inclusion et la mixité.\nChez U TECH et INFO U, on est faits pour coopérer, et vous ?\nNous cherchons des collaborateurs authentiques fiers de la robustesse de leurs solutions. Ici, la tech se vit sans artifice, dans le culte de la donnée et l'agilité du collectif. Si vous croyez qu'un écosystème coopératif est le meilleur fonctionnement pour réussir, alors coopérons ensemble.\nIntégrez la DSI de la Coopérative U, acteur majeur de la grande distribution en France. Nos plus de 600 collaborateurs PEPS (Passionnés, Engagés, Professionnels, Sincères) sont les moteurs de notre performance : du développement informatique, en passant par la Data, la cybersécurité et le pilotage de projets.\nImaginez l'impact de vos compétences au service de 1900 magasins, 5 établissements et 28 entrepôts ! Et ce n'est pas tout : avec Info.U, nous assurons aussi l'assistance informatique de nos magasins, pour que rien ne freine leur performance.\nRejoignez INFO U !\nNotre équipe Support Encaissement et Réseau, composée de 25 techniciens support hotline, est chargée de répondre aux demandes d'aides de nos magasins U autour de toutes les problématiques liées à l'encaissement, logicielles ou matérielles et au réseau du point de vente.\nAfin d'assister au mieux nos points de vente, l'amplitude horaire du service est de 6h à 21h du lundi au dimanche. Le planning est tournant avec des horaires et jours de repos variables, un samedi sur deux est travaillé ainsi qu'une semaine démarrée à 6h le matin toutes les 11 semaines de travail. Concernant le dimanche, il est travaillé par roulement toutes les 6 à 8 semaines avec un effectif minimum présent sur site.\nLes jours fériés sont travaillés sur la base du volontariat.\nLe poste de technicien support IT est à pourvoir sur Vendargues.\nVos missions seront les suivantes :\n\nRéception et diagnostic N1 : Prendre en charge les appels des points de vente pour diagnostiquer les incidents sur le système d'encaissement (caisses figées, problèmes tactiles.), sur l'infrastructure réseau du point de vente (opérateur, interne, etc) et les équipements spécifiques (bornes Drive, terminaux mobiles).\nRésolution technique immédiate : Guider l'utilisateur dans les manipulations de premier niveau (reboot, vérification des connectiques, etc) et assurer le paramétrage applicatif, comme la création d'opérateurs et l'attribution des droits de caisse.\nGestion des incidents monétiques : Intervenir spécifiquement sur les automates de paiement, notamment les problématiques de rendu de monnaie sur les caisses automatiques.\nEscalade et pilotage prestataire : Identifier les pannes complexes nécessitant une intervention externe et assurer le suivi rigoureux de l'envoi des dossiers jusqu'à la résolution.\nDétection des urgences : Identifier les incidents majeurs ou récurrents pour alerter rapidement les niveaux supérieurs et limiter l'impact sur le chiffre d'affaires des magasins.\nGarantie de satisfaction : Maintenir un discours bienveillant et professionnel afin de rassurer les collaborateurs en magasin, souvent en situation de stress lors d'incidents majeurs.\nDocumentation et traçabilité : Rédiger des tickets d'incidents précis et lisibles pour permettre un suivi fluide par les collègues et les prestataires.\nAmélioration continue : Participer à la qualité de service globale en partageant vos retours d'expérience avec l'équipe pour optimiser les procédures de dépannage.\n\nCe poste est fait pour vous si.\n\nExpérience : Vous justifiez d'une première expérience réussie en support informatique (Hotline ou Helpdesk). Une connaissance de l'environnement métier de la grande distribution est un atout majeur.\nCompétences techniques : Vous maîtrisez les bases des systèmes et réseaux et savez manipuler des outils de gestion de tickets.\nSavoir-être et Résilience : Doté d'une grande empathie, vous savez garder votre calme et rassurer vos interlocuteurs, même face à des situations de stress ou d'interlocuteurs impatients.\nEsprit d'équipe : Fiable et ponctuel, vous appréciez l'entraide et savez solliciter de l'aide auprès de vos pairs lorsque la situation le nécessite.\nAdaptabilité : Vous êtes capable de basculer rapidement d'un sujet technique à un autre et faites preuve de rigueur rédactionnelle pour assurer la lisibilité de vos dossiers.\nFlexibilité horaire : Vous êtes prêt à vous investir sur des roulements de planning avec une amplitude horaire de 6h à 21h, un samedi sur deux ainsi que quelques dimanches et jours fériés.\n\nEt surtout si pour vous la coopération ça change tout, on est peut-être faits pour coopérer et grandir ensemble.\nComment postuler ?Les étapes de votre futur recrutement  \n\nLe premier pas : Envoyez votre CV et laissez-nous un petit mot.\nLa rencontre RH : Vous êtes toujours intéressé et disponible et le courant passe ? RDV pour un entretien RH avec Coline, chargée de recrutement.\nL'échange métier ...",
+      "target_diploma": null,
+      "desired_skills": [],
+      "to_be_acquired_skills": [],
+      "access_conditions": [],
+      "publication": {
+        "creation": "2026-12-11T21:16:23.819Z",
+        "expiration": "2027-02-11T21:16:23.819Z"
+      },
+      "opening_count": 1,
+      "status": "Active",
+      "to_applicant_questions": null
+    },
+    "is_delegated": false
+  },
+  {
+    "identifier": {
+      "id": "6b1c8112252063872989954f",
+      "partner_label": "Hellowork",
+      "partner_job_id": "c6b246ee-9662-4d97-8fd8-d2f02f5fc321"
+    },
+    "lba_url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6b1c8112252063872989954f/stagiaire-rh-recrutement-h-f",
+    "workplace": {
+      "siret": "82775656000021",
+      "brand": null,
+      "legal_name": "VERSATEAM",
+      "website": null,
+      "name": "VERSATEAM",
+      "description": "Fondé en 1990, le Groupe TEAM INTERIM s'appuie sur une solide implantation locale et place la proximité ainsi que l'engagement au service de ses intérimaires et de ses clients au coeur de ses priorités. Sa principale force repose sur une véritable culture familiale, source de valeurs fortes qui animent chaque jour l'ensemble des équipes : confiance, proximité, fidélité et réactivité. Aujourd'hui, le Groupe TEAM INTERIM est implanté en région PACA, en Occitanie et au Luxembourg. Le Groupe s'organise autour de trois pôles principaux. Un département Travail Temporaire, composé d'agences pluridisciplinaires intervenant dans les secteurs du BTP, de l'industrie, du transport, de la logistique, du tertiaire, de l'environnement et de l'événementiel, ainsi que d'agences spécialisées dans le médical, l'insertion et les travaux en hauteur.",
+      "size": "10 à 19 salariés",
+      "location": {
+        "address": "34000 Montpellier",
+        "geopoint": {
+          "coordinates": [
+            3.87048,
+            43.610476
+          ],
+          "type": "Point"
+        }
+      },
+      "domain": {
+        "idcc": 1486,
+        "opco": "ATLAS",
+        "naf": {
+          "code": "64.20Z",
+          "label": "Activités des sociétés holding"
+        }
+      }
+    },
+    "apply": {
+      "url": "https://r.holeest.com/redirect?jd_token=MzwOTA&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F86431221.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2B%7Bseo_domain%7D%26utm_content%3Dfluxbonnealternance%26utm_term%3D86431221",
+      "phone": null,
+      "recipient_id": null
+    },
+    "contract": {
+      "start": null,
+      "start_type": null,
+      "start_is_flexible": null,
+      "duration": null,
+      "type": [
+        "Apprentissage",
+        "Professionnalisation"
+      ],
+      "remote": "onsite"
+    },
+    "offer": {
+      "title": "Stagiaire RH Recrutement H/F",
+      "multicast": true,
+      "rome_codes": [
+        "M1501"
+      ],
+      "description": "TEAM INTERIM MONTPELLIER recrute! STAGIAIRE Assistant(e) Ressources Humaines (H/F) Montpellier   \n  \nStage d'une durée maximale de 2 mois, à temps plein et en continu à partir de FÉVRIER 2027.  \n  \nDans le cadre de son activité, TEAM INTERIM MONTPELLIER, agence de travail temporaire, recherche un(e) stagiaire Assistant(e) RH et recrutement pour renforcer son équipe.  \n  \nEncadré(e) par l'équipe RH, vous participerez aux missions suivantes :  \n  \n- Accueil physique et téléphonique des candidats  \n- Aide au recrutement : tri des CV, pré-qualifications téléphoniques  \n- Gestion administrative du personnel (dossiers salariés, contrats, classement)  \n- Suivi des intérimaires et mise à jour de la base de données  \n- Participation aux tâches RH quotidiennes de l'agence  \n  \nConditions Stage non rémunéré Durée : 2 mois maximum  \n  \nDémarrage : FÉVRIER 2026  \n  \nMerci d'adresser votre CV et votre lettre de motivation à :    \n  \n?? Attention : il s'agit bien d'un STAGE et non d'une alternance.",
+      "target_diploma": {
+        "european": "5",
+        "label": "BTS, DEUST (Bac+2)"
+      },
+      "desired_skills": [
+        "Profil recherché Étudiant(e) en Ressources Humaines, Gestion ou équivalent (Bac +2 à Bac +5)  \n  \n- Intérêt pour le recrutement et les ressources humaines  \n- À l'aise avec les outils bureautiques  \n- Organisé(e), rigoureux(se) et doté(e) d'un bon relationnel  \n- Sens de la confidentialité et esprit d'équipe"
+      ],
+      "to_be_acquired_skills": [],
+      "access_conditions": [],
+      "publication": {
+        "creation": "2026-12-11T15:07:25.000Z",
+        "expiration": "2027-02-11T15:07:25.000Z"
+      },
+      "opening_count": 1,
+      "status": "Active",
+      "to_applicant_questions": null
+    },
+    "is_delegated": false
+  },
+  {
+    "identifier": {
+      "id": "6b1c81112520638729899511",
+      "partner_label": "Hellowork",
+      "partner_job_id": "599a67ca-645d-40b3-8c20-b94abc83914a"
+    },
+    "lba_url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6b1c81112520638729899511/responsable-de-secteur-en-alternance-h-f",
+    "workplace": {
+      "siret": "49324665600026",
+      "brand": null,
+      "legal_name": "O2 FRANCE",
+      "website": null,
+      "name": "O2 FRANCE",
+      "description": "O2, filiale principale du groupe OuiCare, est le leader des services à domicile en France. Avec plus de 500 agences partout en France, nous proposons nos expertises dans de multiples domaines : entretien de la maison (ménage, repassage, jardinage), garde d'enfants, accompagnement des personnes en perte d'autonomie.  \n  \nO2 porte une vision, être l'entreprise au monde qui porte le plus d'attention à ses salariés et à ses clients et des valeurs fortes : esprit d'équipe, attitude positive, respect, excellence. Cette vision et ces valeurs font notre identité. Nous sommes des milliers de collaborateurs déjà convaincus.",
+      "size": "20 à 49 salariés",
+      "location": {
+        "address": "34430 Saint-Jean-de-Védas",
+        "geopoint": {
+          "coordinates": [
+            3.832002,
+            43.574823
+          ],
+          "type": "Point"
+        }
+      },
+      "domain": {
+        "idcc": 3127,
+        "opco": "Opco entreprises de proximité",
+        "naf": {
+          "code": "88.10A",
+          "label": "Aide à domicile"
+        }
+      }
+    },
+    "apply": {
+      "url": "https://r.holeest.com/redirect?jd_token=MxB1Jz&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F86425219.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Bdistribution%26utm_content%3Dfluxbonnealternance%26utm_term%3D86425219",
+      "phone": null,
+      "recipient_id": null
+    },
+    "contract": {
+      "start": null,
+      "start_type": null,
+      "start_is_flexible": null,
+      "duration": 18,
+      "type": [
+        "Apprentissage",
+        "Professionnalisation"
+      ],
+      "remote": null
+    },
+    "offer": {
+      "title": "Responsable de Secteur en Alternance H/F",
+      "multicast": true,
+      "rome_codes": [
+        "K1408"
+      ],
+      "description": "O2 recrute un responsable de secteur en alternance pour son agence o2 Saint Jean de Vedas\n\nAprès un parcours d'intégration et de formation, réalisé au siège et en agence, vous rejoignez notre équipe en tant que Responsable de secteur en alternance.\n\nAccompagné(e) par votre Responsable d'agence et progressivement responsabilisé(e), vous participez au développement et à la gestion de votre secteur d'activité, avec pour objectif de développer la satisfaction de nos clients, la qualité de nos prestations et la performance de votre secteur.\n\nVos principales missions seront :",
+      "target_diploma": {
+        "european": "5",
+        "label": "BTS, DEUST (Bac+2)"
+      },
+      "desired_skills": [
+        "Garant du développement de votre secteur, vous aimez les défis et travailler en autonomie.\n\nVous êtes réactif et orienté résultats.\n\nLe permis B vous sera indispensable dans l'exercice de votre fonction.\n\nCe poste est fait pour vous ? Rejoignez O2, élue marque préférée des Français !"
+      ],
+      "to_be_acquired_skills": [],
+      "access_conditions": [],
+      "publication": {
+        "creation": "2026-12-11T13:45:28.000Z",
+        "expiration": "2027-02-11T13:45:28.000Z"
+      },
+      "opening_count": 1,
+      "status": "Active",
+      "to_applicant_questions": null
+    },
+    "is_delegated": false
+  },
+  {
+    "identifier": {
+      "id": "6b1c83862520638729899794",
+      "partner_label": "France Travail",
+      "partner_job_id": "217NPNV"
+    },
+    "lba_url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6b1c83862520638729899794/alternant-en-maintenance-des-bâtiments-h-f",
+    "workplace": {
+      "siret": "47080135800016",
+      "brand": null,
+      "legal_name": "CLINIQUE CLEMENTVILLE",
+      "website": null,
+      "name": "CLINIQUE CLEMENTVILLE",
+      "description": null,
+      "size": "250 à 499 salariés",
+      "location": {
+        "address": "34000 Montpellier",
+        "geopoint": {
+          "coordinates": [
+            3.87048,
+            43.610476
+          ],
+          "type": "Point"
+        }
+      },
+      "domain": {
+        "idcc": null,
+        "opco": "Opco Santé",
+        "naf": {
+          "code": "86.10Z",
+          "label": "Activités hospitalières"
+        }
+      }
+    },
+    "apply": {
+      "url": "https://candidat.francetravail.fr/offres/recherche/detail/217NPNV",
+      "phone": null,
+      "recipient_id": null
+    },
+    "contract": {
+      "start": null,
+      "start_type": null,
+      "start_is_flexible": null,
+      "duration": 12,
+      "type": [
+        "Apprentissage"
+      ],
+      "remote": null
+    },
+    "offer": {
+      "title": "Alternant en maintenance des bâtiments (H/F)",
+      "multicast": true,
+      "rome_codes": [
+        "I1203"
+      ],
+      "description": "Au sein du service technique, vous participerez aux missions suivantes :\n- Maintenance générale des bâtiments,\n- Relevé et suivi des travaux à effectuer inscrits sur le logiciel des pannes,\n- Assistance, conseil et formation des équipes, des utilisateurs, spécifiques au domaine d'activité,\n- Établissement / actualisation et mise en œuvre de procédures, protocoles, consignes, spécifiques à son domaine,\n- Maintenance / prévention des matériels, équipements, systèmes, dans son domaine,\n- Mise en conformité des installations, en application des normes et règlementations en vigueur,\n- Planification des activités / interventions internes/externes, spécifiques au domaine d'activité,\n- Tenue à jour des données / des fichiers relatifs au domaine d'activité,\n- Réalisation de divers travaux de remplacement d'appareillages électriques ( en fonction de l'habilitation), pose d'ampoules...,\n- Recensement / constat et analyse d'anomalies, de pannes, de dysfonctionnements des matériels, équipements, installations spécifiques au domaine d'activité,\n- Suivi des contrôles et des organismes agréés,\n- Veille spécifique à son domaine d'activité,\n- Manutention diverses.",
+      "target_diploma": null,
+      "desired_skills": [],
+      "to_be_acquired_skills": [
+        "Constater une panne sur une installation (éclairage, chauffage, sanitaires)",
+        "Contrôler la qualité des installations électriques",
+        "Entretenir l'installation sanitaire, de chauffage et de production d'eau chaude",
+        "Réparer ou remplacer les poignées, vitres, rails de portes ou de fenêtres"
+      ],
+      "access_conditions": [],
+      "publication": {
+        "creation": "2026-12-11T12:20:48.489Z",
+        "expiration": "2027-02-11T12:20:48.489Z"
+      },
+      "opening_count": 1,
+      "status": "Active",
+      "to_applicant_questions": null
+    },
+    "is_delegated": false
+  },
+  {
+    "identifier": {
+      "id": "6b1c810f25206387298994b5",
+      "partner_label": "Hellowork",
+      "partner_job_id": "91f5d550-fa8b-46d1-a507-3281501fefb0"
+    },
+    "lba_url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6b1c810f25206387298994b5/assistant-clientele-h-f",
+    "workplace": {
+      "siret": "58880146400045",
+      "brand": null,
+      "legal_name": "GROUPE PARTOUCHE",
+      "website": null,
+      "name": "GROUPE PARTOUCHE",
+      "description": "Le Groupe Partouche, leader des casinos en France, propose des expériences de divertissement variées : jeux de casino, hôtels, restaurants et spas. Avec un fort engagement envers l'innovation et la satisfaction client, nous incarnons l'excellence du divertissement et des loisirs en France.",
+      "size": "50 à 99 salariés",
+      "location": {
+        "address": "34280 La Grande-Motte",
+        "geopoint": {
+          "coordinates": [
+            4.074672,
+            43.56818
+          ],
+          "type": "Point"
+        }
+      },
+      "domain": {
+        "idcc": 9999,
+        "opco": "AFDAS",
+        "naf": {
+          "code": "70.10Z",
+          "label": "Activités des sièges sociaux"
+        }
+      }
+    },
+    "apply": {
+      "url": "https://r.holeest.com/redirect?jd_token=MungwC&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F86416218.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Bcommerce%26utm_content%3Dfluxbonnealternance%26utm_term%3D86416218",
+      "phone": null,
+      "recipient_id": null
+    },
+    "contract": {
+      "start": null,
+      "start_type": null,
+      "start_is_flexible": null,
+      "duration": null,
+      "type": [
+        "Apprentissage",
+        "Professionnalisation"
+      ],
+      "remote": null
+    },
+    "offer": {
+      "title": "Assistant Clientele H/F",
+      "multicast": true,
+      "rome_codes": [
+        "G1107"
+      ],
+      "description": "Le Pasino de La Grande-Motte est un lieu de divertissement situé au coeur de la Petite Camargue, dans la station balnéaire de La Grande-Motte, à environ 15 minutes de Montpellier.  \n Nous disposons du plus grand parc de machines à sous, de roulettes électroniques et de jeux traditionnels de la région, avec 214 machines à sous, 129 postes de jeux électroniques, 8 tables de jeux, un bar-restaurant et une salle de spectacle de 1 200 places.\n\nEnvie de rejoindre un univers dynamique et convivial ? Nous recherchons notre futur(e) alternant(e) en tant qu'Assistant clientèle (H/F) !\n\nDescription du poste\n\nSous la responsabilité des membres du Comité de Direction, vous contribuez à la qualité de l'expérience client au sein du casino. Vos principales missions sont :\n\n- Accueillir, renseigner et accompagner les clients en salle de jeux ;\n\n- Présenter les offres de jeux, les services et les animations de l'établissement ;\n\n- Promouvoir le programme de fidélité et accompagner les clients dans son utilisation ;\n\n- Participer aux animations, événements et opérations commerciales ;\n\n- Identifier les attentes des clients et faire remonter leurs remarques à la hiérarchie ;\n\n- Contribuer à la satisfaction et à la fidélisation de la clientèle ;\n\n- Participer à la prévention du jeu excessif et respecter les procédures internes et la réglementation des jeux.\n\nProfil / Compétences\n\n- Vous préparez une Licence ou un Master (Bac +3 à Bac +5) en relation client, commerce, marketing, tourisme, hôtellerie ou domaine équivalent ;\n\n- Excellent relationnel, sens de l'accueil, du service et aisance à aller vers les clients ;\n\n- Dynamisme, écoute, disponibilité et communication professionnelle ;\n\n- Rigueur, vigilance, adaptabilité et esprit d'équipe ;\n\n- Permis B et véhicule personnel indispensables.\n\nCadre du poste et rémunération\n\n- Contrat : alternance ;\n\n- Prise de poste : immédiate ;\n\n- Durée du travail : 35 heures par semaine ;\n\n- Horaires : travail de nuit, le week-end et les jours fériés à prévoir ;\n\n- Rémunération : selon le barème applicable à l'alternance ;\n\n- Avantage carte restaurant : 10 € ;\n\n- Lieu de travail : La Grande-Motte.\n\n___________________________________________________________________________________________________________\n\nLe Groupe Partouche s'engage pour l'égalité professionnelle entre les femmes et les hommes, la diversité et l'inclusion.\n\nNos postes sont ouverts à tous, sans distinction d'origine, d'identité de genre, d'apparence, d'âge, d'orientation sexuelle, de croyance ou de situation de handicap.",
+      "target_diploma": {
+        "european": "6",
+        "label": "Licence, BUT, Licence Pro (Bac+3)"
+      },
+      "desired_skills": [],
+      "to_be_acquired_skills": [],
+      "access_conditions": [],
+      "publication": {
+        "creation": "2026-12-11T10:49:23.000Z",
+        "expiration": "2027-02-11T10:49:23.000Z"
       },
       "opening_count": 1,
       "status": "Active",
@@ -8653,82 +9409,6 @@
       "publication": {
         "creation": "2026-12-04T14:56:37.475Z",
         "expiration": "2027-02-04T14:56:37.475Z"
-      },
-      "opening_count": 1,
-      "status": "Active",
-      "to_applicant_questions": null
-    },
-    "is_delegated": false
-  },
-  {
-    "identifier": {
-      "id": "6b1346b02cebe08e43e77fd5",
-      "partner_label": "Hellowork",
-      "partner_job_id": "3fb0666c-fcc2-47ac-8c67-d68701755b6b"
-    },
-    "lba_url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6b1346b02cebe08e43e77fd5/chargé-de-communication-en-alternance-h-f",
-    "workplace": {
-      "siret": "83492658600027",
-      "brand": null,
-      "legal_name": "ECG HOLDING SAS",
-      "website": null,
-      "name": "ECG HOLDING SAS",
-      "description": "Leader européen de l'hôtellerie de plein air (HPA), ECG (European Camping Group) propose une offre haut de gamme inégalée de campings 4/5* dans les destinations touristiques de premier plan.  \nLe Groupe structure son offre autour de ses marques tour-opérateur puissantes et renommées (Homair, Eurocamp et Roan). Il gère également des resorts de grande échelle en Espagne sous la marque Alannia.  \n  \nAvec plus de 5 000 collaborateurs en haute saison, ECG propose 450 destinations campings dans 13 pays à travers toute l'Europe, incluant plus de 110 campings gérés en direct et plus de 350 établissements partenaires.  \n  \nEuropean Camping Group est actif dans toutes les formes d'activité du secteur de l'HPA : location de mobile-homes ou d'emplacements nus, vente de mobile-homes résidentiels, plate-forme de distribution, centrale de référencement pour campings indépendants avec une même mission: Propose des vacances inoubliables pour tous !  \n  \nLa clientèle du groupe est majoritairement internationale",
-      "size": "0 salarié",
-      "location": {
-        "address": "34000 Montpellier",
-        "geopoint": {
-          "coordinates": [
-            3.87048,
-            43.610476
-          ],
-          "type": "Point"
-        }
-      },
-      "domain": {
-        "idcc": null,
-        "opco": "ATLAS",
-        "naf": {
-          "code": "64.20Z",
-          "label": "Activités des sociétés holding"
-        }
-      }
-    },
-    "apply": {
-      "url": "https://r.holeest.com/redirect?jd_token=KBNJjM&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F86178448.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Bcommunication%26utm_content%3Dfluxbonnealternance%26utm_term%3D86178448",
-      "phone": null,
-      "recipient_id": null
-    },
-    "contract": {
-      "start": null,
-      "start_type": null,
-      "start_is_flexible": null,
-      "duration": 24,
-      "type": [
-        "Apprentissage",
-        "Professionnalisation"
-      ],
-      "remote": null
-    },
-    "offer": {
-      "title": "Chargé de Communication en Alternance H/F",
-      "multicast": true,
-      "rome_codes": [
-        "E1112"
-      ],
-      "description": "ECG c'est le n°1 de l'emploi en Hôtellerie de plein air.\n\nPourquoi nous rejoindre ?\n\n- 5000 opportunités d'emploi par an,\n- des marques reconnues (Homair-Eurocamp, Marvilla Parks, Tohapi, Roan, ECGS,...),\n- + de 400 destinations dans les plus beaux campings-villages 4 et 5 étoiles d'Europe,\n- 3 millions de clients accueillis chaque année.\n\nECG, c'est une expérience professionnelle unique, évoluer dans un environnement multiculturel, à la mer, au bord d'un lac, à la montagne,... Il y a forcément un moyen de se retrouver ! Ton meilleur job, leurs meilleures vacances !\n\nRattaché(e) au pôle communication, tu auras pour mission principale de contribuer au rayonnement et au développement de la notoriété de la marque à travers le déploiement de ses divers projets de communication.\n\nTes missions:\n\nGestion de projet :\n\n- Aide au pilotage et au suivi opérationnel des différents projets de communication de la marque.\n- Coordination des actions avec les équipes en interne et avec les prestataires en externe.\n- Assurer une veille de la concurrence et des tendances du marché.\n- Création de contenus éditoriaux variés pour appuyer les actions de communication.\n- Création de brief à destination de notre équipe créative en interne (graphistes et motion designers).\n- Soutien ponctuel sur l'ensemble des missions classiques d'un service communication.\n\nProductions audiovisuelles :\n\n- Participation à l'organisation des divers projets de productions audiovisuelles : shootings campings, shootings hébergements, shootings lifestyle, tournages vidéos, visites virtuelles.\n- Veille concurrentielle et tendances du marché.\n- Réflexion sur les différents briefs créatifs à destination des photographes et vidéastes.\n\nRelation presse :\n\n- Participation à l'élaboration des dossiers de presse.\n- Suivi des visites presses et interviews.\n- Relecture des communiqués de presse.\n- Suivi de partenariats.\n\nLes conditions du poste : \nPoste à pourvoir en alternance sur notre siège de Montpellier\n\nDémarrage Janvier/Février",
-      "target_diploma": {
-        "european": "6",
-        "label": "Licence, BUT, Licence Pro (Bac+3)"
-      },
-      "desired_skills": [
-        "- Tu prépares un Bac +4/5 en communication\n- Tu as une première expérience réussie (stage, alternance ou projet personnel).\n- Tes qualités rédactionnelles sont irréprochables.\n- Tu as des capacités d'analyse et de synthèse.\n- Tu es rigoureux avec le sens du détail.\n- Tu es proactif et autonome tout en ayant l'esprit d'équipe.\n- Des notions sur les outils PAO est un plus, mais pas un prérequis.\n\nNous recherchons une vraie polyvalence pour passer d'un sujet à l'autre avec aisance, un bon sens de l'organisation, le tout avec une belle dose de créativité !"
-      ],
-      "to_be_acquired_skills": [],
-      "access_conditions": [],
-      "publication": {
-        "creation": "2026-12-04T11:05:25.000Z",
-        "expiration": "2027-02-04T11:05:25.000Z"
       },
       "opening_count": 1,
       "status": "Active",
@@ -10743,84 +11423,6 @@
       "publication": {
         "creation": "2026-11-27T11:24:58.886Z",
         "expiration": "2027-01-27T11:24:58.886Z"
-      },
-      "opening_count": 1,
-      "status": "Active",
-      "to_applicant_questions": null
-    },
-    "is_delegated": false
-  },
-  {
-    "identifier": {
-      "id": "6b0a0f78dfc2c41b753ed57d",
-      "partner_label": "France Travail",
-      "partner_job_id": "216YBDX"
-    },
-    "lba_url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6b0a0f78dfc2c41b753ed57d/alternant-en-maintenance-des-bâtiments-h-f",
-    "workplace": {
-      "siret": "47080135800016",
-      "brand": null,
-      "legal_name": "CLINIQUE CLEMENTVILLE",
-      "website": null,
-      "name": "CLINIQUE CLEMENTVILLE",
-      "description": null,
-      "size": "250 à 499 salariés",
-      "location": {
-        "address": "34000 Montpellier",
-        "geopoint": {
-          "coordinates": [
-            3.87048,
-            43.610476
-          ],
-          "type": "Point"
-        }
-      },
-      "domain": {
-        "idcc": null,
-        "opco": "Opco Santé",
-        "naf": {
-          "code": "86.10Z",
-          "label": "Activités hospitalières"
-        }
-      }
-    },
-    "apply": {
-      "url": "https://candidat.francetravail.fr/offres/recherche/detail/216YBDX",
-      "phone": null,
-      "recipient_id": null
-    },
-    "contract": {
-      "start": null,
-      "start_type": null,
-      "start_is_flexible": null,
-      "duration": 12,
-      "type": [
-        "Apprentissage"
-      ],
-      "remote": null
-    },
-    "offer": {
-      "title": "Alternant en maintenance des bâtiments (H/F)",
-      "multicast": true,
-      "rome_codes": [
-        "I1203"
-      ],
-      "description": "Au sein du service technique, vous participerez aux missions suivantes :\n- Maintenance générale des bâtiments,\n- Relevé et suivi des travaux à effectuer inscrits sur le logiciel des pannes,\n- Assistance, conseil et formation des équipes, des utilisateurs, spécifiques au domaine d'activité,\n- Établissement / actualisation et mise en œuvre de procédures, protocoles, consignes, spécifiques à son domaine,\n- Maintenance / prévention des matériels, équipements, systèmes, dans son domaine,\n- Mise en conformité des installations, en application des normes et règlementations en vigueur,\n- Planification des activités / interventions internes/externes, spécifiques au domaine d'activité,\n- Tenue à jour des données / des fichiers relatifs au domaine d'activité,\n- Réalisation de divers travaux de remplacement d'appareillages électriques ( en fonction de l'habilitation), pose d'ampoules...,\n- Recensement / constat et analyse d'anomalies, de pannes, de dysfonctionnements des matériels, équipements, installations spécifiques au domaine d'activité,\n- Suivi des contrôles et des organismes agréés,\n- Veille spécifique à son domaine d'activité,\n- Manutention diverses.",
-      "target_diploma": {
-        "european": "4",
-        "label": "Bac, Bac Pro, BP (Bac)"
-      },
-      "desired_skills": [],
-      "to_be_acquired_skills": [
-        "Constater une panne sur une installation (éclairage, chauffage, sanitaires)",
-        "Contrôler la qualité des installations électriques",
-        "Entretenir l'installation sanitaire, de chauffage et de production d'eau chaude",
-        "Réparer ou remplacer les poignées, vitres, rails de portes ou de fenêtres"
-      ],
-      "access_conditions": [],
-      "publication": {
-        "creation": "2026-11-27T09:11:54.592Z",
-        "expiration": "2027-01-27T09:11:54.592Z"
       },
       "opening_count": 1,
       "status": "Active",
@@ -14043,84 +14645,6 @@
   },
   {
     "identifier": {
-      "id": "6aed0b05cc766074572b5f6f",
-      "partner_label": "EDF",
-      "partner_job_id": "186374"
-    },
-    "lba_url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6aed0b05cc766074572b5f6f/alternance-chargé-e-de-communication-f-h",
-    "workplace": {
-      "siret": null,
-      "brand": null,
-      "legal_name": null,
-      "website": null,
-      "name": "EDF",
-      "description": null,
-      "size": null,
-      "location": {
-        "address": "Saint-marcel 34230 Saint-Pargoire",
-        "geopoint": {
-          "coordinates": [
-            3.526693,
-            43.541999
-          ],
-          "type": "Point"
-        }
-      },
-      "domain": {
-        "idcc": null,
-        "opco": null,
-        "naf": {
-          "code": "35.11Z",
-          "label": "Production d'électricité"
-        }
-      }
-    },
-    "apply": {
-      "url": "https://www.edf.fr/edf-recrute/offre/detail/FRA-REC-2026-28222?idOrigine=502",
-      "phone": null,
-      "recipient_id": null
-    },
-    "contract": {
-      "start": "2026-11-02T00:00:00.000Z",
-      "start_type": null,
-      "start_is_flexible": null,
-      "duration": null,
-      "type": [
-        "Apprentissage",
-        "Professionnalisation"
-      ],
-      "remote": null
-    },
-    "offer": {
-      "title": "Alternance - Chargé(e) de communication  F/H",
-      "multicast": true,
-      "rome_codes": [
-        "E1112"
-      ],
-      "description": "Dans un contexte de renouveau du nucléaire, de montée en puissance de l'activité et de forte dynamique des recrutements, rejoignez l'équipe communication de Framatome Saint-Marcel, au cœur des transformations industrielles et au service d'une énergie bas-carbone.\r\nCe stage constitue une opportunité unique de découvrir la communication d'un grand site industriel, d'être au contact du terrain et de contribuer à des projets concrets à fort impact auprès des salariés, des candidats et des parties prenantes.\r\nVos missions :\r\nParticiper au pilotage et au déploiement des actions de communication du site ;\r\nConcevoir et réaliser des supports de communication print, digitaux et audiovisuels ;\r\nRédiger des articles, actualités, interviews et publications pour les supports internes et externes ;\r\nRéaliser des reportages terrain auprès des équipes et des métiers du site ;\r\nContribuer à l'organisation d'événements internes et externes : visites de site, événements RH, journées thématiques, etc. ;\r\nParticiper aux actions de marque employeur et de valorisation des métiers industriels ;\r\nAccompagner les campagnes de recrutement à travers des actions de communication ciblées ;\r\nApporter votre créativité pour proposer de nouveaux formats de communication, notamment digitaux et vidéo.\n\nProfil recherché :\n\nVous êtes étudiant(e) et vous préparez une formation de Bac+3 à Bac+5 en communication et souhaitez acquérir une expérience concrète et opérationnelle au sein d'un grand site industriel.\r\nVous êtes reconnu(e) pour :\r\nVos excellentes qualités rédactionnelles et votre orthographe irréprochable ;\r\nVotre intérêt pour la communication et la création de contenus ;\r\nVotre curiosité pour l'univers industriel et les enjeux du nucléaire ;\r\nVotre capacité à aller à la rencontre des équipes sur le terrain ;\r\nVotre autonomie, votre créativité et votre sens de l'initiative ;\r\nVotre aisance relationnelle et votre goût du travail en équipe.\r\nUn niveau intermédiaire en anglais est apprécié.\r\n\r\nDémarrage souhaité dès que possible.",
-      "target_diploma": {
-        "european": "6",
-        "label": "Licence, BUT, Licence Pro (Bac+3)"
-      },
-      "desired_skills": [],
-      "to_be_acquired_skills": [
-        "Communication/presse/audiovisuel"
-      ],
-      "access_conditions": [
-        "Débutant"
-      ],
-      "publication": {
-        "creation": "2026-11-05T00:00:00.000Z",
-        "expiration": "2027-01-05T00:00:00.000Z"
-      },
-      "opening_count": 1,
-      "status": "Active",
-      "to_applicant_questions": null
-    },
-    "is_delegated": false
-  },
-  {
-    "identifier": {
       "id": "6aeafe1e73033f5541cf8712",
       "partner_label": "OPCO EP",
       "partner_job_id": "6aeafe1e73033f5541cf8712"
@@ -14392,6 +14916,82 @@
       "publication": {
         "creation": "2026-11-02T17:00:14.359Z",
         "expiration": "2027-01-01T17:00:14.359Z"
+      },
+      "opening_count": 1,
+      "status": "Active",
+      "to_applicant_questions": null
+    },
+    "is_delegated": false
+  },
+  {
+    "identifier": {
+      "id": "6ae52575bfbdb64c1a6ae2c6",
+      "partner_label": "France Travail",
+      "partner_job_id": "215WGDL"
+    },
+    "lba_url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6ae52575bfbdb64c1a6ae2c6/apprenti-boulanger-h-f",
+    "workplace": {
+      "siret": "99251902500017",
+      "brand": "BOULANGERIE FEUILLETTE",
+      "legal_name": "BOULANGERIE -F- BALARUC LES BAINS",
+      "website": null,
+      "name": "BOULANGERIE -F- BALARUC LES BAINS",
+      "description": null,
+      "size": "Non diffusé",
+      "location": {
+        "address": "34540 Balaruc-les-Bains",
+        "geopoint": {
+          "coordinates": [
+            3.690774,
+            43.446804
+          ],
+          "type": "Point"
+        }
+      },
+      "domain": {
+        "idcc": null,
+        "opco": "AKTO / Opco entreprises et salariés des services à forte intensité de main d'oeuvre",
+        "naf": {
+          "code": "56.10C",
+          "label": "Restauration de type rapide"
+        }
+      }
+    },
+    "apply": {
+      "url": "https://candidat.francetravail.fr/offres/recherche/detail/215WGDL",
+      "phone": null,
+      "recipient_id": null
+    },
+    "contract": {
+      "start": null,
+      "start_type": null,
+      "start_is_flexible": null,
+      "duration": 24,
+      "type": [
+        "Apprentissage"
+      ],
+      "remote": null
+    },
+    "offer": {
+      "title": "Apprenti boulanger (H/F)",
+      "multicast": true,
+      "rome_codes": [
+        "D1102"
+      ],
+      "description": "CONTRAT D'APPRENTISSAGE\n\nRejoignez une équipe dynamique et passionnée chez « Feuillette », la célèbre enseigne de boulangerie pâtisserie. Depuis 10 ans, Feuillette se développe dans toute la France. Nous comptons plus de 100 magasins sur tout le territoire.\n\nNous recrutons 1 apprenti boulanger (H/F)\nVous souhaitez apprendre le métier de boulanger dans un environnement structuré, exigeant et bienveillant. Vous êtes motivé(e), curieux(se) et avez envie de progresser aux côtés de professionnels passionnés ? Rejoignez l'aventure Feuillette !\n\nAccompagné(e) par l'équipe boulangerie, vous participerez progressivement à :\nLa fabrication des produits de boulangerie dans le respect des fiches techniques.\nLe pétrissage, le façonnage et la cuisson des pains et viennoiseries.\nLe respect des règles d'hygiène et de sécurité alimentaire (HACCP).\nL'organisation et le nettoyage du laboratoire.\nLa coordination avec l'équipe de vente pour assurer la fraîcheur et la disponibilité des produits.\n\nIntégration :\nVous bénéficierez d'un parcours de formation et d'accompagnement adapté à votre diplôme et à votre niveau, en lien avec votre centre de formation.\nChez Feuillette, l'apprentissage est un véritable tremplin vers l'emploi : une embauche en CDI pourra être envisagée à l'issue de votre contrat, selon votre engagement.\n\nAvantages :\n-30 % de réduction sur les produits Feuillette (hors promotions)\n1 baguette offerte chaque jour travaillé\nIndemnité de blanchissage\n\nMerci de préciser votre motivation pour l'apprentissage du métier de boulanger par une lettre de motivation avec arguments",
+      "target_diploma": null,
+      "desired_skills": [],
+      "to_be_acquired_skills": [
+        "Caractéristiques des farines levure, additifs",
+        "Entretenir, nettoyer un espace, un lieu, un local",
+        "Entretenir un équipement, une machine, une installation",
+        "Bouler et effectuer la tourne ou le façonnage des pâtons",
+        "Cuire des pièces de viennoiserie"
+      ],
+      "access_conditions": [],
+      "publication": {
+        "creation": "2026-10-30T11:13:33.292Z",
+        "expiration": "2026-12-30T11:13:33.292Z"
       },
       "opening_count": 1,
       "status": "Active",
@@ -14690,77 +15290,6 @@
   },
   {
     "identifier": {
-      "id": "6adc5f33149b034bd053a965",
-      "partner_label": "Direct Emploi",
-      "partner_job_id": "56814020"
-    },
-    "lba_url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6adc5f33149b034bd053a965/auxiliaire-de-vie-en-alternance-h-f",
-    "workplace": {
-      "siret": "45105338300837",
-      "brand": null,
-      "legal_name": "VITALLIANCE",
-      "website": null,
-      "name": "VITALLIANCE",
-      "description": "<p>Vitalliance est un acteur majeur des services à la personne en France, spécialisé dans l’aide à domicile pour les personnes âgées et les personnes en situation de handicap.</p><p>Elle propose des prestations sur mesure 24h/24 et 7j/7, telles que l’aide au quotidien, l’habitat inclusif, la téléassistance, ainsi que des accompagnements pour le sport ou les loisirs. Il s'agit d'une société à mission, engagée dans la qualité humaine et sociétale de ses services</p>",
-      "size": "5 000 à 9 999 salariés",
-      "location": {
-        "address": "34140 Loupian",
-        "geopoint": {
-          "coordinates": [
-            3.626491,
-            43.439678
-          ],
-          "type": "Point"
-        }
-      },
-      "domain": {
-        "idcc": 3127,
-        "opco": "Opco entreprises de proximité",
-        "naf": {
-          "code": "88.10A",
-          "label": "Aide à domicile"
-        }
-      }
-    },
-    "apply": {
-      "url": "https://www.directemploi.com/candidatOffre/56814020?utm_source=labonnealternance&utm_medium=referral&utm_campaign=La-bonne-alternance",
-      "phone": null,
-      "recipient_id": "partners_6adc5f33149b034bd053a965"
-    },
-    "contract": {
-      "start": null,
-      "start_type": null,
-      "start_is_flexible": null,
-      "duration": null,
-      "type": [
-        "Apprentissage",
-        "Professionnalisation"
-      ],
-      "remote": null
-    },
-    "offer": {
-      "title": "Auxiliaire de vie en alternance H/F",
-      "multicast": true,
-      "rome_codes": [
-        "K1302"
-      ],
-      "description": "<p>À Propos de Nous<br />Rejoignez Vitalliance, le leader de l'aide à domicile en France ! Avec plus de 237 agences et 11000 collaborateurs.Vitalliance est une société à mission notre raison d’être est :<br />\"Prendre soin des personnes en perte d’autonomie et bâtir ensemble une société du mieux vivre à domicile accessible à tous.\"<br />Notre mot d’ordre : Savoir être là.</p><p>Missions<br />Vous souhaitez donner un nouveau sens à votre carrière ?</p><p>Votre mission, en tant qu’auxiliaire de vie (ADV) en contrat d’apprentissage ou professionnalisation, vous êtes un véritable partenaire de vie pour les personnes accompagnées. Concrètement, vous serez amené(e) à en binôme :</p><p>- Accompagner les personnes en situation de handicap ou âgées dans les actes de la vie quotidienne : lever, coucher, hygiène, mobilité, repas, courses, soutien moral...</p><p>- Adapter votre communication, votre rythme et vos gestes selon les besoins uniques de chaque bénéficiaire, dans le respect de sa dignité et de son intimité.</p><p>- Être attentif(ve) aux attentes de la personne et de ses proches, et contribuer à son bien-être et à son autonomie.</p><p>- Incarner au quotidien notre raison d’être : « Savoir être là », avec écoute, respect et bienveillance.</p><p>Profil recherché<br />Même sans expérience ni diplôme, nous vous accompagnons pas à pas dans votre reconversion vers un métier humain et porteur de sens. Nous recherchons des personnes capables de :</p><p>- Faire preuve d’empathie, de patience et de respect</p><p>- Être à l’écoute et savoir s’adapter aux situations imprévues</p><p>- Être fiable, ponctuel(le) et responsable</p><p>Contrat et avantages<br />Ce que nous offrons : Chez Vitalliance, nous savons que prendre soin des autres commence par prendre soin de vous .</p><p>- Un contrat d’apprentissage ou professionnalisation : temps plein</p><p>- Une rémunération valorisante : salaire en fonction du smic 78 à 100 %</p><p>- Des déplacements indemnisés : remboursement intégral du titre de transport ou 0,40<br />€/km + temps de trajet payé (selon règles internes)</p><p>- Une mutuelle moderne, avantageuse et rapide, prise en charge à 50 %.</p><p>- Un service social dédié pour vous accompagner dans vos démarches personnelles<br />et professionnelles.</p><p>- Des événements réguliers pour rencontrer, échanger et créer du lien avec vos<br />collègues.</p><p>- De vraies perspectives d’évolution grâce à notre centre de formation interne. (ADV<br />Formateur, ADV Référent, ADV Contrôleur Qualité)</p><p>Rejoindre Vitalliance, c’est intégrer une équipe engagée, humaine et solidaire.<br />C’est donner du sens à votre métier, et participer à une aventure collective : construire une société plus inclusive et bienveillante.</p><p>Chez Vitalliance, nous reconnaissons les compétences des personnes en situation de handicap et leur donnons les moyens d'exprimer tous leurs talents.</p><p>Dans le cadre de notre processus de recrutement, un premier échange téléphonique peut être réalisé par un assistant virtuel. Cet échange nous permet de mieux comprendre votre profil avant un contact avec notre équipe, qui reste pleinement impliquée dans le suivi de votre candidature.</p>",
-      "target_diploma": null,
-      "desired_skills": [],
-      "to_be_acquired_skills": [],
-      "access_conditions": [],
-      "publication": {
-        "creation": "2026-10-24T07:36:02.972Z",
-        "expiration": "2026-12-14T08:30:02.000Z"
-      },
-      "opening_count": 1,
-      "status": "Active",
-      "to_applicant_questions": null
-    },
-    "is_delegated": false
-  },
-  {
-    "identifier": {
       "id": "6adc5f44149b034bd053a96c",
       "partner_label": "Direct Emploi",
       "partner_job_id": "56814066"
@@ -14958,6 +15487,77 @@
         "K1302"
       ],
       "description": "<p>À Propos de Nous<br />Rejoignez Vitalliance, le leader de l'aide à domicile en France ! Avec plus de 237 agences et 11000 collaborateurs.Vitalliance est une société à mission notre raison d’être est :<br />\"Prendre soin des personnes en perte d’autonomie et bâtir ensemble une société du mieux vivre à domicile accessible à tous.\"<br />Notre mot d’ordre : Savoir être là.</p><p>Missions<br />Vous souhaitez donner un nouveau sens à votre carrière ?</p><p>Votre mission, en tant qu’auxiliaire de vie (ADV) en contrat d’apprentissage ou professionnalisation, vous êtes un véritable partenaire de vie pour les personnes accompagnées. Concrètement, vous serez amené(e) à en binôme :</p><p>- Accompagner les personnes en situation de handicap ou âgées dans les actes de la vie quotidienne : lever, coucher, hygiène, mobilité, repas, courses, soutien moral...</p><p>- Adapter votre communication, votre rythme et vos gestes selon les besoins uniques de chaque bénéficiaire, dans le respect de sa dignité et de son intimité.</p><p>- Être attentif(ve) aux attentes de la personne et de ses proches, et contribuer à son bien-être et à son autonomie.</p><p>- Incarner au quotidien notre raison d’être : « Savoir être là », avec écoute, respect et bienveillance.</p><p>Profil recherché<br />Même sans expérience ni diplôme, nous vous accompagnons pas à pas dans votre reconversion vers un métier humain et porteur de sens.Nous recherchons des personnes capables de :</p><p>- Faire preuve d’empathie, de patience et de respect</p><p>- Être à l’écoute et savoir s’adapter aux situations imprévues</p><p>- Être fiable, ponctuel(le) et responsable</p><p>Contrat et avantages<br />Ce que nous offrons : Chez Vitalliance, nous savons que prendre soin des autres commence par prendre soin de vous .</p><p>- Un contrat d’apprentissage ou professionnalisation : temps plein</p><p>- Une rémunération valorisante : salaire en fonction du smic 78 à 100 %</p><p>- Des déplacements indemnisés : remboursement intégral du titre de transport ou 0,40<br />€/km + temps de trajet payé (selon règles internes)</p><p>- Une mutuelle moderne, avantageuse et rapide, prise en charge à 50 %.</p><p>- Un service social dédié pour vous accompagner dans vos démarches personnelles<br />et professionnelles.</p><p>- Des événements réguliers pour rencontrer, échanger et créer du lien avec vos<br />collègues.</p><p>- De vraies perspectives d’évolution grâce à notre centre de formation interne. (ADV<br />Formateur, ADV Référent, ADV Contrôleur Qualité)</p><p>Rejoindre Vitalliance, c’est intégrer une équipe engagée, humaine et solidaire.<br />C’est donner du sens à votre métier, et participer à une aventure collective : construire une société plus inclusive et bienveillante.</p><p>Chez Vitalliance, nous reconnaissons les compétences des personnes en situation de handicap et leur donnons les moyens d'exprimer tous leurs talents.</p><p>Dans le cadre de notre processus de recrutement, un premier échange téléphonique peut être réalisé par un assistant virtuel. Cet échange nous permet de mieux comprendre votre profil avant un contact avec notre équipe, qui reste pleinement impliquée dans le suivi de votre candidature.</p>",
+      "target_diploma": null,
+      "desired_skills": [],
+      "to_be_acquired_skills": [],
+      "access_conditions": [],
+      "publication": {
+        "creation": "2026-10-24T07:36:02.972Z",
+        "expiration": "2026-12-14T08:30:02.000Z"
+      },
+      "opening_count": 1,
+      "status": "Active",
+      "to_applicant_questions": null
+    },
+    "is_delegated": false
+  },
+  {
+    "identifier": {
+      "id": "6adc5f33149b034bd053a965",
+      "partner_label": "Direct Emploi",
+      "partner_job_id": "56814020"
+    },
+    "lba_url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6adc5f33149b034bd053a965/auxiliaire-de-vie-en-alternance-h-f",
+    "workplace": {
+      "siret": "45105338300837",
+      "brand": null,
+      "legal_name": "VITALLIANCE",
+      "website": null,
+      "name": "VITALLIANCE",
+      "description": "<p>Vitalliance est un acteur majeur des services à la personne en France, spécialisé dans l’aide à domicile pour les personnes âgées et les personnes en situation de handicap.</p><p>Elle propose des prestations sur mesure 24h/24 et 7j/7, telles que l’aide au quotidien, l’habitat inclusif, la téléassistance, ainsi que des accompagnements pour le sport ou les loisirs. Il s'agit d'une société à mission, engagée dans la qualité humaine et sociétale de ses services</p>",
+      "size": "5 000 à 9 999 salariés",
+      "location": {
+        "address": "34140 Loupian",
+        "geopoint": {
+          "coordinates": [
+            3.626491,
+            43.439678
+          ],
+          "type": "Point"
+        }
+      },
+      "domain": {
+        "idcc": 3127,
+        "opco": "Opco entreprises de proximité",
+        "naf": {
+          "code": "88.10A",
+          "label": "Aide à domicile"
+        }
+      }
+    },
+    "apply": {
+      "url": "https://www.directemploi.com/candidatOffre/56814020?utm_source=labonnealternance&utm_medium=referral&utm_campaign=La-bonne-alternance",
+      "phone": null,
+      "recipient_id": "partners_6adc5f33149b034bd053a965"
+    },
+    "contract": {
+      "start": null,
+      "start_type": null,
+      "start_is_flexible": null,
+      "duration": null,
+      "type": [
+        "Apprentissage",
+        "Professionnalisation"
+      ],
+      "remote": null
+    },
+    "offer": {
+      "title": "Auxiliaire de vie en alternance H/F",
+      "multicast": true,
+      "rome_codes": [
+        "K1302"
+      ],
+      "description": "<p>À Propos de Nous<br />Rejoignez Vitalliance, le leader de l'aide à domicile en France ! Avec plus de 237 agences et 11000 collaborateurs.Vitalliance est une société à mission notre raison d’être est :<br />\"Prendre soin des personnes en perte d’autonomie et bâtir ensemble une société du mieux vivre à domicile accessible à tous.\"<br />Notre mot d’ordre : Savoir être là.</p><p>Missions<br />Vous souhaitez donner un nouveau sens à votre carrière ?</p><p>Votre mission, en tant qu’auxiliaire de vie (ADV) en contrat d’apprentissage ou professionnalisation, vous êtes un véritable partenaire de vie pour les personnes accompagnées. Concrètement, vous serez amené(e) à en binôme :</p><p>- Accompagner les personnes en situation de handicap ou âgées dans les actes de la vie quotidienne : lever, coucher, hygiène, mobilité, repas, courses, soutien moral...</p><p>- Adapter votre communication, votre rythme et vos gestes selon les besoins uniques de chaque bénéficiaire, dans le respect de sa dignité et de son intimité.</p><p>- Être attentif(ve) aux attentes de la personne et de ses proches, et contribuer à son bien-être et à son autonomie.</p><p>- Incarner au quotidien notre raison d’être : « Savoir être là », avec écoute, respect et bienveillance.</p><p>Profil recherché<br />Même sans expérience ni diplôme, nous vous accompagnons pas à pas dans votre reconversion vers un métier humain et porteur de sens. Nous recherchons des personnes capables de :</p><p>- Faire preuve d’empathie, de patience et de respect</p><p>- Être à l’écoute et savoir s’adapter aux situations imprévues</p><p>- Être fiable, ponctuel(le) et responsable</p><p>Contrat et avantages<br />Ce que nous offrons : Chez Vitalliance, nous savons que prendre soin des autres commence par prendre soin de vous .</p><p>- Un contrat d’apprentissage ou professionnalisation : temps plein</p><p>- Une rémunération valorisante : salaire en fonction du smic 78 à 100 %</p><p>- Des déplacements indemnisés : remboursement intégral du titre de transport ou 0,40<br />€/km + temps de trajet payé (selon règles internes)</p><p>- Une mutuelle moderne, avantageuse et rapide, prise en charge à 50 %.</p><p>- Un service social dédié pour vous accompagner dans vos démarches personnelles<br />et professionnelles.</p><p>- Des événements réguliers pour rencontrer, échanger et créer du lien avec vos<br />collègues.</p><p>- De vraies perspectives d’évolution grâce à notre centre de formation interne. (ADV<br />Formateur, ADV Référent, ADV Contrôleur Qualité)</p><p>Rejoindre Vitalliance, c’est intégrer une équipe engagée, humaine et solidaire.<br />C’est donner du sens à votre métier, et participer à une aventure collective : construire une société plus inclusive et bienveillante.</p><p>Chez Vitalliance, nous reconnaissons les compétences des personnes en situation de handicap et leur donnons les moyens d'exprimer tous leurs talents.</p><p>Dans le cadre de notre processus de recrutement, un premier échange téléphonique peut être réalisé par un assistant virtuel. Cet échange nous permet de mieux comprendre votre profil avant un contact avec notre équipe, qui reste pleinement impliquée dans le suivi de votre candidature.</p>",
       "target_diploma": null,
       "desired_skills": [],
       "to_be_acquired_skills": [],
@@ -15260,148 +15860,6 @@
   },
   {
     "identifier": {
-      "id": "6ad64b82ca7fc418d3e3f63c",
-      "partner_label": "Direct Emploi",
-      "partner_job_id": "56756377"
-    },
-    "lba_url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6ad64b82ca7fc418d3e3f63c/auxiliaire-de-vie-en-alternance",
-    "workplace": {
-      "siret": "45105338300837",
-      "brand": null,
-      "legal_name": "VITALLIANCE",
-      "website": null,
-      "name": "VITALLIANCE",
-      "description": "<p>Vitalliance est un acteur majeur des services à la personne en France, spécialisé dans l’aide à domicile pour les personnes âgées et les personnes en situation de handicap.</p><p>Elle propose des prestations sur mesure 24h/24 et 7j/7, telles que l’aide au quotidien, l’habitat inclusif, la téléassistance, ainsi que des accompagnements pour le sport ou les loisirs. Il s'agit d'une société à mission, engagée dans la qualité humaine et sociétale de ses services</p>",
-      "size": "5 000 à 9 999 salariés",
-      "location": {
-        "address": "34160 Beaulieu",
-        "geopoint": {
-          "coordinates": [
-            4.02035,
-            43.726469
-          ],
-          "type": "Point"
-        }
-      },
-      "domain": {
-        "idcc": 3127,
-        "opco": "Opco entreprises de proximité",
-        "naf": {
-          "code": "88.10A",
-          "label": "Aide à domicile"
-        }
-      }
-    },
-    "apply": {
-      "url": "https://www.directemploi.com/candidatOffre/56756377?utm_source=labonnealternance&utm_medium=referral&utm_campaign=La-bonne-alternance",
-      "phone": null,
-      "recipient_id": "partners_6ad64b82ca7fc418d3e3f63c"
-    },
-    "contract": {
-      "start": null,
-      "start_type": null,
-      "start_is_flexible": null,
-      "duration": null,
-      "type": [
-        "Apprentissage",
-        "Professionnalisation"
-      ],
-      "remote": null
-    },
-    "offer": {
-      "title": "Auxiliaire de vie en alternance",
-      "multicast": true,
-      "rome_codes": [
-        "K1302"
-      ],
-      "description": "<p>À Propos de Nous<br />Rejoignez Vitalliance, le leader de l'aide à domicile en France ! Avec plus de 180 agences et 10000 collaborateurs.Vitalliance est une société à mission notre raison d’être est :<br />\"Prendre soin des personnes en perte d’autonomie et bâtir ensemble une société du mieux vivre à domicile accessible à tous.\"<br />Notre mot d’ordre : Savoir être là.</p><p>Missions<br />Vous souhaitez donner un nouveau sens à votre carrière ?</p><p>Votre mission, en tant qu’auxiliaire de vie (ADV) en contrat d’apprentissage ou professionnalisation, vous êtes un véritable partenaire de vie pour les personnes accompagnées. Concrètement, vous serez amené(e) à en binôme :</p><p>- Accompagner les personnes en situation de handicap ou âgées dans les actes de la vie quotidienne : lever, coucher, hygiène, mobilité, repas, courses, soutien moral...</p><p>- Adapter votre communication, votre rythme et vos gestes selon les besoins uniques de chaque bénéficiaire, dans le respect de sa dignité et de son intimité.</p><p>- Être attentif(ve) aux attentes de la personne et de ses proches, et contribuer à son bien-être et à son autonomie.</p><p>- Incarner au quotidien notre raison d’être : « Savoir être là », avec écoute, respect et bienveillance.</p><p>Profil recherché<br />Même sans expérience ni diplôme, nous vous accompagnons pas à pas dans votre reconversion vers un métier humain et porteur de sens.Nous recherchons des personnes capables de :</p><p>- Faire preuve d’empathie, de patience et de respect</p><p>- Être à l’écoute et savoir s’adapter aux situations imprévues</p><p>- Être fiable, ponctuel(le) et responsable</p><p>Contrat et avantages<br />Ce que nous offrons : Chez Vitalliance, nous savons que prendre soin des autres commence par prendre soin de vous .</p><p>- Un contrat d’apprentissage ou professionnalisation : temps plein</p><p>- Une rémunération valorisante : salaire en fonction du smic 78 à 100 %</p><p>- Des déplacements indemnisés : remboursement intégral du titre de transport ou 0,40<br />€/km + temps de trajet payé</p><p>- Une mutuelle moderne, avantageuse et rapide, prise en charge à 50 %.</p><p>- Un service social dédié pour vous accompagner dans vos démarches personnelles<br />et professionnelles.</p><p>- Des événements réguliers pour rencontrer, échanger et créer du lien avec vos<br />collègues.</p><p>- De vraies perspectives d’évolution grâce à notre centre de formation interne. (ADV<br />Formateur, ADV Référent, ADV Contrôleur Qualité)</p>",
-      "target_diploma": null,
-      "desired_skills": [],
-      "to_be_acquired_skills": [],
-      "access_conditions": [],
-      "publication": {
-        "creation": "2026-10-19T16:56:17.527Z",
-        "expiration": "2026-12-12T08:30:01.000Z"
-      },
-      "opening_count": 1,
-      "status": "Active",
-      "to_applicant_questions": null
-    },
-    "is_delegated": false
-  },
-  {
-    "identifier": {
-      "id": "6ad64b801f0749091ffb3d86",
-      "partner_label": "Direct Emploi",
-      "partner_job_id": "56756374"
-    },
-    "lba_url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6ad64b801f0749091ffb3d86/auxiliaire-de-vie-en-alternance-h-f",
-    "workplace": {
-      "siret": "45105338300837",
-      "brand": null,
-      "legal_name": "VITALLIANCE",
-      "website": null,
-      "name": "VITALLIANCE",
-      "description": "<p>Vitalliance est un acteur majeur des services à la personne en France, spécialisé dans l’aide à domicile pour les personnes âgées et les personnes en situation de handicap.</p><p>Elle propose des prestations sur mesure 24h/24 et 7j/7, telles que l’aide au quotidien, l’habitat inclusif, la téléassistance, ainsi que des accompagnements pour le sport ou les loisirs. Il s'agit d'une société à mission, engagée dans la qualité humaine et sociétale de ses services</p>",
-      "size": "5 000 à 9 999 salariés",
-      "location": {
-        "address": "34160 Sussargues",
-        "geopoint": {
-          "coordinates": [
-            4.00308,
-            43.709063
-          ],
-          "type": "Point"
-        }
-      },
-      "domain": {
-        "idcc": 3127,
-        "opco": "Opco entreprises de proximité",
-        "naf": {
-          "code": "88.10A",
-          "label": "Aide à domicile"
-        }
-      }
-    },
-    "apply": {
-      "url": "https://www.directemploi.com/candidatOffre/56756374?utm_source=labonnealternance&utm_medium=referral&utm_campaign=La-bonne-alternance",
-      "phone": null,
-      "recipient_id": "partners_6ad64b801f0749091ffb3d86"
-    },
-    "contract": {
-      "start": null,
-      "start_type": null,
-      "start_is_flexible": null,
-      "duration": null,
-      "type": [
-        "Apprentissage",
-        "Professionnalisation"
-      ],
-      "remote": null
-    },
-    "offer": {
-      "title": "Auxiliaire de vie en alternance H/F",
-      "multicast": true,
-      "rome_codes": [
-        "K1302"
-      ],
-      "description": "<p>À Propos de Nous<br />Rejoignez Vitalliance, le leader de l'aide à domicile en France ! Avec plus de 237 agences et 11000 collaborateurs.Vitalliance est une société à mission notre raison d’être est :<br />\"Prendre soin des personnes en perte d’autonomie et bâtir ensemble une société du mieux vivre à domicile accessible à tous.\"<br />Notre mot d’ordre : Savoir être là.</p><p>Missions<br />Vous souhaitez donner un nouveau sens à votre carrière ?</p><p>Votre mission, en tant qu’auxiliaire de vie (ADV) en contrat d’apprentissage ou professionnalisation, vous êtes un véritable partenaire de vie pour les personnes accompagnées. Concrètement, vous serez amené(e) à en binôme :</p><p>- Accompagner les personnes en situation de handicap ou âgées dans les actes de la vie quotidienne : lever, coucher, hygiène, mobilité, repas, courses, soutien moral...</p><p>- Adapter votre communication, votre rythme et vos gestes selon les besoins uniques de chaque bénéficiaire, dans le respect de sa dignité et de son intimité.</p><p>- Être attentif(ve) aux attentes de la personne et de ses proches, et contribuer à son bien-être et à son autonomie.</p><p>- Incarner au quotidien notre raison d’être : « Savoir être là », avec écoute, respect et bienveillance.</p><p>Profil recherché<br />Même sans expérience ni diplôme, nous vous accompagnons pas à pas dans votre reconversion vers un métier humain et porteur de sens.Nous recherchons des personnes capables de :</p><p>- Faire preuve d’empathie, de patience et de respect</p><p>- Être à l’écoute et savoir s’adapter aux situations imprévues</p><p>- Être fiable, ponctuel(le) et responsable</p><p>Contrat et avantages<br />Ce que nous offrons : Chez Vitalliance, nous savons que prendre soin des autres commence par prendre soin de vous .</p><p>- Un contrat d’apprentissage ou professionnalisation : temps plein</p><p>- Une rémunération valorisante : salaire en fonction du smic 78 à 100 %</p><p>- Des déplacements indemnisés : remboursement intégral du titre de transport ou 0,40<br />€/km + temps de trajet payé (selon règles internes)</p><p>- Une mutuelle moderne, avantageuse et rapide, prise en charge à 50 %.</p><p>- Un service social dédié pour vous accompagner dans vos démarches personnelles<br />et professionnelles.</p><p>- Des événements réguliers pour rencontrer, échanger et créer du lien avec vos<br />collègues.</p><p>- De vraies perspectives d’évolution grâce à notre centre de formation interne. (ADV<br />Formateur, ADV Référent, ADV Contrôleur Qualité)</p><p>Rejoindre Vitalliance, c’est intégrer une équipe engagée, humaine et solidaire.<br />C’est donner du sens à votre métier, et participer à une aventure collective : construire une société plus inclusive et bienveillante.</p><p>Chez Vitalliance, nous reconnaissons les compétences des personnes en situation de handicap et leur donnons les moyens d'exprimer tous leurs talents.</p><p>Dans le cadre de notre processus de recrutement, un premier échange téléphonique peut être réalisé par un assistant virtuel. Cet échange nous permet de mieux comprendre votre profil avant un contact avec notre équipe, qui reste pleinement impliquée dans le suivi de votre candidature.</p>",
-      "target_diploma": null,
-      "desired_skills": [],
-      "to_be_acquired_skills": [],
-      "access_conditions": [],
-      "publication": {
-        "creation": "2026-10-19T16:56:17.527Z",
-        "expiration": "2026-12-12T08:30:01.000Z"
-      },
-      "opening_count": 1,
-      "status": "Active",
-      "to_applicant_questions": null
-    },
-    "is_delegated": false
-  },
-  {
-    "identifier": {
       "id": "6ad5e9e61f0749091ffadccf",
       "partner_label": "OPCO EP",
       "partner_job_id": "6ad5e9e61f0749091ffadccf"
@@ -15463,574 +15921,6 @@
       "publication": {
         "creation": "2026-10-19T09:59:02.392Z",
         "expiration": "2026-12-18T09:59:02.392Z"
-      },
-      "opening_count": 1,
-      "status": "Active",
-      "to_applicant_questions": null
-    },
-    "is_delegated": false
-  },
-  {
-    "identifier": {
-      "id": "6ad5c8045334fda8505e7a33",
-      "partner_label": "Direct Emploi",
-      "partner_job_id": "56753535"
-    },
-    "lba_url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6ad5c8045334fda8505e7a33/auxiliaire-de-vie-en-alternance-h-f",
-    "workplace": {
-      "siret": "45105338300837",
-      "brand": null,
-      "legal_name": "VITALLIANCE",
-      "website": null,
-      "name": "VITALLIANCE",
-      "description": "<p>Vitalliance est un acteur majeur des services à la personne en France, spécialisé dans l’aide à domicile pour les personnes âgées et les personnes en situation de handicap.</p><p>Elle propose des prestations sur mesure 24h/24 et 7j/7, telles que l’aide au quotidien, l’habitat inclusif, la téléassistance, ainsi que des accompagnements pour le sport ou les loisirs. Il s'agit d'une société à mission, engagée dans la qualité humaine et sociétale de ses services</p>",
-      "size": "5 000 à 9 999 salariés",
-      "location": {
-        "address": "34500 Béziers",
-        "geopoint": {
-          "coordinates": [
-            3.233465,
-            43.343264
-          ],
-          "type": "Point"
-        }
-      },
-      "domain": {
-        "idcc": 3127,
-        "opco": "Opco entreprises de proximité",
-        "naf": {
-          "code": "88.10A",
-          "label": "Aide à domicile"
-        }
-      }
-    },
-    "apply": {
-      "url": "https://www.directemploi.com/candidatOffre/56753535?utm_source=labonnealternance&utm_medium=referral&utm_campaign=La-bonne-alternance",
-      "phone": null,
-      "recipient_id": "partners_6ad5c8045334fda8505e7a33"
-    },
-    "contract": {
-      "start": null,
-      "start_type": null,
-      "start_is_flexible": null,
-      "duration": null,
-      "type": [
-        "Apprentissage",
-        "Professionnalisation"
-      ],
-      "remote": null
-    },
-    "offer": {
-      "title": "Auxiliaire de vie en alternance H/F",
-      "multicast": true,
-      "rome_codes": [
-        "K1302"
-      ],
-      "description": "<p>À Propos de Nous<br />Rejoignez Vitalliance, le leader de l'aide à domicile en France ! Avec plus de 237 agences et 11000 collaborateurs.Vitalliance est une société à mission notre raison d’être est :<br />\"Prendre soin des personnes en perte d’autonomie et bâtir ensemble une société du mieux vivre à domicile accessible à tous.\"<br />Notre mot d’ordre : Savoir être là.</p><p>Missions<br />Vous souhaitez donner un nouveau sens à votre carrière ?</p><p>Votre mission, en tant qu’auxiliaire de vie (ADV) en contrat d’apprentissage ou professionnalisation, vous êtes un véritable partenaire de vie pour les personnes accompagnées. Concrètement, vous serez amené(e) à en binôme :</p><p>- Accompagner les personnes en situation de handicap ou âgées dans les actes de la vie quotidienne : lever, coucher, hygiène, mobilité, repas, courses, soutien moral...</p><p>- Adapter votre communication, votre rythme et vos gestes selon les besoins uniques de chaque bénéficiaire, dans le respect de sa dignité et de son intimité.</p><p>- Être attentif(ve) aux attentes de la personne et de ses proches, et contribuer à son bien-être et à son autonomie.</p><p>- Incarner au quotidien notre raison d’être : « Savoir être là », avec écoute, respect et bienveillance.</p><p>Profil recherché<br />Même sans expérience ni diplôme, nous vous accompagnons pas à pas dans votre reconversion vers un métier humain et porteur de sens.Nous recherchons des personnes capables de :</p><p>- Faire preuve d’empathie, de patience et de respect</p><p>- Être à l’écoute et savoir s’adapter aux situations imprévues</p><p>- Être fiable, ponctuel(le) et responsable</p><p>Contrat et avantages<br />Ce que nous offrons : Chez Vitalliance, nous savons que prendre soin des autres commence par prendre soin de vous .</p><p>- Un contrat d’apprentissage ou professionnalisation : temps plein</p><p>- Une rémunération valorisante : salaire en fonction du smic 78 à 100 %</p><p>- Des déplacements indemnisés : remboursement intégral du titre de transport ou 0,40<br />€/km + temps de trajet payé (selon règles internes)</p><p>- Une mutuelle moderne, avantageuse et rapide, prise en charge à 50 %.</p><p>- Un service social dédié pour vous accompagner dans vos démarches personnelles<br />et professionnelles.</p><p>- Des événements réguliers pour rencontrer, échanger et créer du lien avec vos<br />collègues.</p><p>- De vraies perspectives d’évolution grâce à notre centre de formation interne. (ADV<br />Formateur, ADV Référent, ADV Contrôleur Qualité)</p><p>Rejoindre Vitalliance, c’est intégrer une équipe engagée, humaine et solidaire.<br />C’est donner du sens à votre métier, et participer à une aventure collective : construire une société plus inclusive et bienveillante.</p><p>Chez Vitalliance, nous reconnaissons les compétences des personnes en situation de handicap et leur donnons les moyens d'exprimer tous leurs talents.</p><p>Dans le cadre de notre processus de recrutement, un premier échange téléphonique peut être réalisé par un assistant virtuel. Cet échange nous permet de mieux comprendre votre profil avant un contact avec notre équipe, qui reste pleinement impliquée dans le suivi de votre candidature.</p>",
-      "target_diploma": null,
-      "desired_skills": [],
-      "to_be_acquired_skills": [],
-      "access_conditions": [],
-      "publication": {
-        "creation": "2026-10-19T07:36:20.353Z",
-        "expiration": "2026-12-12T08:30:01.000Z"
-      },
-      "opening_count": 1,
-      "status": "Active",
-      "to_applicant_questions": null
-    },
-    "is_delegated": false
-  },
-  {
-    "identifier": {
-      "id": "6ad5c8005334fda8505e7a2b",
-      "partner_label": "Direct Emploi",
-      "partner_job_id": "56753533"
-    },
-    "lba_url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6ad5c8005334fda8505e7a2b/auxiliaire-de-vie-en-alternance-h-f",
-    "workplace": {
-      "siret": "45105338300837",
-      "brand": null,
-      "legal_name": "VITALLIANCE",
-      "website": null,
-      "name": "VITALLIANCE",
-      "description": "<p>Vitalliance est un acteur majeur des services à la personne en France, spécialisé dans l’aide à domicile pour les personnes âgées et les personnes en situation de handicap.</p><p>Elle propose des prestations sur mesure 24h/24 et 7j/7, telles que l’aide au quotidien, l’habitat inclusif, la téléassistance, ainsi que des accompagnements pour le sport ou les loisirs. Il s'agit d'une société à mission, engagée dans la qualité humaine et sociétale de ses services</p>",
-      "size": "5 000 à 9 999 salariés",
-      "location": {
-        "address": "34450 Vias",
-        "geopoint": {
-          "coordinates": [
-            3.395237,
-            43.301474
-          ],
-          "type": "Point"
-        }
-      },
-      "domain": {
-        "idcc": 3127,
-        "opco": "Opco entreprises de proximité",
-        "naf": {
-          "code": "88.10A",
-          "label": "Aide à domicile"
-        }
-      }
-    },
-    "apply": {
-      "url": "https://www.directemploi.com/candidatOffre/56753533?utm_source=labonnealternance&utm_medium=referral&utm_campaign=La-bonne-alternance",
-      "phone": null,
-      "recipient_id": "partners_6ad5c8005334fda8505e7a2b"
-    },
-    "contract": {
-      "start": null,
-      "start_type": null,
-      "start_is_flexible": null,
-      "duration": null,
-      "type": [
-        "Apprentissage",
-        "Professionnalisation"
-      ],
-      "remote": null
-    },
-    "offer": {
-      "title": "Auxiliaire de vie en alternance H/F",
-      "multicast": true,
-      "rome_codes": [
-        "K1302"
-      ],
-      "description": "<p>À Propos de Nous<br />Rejoignez Vitalliance, le leader de l'aide à domicile en France ! Avec plus de 237 agences et 11000 collaborateurs.Vitalliance est une société à mission notre raison d’être est :<br />\"Prendre soin des personnes en perte d’autonomie et bâtir ensemble une société du mieux vivre à domicile accessible à tous.\"<br />Notre mot d’ordre : Savoir être là.</p><p>Missions<br />Vous souhaitez donner un nouveau sens à votre carrière ?</p><p>Votre mission, en tant qu’auxiliaire de vie (ADV) en contrat d’apprentissage ou professionnalisation, vous êtes un véritable partenaire de vie pour les personnes accompagnées. Concrètement, vous serez amené(e) à en binôme :</p><p>- Accompagner les personnes en situation de handicap ou âgées dans les actes de la vie quotidienne : lever, coucher, hygiène, mobilité, repas, courses, soutien moral...</p><p>- Adapter votre communication, votre rythme et vos gestes selon les besoins uniques de chaque bénéficiaire, dans le respect de sa dignité et de son intimité.</p><p>- Être attentif(ve) aux attentes de la personne et de ses proches, et contribuer à son bien-être et à son autonomie.</p><p>- Incarner au quotidien notre raison d’être : « Savoir être là », avec écoute, respect et bienveillance.</p><p>Profil recherché<br />Même sans expérience ni diplôme, nous vous accompagnons pas à pas dans votre reconversion vers un métier humain et porteur de sens.Nous recherchons des personnes capables de :</p><p>- Faire preuve d’empathie, de patience et de respect</p><p>- Être à l’écoute et savoir s’adapter aux situations imprévues</p><p>- Être fiable, ponctuel(le) et responsable</p><p>Contrat et avantages<br />Ce que nous offrons : Chez Vitalliance, nous savons que prendre soin des autres commence par prendre soin de vous .</p><p>- Un contrat d’apprentissage ou professionnalisation : temps plein</p><p>- Une rémunération valorisante : salaire en fonction du smic 78 à 100 %</p><p>- Des déplacements indemnisés : remboursement intégral du titre de transport ou 0,40<br />€/km + temps de trajet payé (selon règles internes)</p><p>- Une mutuelle moderne, avantageuse et rapide, prise en charge à 50 %.</p><p>- Un service social dédié pour vous accompagner dans vos démarches personnelles<br />et professionnelles.</p><p>- Des événements réguliers pour rencontrer, échanger et créer du lien avec vos<br />collègues.</p><p>- De vraies perspectives d’évolution grâce à notre centre de formation interne. (ADV<br />Formateur, ADV Référent, ADV Contrôleur Qualité)</p><p>Rejoindre Vitalliance, c’est intégrer une équipe engagée, humaine et solidaire.<br />C’est donner du sens à votre métier, et participer à une aventure collective : construire une société plus inclusive et bienveillante.</p><p>Chez Vitalliance, nous reconnaissons les compétences des personnes en situation de handicap et leur donnons les moyens d'exprimer tous leurs talents.</p><p>Dans le cadre de notre processus de recrutement, un premier échange téléphonique peut être réalisé par un assistant virtuel. Cet échange nous permet de mieux comprendre votre profil avant un contact avec notre équipe, qui reste pleinement impliquée dans le suivi de votre candidature.</p>",
-      "target_diploma": null,
-      "desired_skills": [],
-      "to_be_acquired_skills": [],
-      "access_conditions": [],
-      "publication": {
-        "creation": "2026-10-19T07:36:20.353Z",
-        "expiration": "2026-12-12T08:30:01.000Z"
-      },
-      "opening_count": 1,
-      "status": "Active",
-      "to_applicant_questions": null
-    },
-    "is_delegated": false
-  },
-  {
-    "identifier": {
-      "id": "6ad5c8072c77d038809ded8c",
-      "partner_label": "Direct Emploi",
-      "partner_job_id": "56753539"
-    },
-    "lba_url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6ad5c8072c77d038809ded8c/auxiliaire-de-vie-en-alternance-h-f",
-    "workplace": {
-      "siret": "45105338300837",
-      "brand": null,
-      "legal_name": "VITALLIANCE",
-      "website": null,
-      "name": "VITALLIANCE",
-      "description": "<p>Vitalliance est un acteur majeur des services à la personne en France, spécialisé dans l’aide à domicile pour les personnes âgées et les personnes en situation de handicap.</p><p>Elle propose des prestations sur mesure 24h/24 et 7j/7, telles que l’aide au quotidien, l’habitat inclusif, la téléassistance, ainsi que des accompagnements pour le sport ou les loisirs. Il s'agit d'une société à mission, engagée dans la qualité humaine et sociétale de ses services</p>",
-      "size": "5 000 à 9 999 salariés",
-      "location": {
-        "address": "34240 Lamalou-les-Bains",
-        "geopoint": {
-          "coordinates": [
-            3.079984,
-            43.596729
-          ],
-          "type": "Point"
-        }
-      },
-      "domain": {
-        "idcc": 3127,
-        "opco": "Opco entreprises de proximité",
-        "naf": {
-          "code": "88.10A",
-          "label": "Aide à domicile"
-        }
-      }
-    },
-    "apply": {
-      "url": "https://www.directemploi.com/candidatOffre/56753539?utm_source=labonnealternance&utm_medium=referral&utm_campaign=La-bonne-alternance",
-      "phone": null,
-      "recipient_id": "partners_6ad5c8072c77d038809ded8c"
-    },
-    "contract": {
-      "start": null,
-      "start_type": null,
-      "start_is_flexible": null,
-      "duration": null,
-      "type": [
-        "Apprentissage",
-        "Professionnalisation"
-      ],
-      "remote": null
-    },
-    "offer": {
-      "title": "Auxiliaire de vie en alternance H/F",
-      "multicast": true,
-      "rome_codes": [
-        "K1302"
-      ],
-      "description": "<p>À Propos de Nous<br />Rejoignez Vitalliance, le leader de l'aide à domicile en France ! Avec plus de 237 agences et 11000 collaborateurs.Vitalliance est une société à mission notre raison d’être est :<br />\"Prendre soin des personnes en perte d’autonomie et bâtir ensemble une société du mieux vivre à domicile accessible à tous.\"<br />Notre mot d’ordre : Savoir être là.</p><p>Missions<br />Vous souhaitez donner un nouveau sens à votre carrière ?</p><p>Votre mission, en tant qu’auxiliaire de vie (ADV) en contrat d’apprentissage ou professionnalisation, vous êtes un véritable partenaire de vie pour les personnes accompagnées. Concrètement, vous serez amené(e) à en binôme :</p><p>- Accompagner les personnes en situation de handicap ou âgées dans les actes de la vie quotidienne : lever, coucher, hygiène, mobilité, repas, courses, soutien moral...</p><p>- Adapter votre communication, votre rythme et vos gestes selon les besoins uniques de chaque bénéficiaire, dans le respect de sa dignité et de son intimité.</p><p>- Être attentif(ve) aux attentes de la personne et de ses proches, et contribuer à son bien-être et à son autonomie.</p><p>- Incarner au quotidien notre raison d’être : « Savoir être là », avec écoute, respect et bienveillance.</p><p>Profil recherché<br />Même sans expérience ni diplôme, nous vous accompagnons pas à pas dans votre reconversion vers un métier humain et porteur de sens.Nous recherchons des personnes capables de :</p><p>- Faire preuve d’empathie, de patience et de respect</p><p>- Être à l’écoute et savoir s’adapter aux situations imprévues</p><p>- Être fiable, ponctuel(le) et responsable</p><p>Contrat et avantages<br />Ce que nous offrons : Chez Vitalliance, nous savons que prendre soin des autres commence par prendre soin de vous .</p><p>- Un contrat d’apprentissage ou professionnalisation : temps plein</p><p>- Une rémunération valorisante : salaire en fonction du smic 78 à 100 %</p><p>- Des déplacements indemnisés : remboursement intégral du titre de transport ou 0,40<br />€/km + temps de trajet payé (selon règles internes)</p><p>- Une mutuelle moderne, avantageuse et rapide, prise en charge à 50 %.</p><p>- Un service social dédié pour vous accompagner dans vos démarches personnelles<br />et professionnelles.</p><p>- Des événements réguliers pour rencontrer, échanger et créer du lien avec vos<br />collègues.</p><p>- De vraies perspectives d’évolution grâce à notre centre de formation interne. (ADV<br />Formateur, ADV Référent, ADV Contrôleur Qualité)</p><p>Rejoindre Vitalliance, c’est intégrer une équipe engagée, humaine et solidaire.<br />C’est donner du sens à votre métier, et participer à une aventure collective : construire une société plus inclusive et bienveillante.</p><p>Chez Vitalliance, nous reconnaissons les compétences des personnes en situation de handicap et leur donnons les moyens d'exprimer tous leurs talents.</p><p>Dans le cadre de notre processus de recrutement, un premier échange téléphonique peut être réalisé par un assistant virtuel. Cet échange nous permet de mieux comprendre votre profil avant un contact avec notre équipe, qui reste pleinement impliquée dans le suivi de votre candidature.</p>",
-      "target_diploma": null,
-      "desired_skills": [],
-      "to_be_acquired_skills": [],
-      "access_conditions": [],
-      "publication": {
-        "creation": "2026-10-19T07:36:20.353Z",
-        "expiration": "2026-12-12T08:30:01.000Z"
-      },
-      "opening_count": 1,
-      "status": "Active",
-      "to_applicant_questions": null
-    },
-    "is_delegated": false
-  },
-  {
-    "identifier": {
-      "id": "6ad5c7fe5334fda8505e7a2a",
-      "partner_label": "Direct Emploi",
-      "partner_job_id": "56753532"
-    },
-    "lba_url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6ad5c7fe5334fda8505e7a2a/auxiliaire-de-vie-en-alternance-h-f",
-    "workplace": {
-      "siret": "45105338300837",
-      "brand": null,
-      "legal_name": "VITALLIANCE",
-      "website": null,
-      "name": "VITALLIANCE",
-      "description": "<p>Vitalliance est un acteur majeur des services à la personne en France, spécialisé dans l’aide à domicile pour les personnes âgées et les personnes en situation de handicap.</p><p>Elle propose des prestations sur mesure 24h/24 et 7j/7, telles que l’aide au quotidien, l’habitat inclusif, la téléassistance, ainsi que des accompagnements pour le sport ou les loisirs. Il s'agit d'une société à mission, engagée dans la qualité humaine et sociétale de ses services</p>",
-      "size": "5 000 à 9 999 salariés",
-      "location": {
-        "address": "34420 Portiragnes",
-        "geopoint": {
-          "coordinates": [
-            3.344913,
-            43.297541
-          ],
-          "type": "Point"
-        }
-      },
-      "domain": {
-        "idcc": 3127,
-        "opco": "Opco entreprises de proximité",
-        "naf": {
-          "code": "88.10A",
-          "label": "Aide à domicile"
-        }
-      }
-    },
-    "apply": {
-      "url": "https://www.directemploi.com/candidatOffre/56753532?utm_source=labonnealternance&utm_medium=referral&utm_campaign=La-bonne-alternance",
-      "phone": null,
-      "recipient_id": "partners_6ad5c7fe5334fda8505e7a2a"
-    },
-    "contract": {
-      "start": null,
-      "start_type": null,
-      "start_is_flexible": null,
-      "duration": null,
-      "type": [
-        "Apprentissage",
-        "Professionnalisation"
-      ],
-      "remote": null
-    },
-    "offer": {
-      "title": "Auxiliaire de vie en alternance H/F",
-      "multicast": true,
-      "rome_codes": [
-        "K1302"
-      ],
-      "description": "<p>À Propos de Nous<br />Rejoignez Vitalliance, le leader de l'aide à domicile en France ! Avec plus de 237 agences et 11000 collaborateurs.Vitalliance est une société à mission notre raison d’être est :<br />\"Prendre soin des personnes en perte d’autonomie et bâtir ensemble une société du mieux vivre à domicile accessible à tous.\"<br />Notre mot d’ordre : Savoir être là.</p><p>Missions<br />Vous souhaitez donner un nouveau sens à votre carrière ?</p><p>Votre mission, en tant qu’auxiliaire de vie (ADV) en contrat d’apprentissage ou professionnalisation, vous êtes un véritable partenaire de vie pour les personnes accompagnées. Concrètement, vous serez amené(e) à en binôme :</p><p>- Accompagner les personnes en situation de handicap ou âgées dans les actes de la vie quotidienne : lever, coucher, hygiène, mobilité, repas, courses, soutien moral...</p><p>- Adapter votre communication, votre rythme et vos gestes selon les besoins uniques de chaque bénéficiaire, dans le respect de sa dignité et de son intimité.</p><p>- Être attentif(ve) aux attentes de la personne et de ses proches, et contribuer à son bien-être et à son autonomie.</p><p>- Incarner au quotidien notre raison d’être : « Savoir être là », avec écoute, respect et bienveillance.</p><p>Profil recherché<br />Même sans expérience ni diplôme, nous vous accompagnons pas à pas dans votre reconversion vers un métier humain et porteur de sens.Nous recherchons des personnes capables de :</p><p>- Faire preuve d’empathie, de patience et de respect</p><p>- Être à l’écoute et savoir s’adapter aux situations imprévues</p><p>- Être fiable, ponctuel(le) et responsable</p><p>Contrat et avantages<br />Ce que nous offrons : Chez Vitalliance, nous savons que prendre soin des autres commence par prendre soin de vous .</p><p>- Un contrat d’apprentissage ou professionnalisation : temps plein</p><p>- Une rémunération valorisante : salaire en fonction du smic 78 à 100 %</p><p>- Des déplacements indemnisés : remboursement intégral du titre de transport ou 0,40<br />€/km + temps de trajet payé (selon règles internes)</p><p>- Une mutuelle moderne, avantageuse et rapide, prise en charge à 50 %.</p><p>- Un service social dédié pour vous accompagner dans vos démarches personnelles<br />et professionnelles.</p><p>- Des événements réguliers pour rencontrer, échanger et créer du lien avec vos<br />collègues.</p><p>- De vraies perspectives d’évolution grâce à notre centre de formation interne. (ADV<br />Formateur, ADV Référent, ADV Contrôleur Qualité)</p><p>Rejoindre Vitalliance, c’est intégrer une équipe engagée, humaine et solidaire.<br />C’est donner du sens à votre métier, et participer à une aventure collective : construire une société plus inclusive et bienveillante.</p><p>Chez Vitalliance, nous reconnaissons les compétences des personnes en situation de handicap et leur donnons les moyens d'exprimer tous leurs talents.</p><p>Dans le cadre de notre processus de recrutement, un premier échange téléphonique peut être réalisé par un assistant virtuel. Cet échange nous permet de mieux comprendre votre profil avant un contact avec notre équipe, qui reste pleinement impliquée dans le suivi de votre candidature.</p>",
-      "target_diploma": null,
-      "desired_skills": [],
-      "to_be_acquired_skills": [],
-      "access_conditions": [],
-      "publication": {
-        "creation": "2026-10-19T07:36:20.353Z",
-        "expiration": "2026-12-12T08:30:01.000Z"
-      },
-      "opening_count": 1,
-      "status": "Active",
-      "to_applicant_questions": null
-    },
-    "is_delegated": false
-  },
-  {
-    "identifier": {
-      "id": "6ad5c7fc2c77d038809ded7e",
-      "partner_label": "Direct Emploi",
-      "partner_job_id": "56753530"
-    },
-    "lba_url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6ad5c7fc2c77d038809ded7e/auxiliaire-de-vie-en-alternance-h-f",
-    "workplace": {
-      "siret": "45105338300837",
-      "brand": null,
-      "legal_name": "VITALLIANCE",
-      "website": null,
-      "name": "VITALLIANCE",
-      "description": "<p>Vitalliance est un acteur majeur des services à la personne en France, spécialisé dans l’aide à domicile pour les personnes âgées et les personnes en situation de handicap.</p><p>Elle propose des prestations sur mesure 24h/24 et 7j/7, telles que l’aide au quotidien, l’habitat inclusif, la téléassistance, ainsi que des accompagnements pour le sport ou les loisirs. Il s'agit d'une société à mission, engagée dans la qualité humaine et sociétale de ses services</p>",
-      "size": "5 000 à 9 999 salariés",
-      "location": {
-        "address": "34420 Portiragnes",
-        "geopoint": {
-          "coordinates": [
-            3.344913,
-            43.297541
-          ],
-          "type": "Point"
-        }
-      },
-      "domain": {
-        "idcc": 3127,
-        "opco": "Opco entreprises de proximité",
-        "naf": {
-          "code": "88.10A",
-          "label": "Aide à domicile"
-        }
-      }
-    },
-    "apply": {
-      "url": "https://www.directemploi.com/candidatOffre/56753530?utm_source=labonnealternance&utm_medium=referral&utm_campaign=La-bonne-alternance",
-      "phone": null,
-      "recipient_id": "partners_6ad5c7fc2c77d038809ded7e"
-    },
-    "contract": {
-      "start": null,
-      "start_type": null,
-      "start_is_flexible": null,
-      "duration": null,
-      "type": [
-        "Apprentissage",
-        "Professionnalisation"
-      ],
-      "remote": null
-    },
-    "offer": {
-      "title": "Auxiliaire de vie en alternance H/F",
-      "multicast": true,
-      "rome_codes": [
-        "K1302"
-      ],
-      "description": "<p>À Propos de Nous<br />Rejoignez Vitalliance, le leader de l'aide à domicile en France ! Avec plus de 237 agences et 11000 collaborateurs.Vitalliance est une société à mission notre raison d’être est :<br />\"Prendre soin des personnes en perte d’autonomie et bâtir ensemble une société du mieux vivre à domicile accessible à tous.\"<br />Notre mot d’ordre : Savoir être là.</p><p>Missions<br />Vous souhaitez donner un nouveau sens à votre carrière ?</p><p>Votre mission, en tant qu’auxiliaire de vie (ADV) en contrat d’apprentissage ou professionnalisation, vous êtes un véritable partenaire de vie pour les personnes accompagnées. Concrètement, vous serez amené(e) à en binôme :</p><p>- Accompagner les personnes en situation de handicap ou âgées dans les actes de la vie quotidienne : lever, coucher, hygiène, mobilité, repas, courses, soutien moral...</p><p>- Adapter votre communication, votre rythme et vos gestes selon les besoins uniques de chaque bénéficiaire, dans le respect de sa dignité et de son intimité.</p><p>- Être attentif(ve) aux attentes de la personne et de ses proches, et contribuer à son bien-être et à son autonomie.</p><p>- Incarner au quotidien notre raison d’être : « Savoir être là », avec écoute, respect et bienveillance.</p><p>Profil recherché<br />Même sans expérience ni diplôme, nous vous accompagnons pas à pas dans votre reconversion vers un métier humain et porteur de sens.Nous recherchons des personnes capables de :</p><p>- Faire preuve d’empathie, de patience et de respect</p><p>- Être à l’écoute et savoir s’adapter aux situations imprévues</p><p>- Être fiable, ponctuel(le) et responsable</p><p>Contrat et avantages<br />Ce que nous offrons : Chez Vitalliance, nous savons que prendre soin des autres commence par prendre soin de vous .</p><p>- Un contrat d’apprentissage ou professionnalisation : temps plein</p><p>- Une rémunération valorisante : salaire en fonction du smic 78 à 100 %</p><p>- Des déplacements indemnisés : remboursement intégral du titre de transport ou 0,40<br />€/km + temps de trajet payé (selon règles internes)</p><p>- Une mutuelle moderne, avantageuse et rapide, prise en charge à 50 %.</p><p>- Un service social dédié pour vous accompagner dans vos démarches personnelles<br />et professionnelles.</p><p>- Des événements réguliers pour rencontrer, échanger et créer du lien avec vos<br />collègues.</p><p>- De vraies perspectives d’évolution grâce à notre centre de formation interne. (ADV<br />Formateur, ADV Référent, ADV Contrôleur Qualité)</p><p>Rejoindre Vitalliance, c’est intégrer une équipe engagée, humaine et solidaire.<br />C’est donner du sens à votre métier, et participer à une aventure collective : construire une société plus inclusive et bienveillante.</p><p>Chez Vitalliance, nous reconnaissons les compétences des personnes en situation de handicap et leur donnons les moyens d'exprimer tous leurs talents.</p><p>Dans le cadre de notre processus de recrutement, un premier échange téléphonique peut être réalisé par un assistant virtuel. Cet échange nous permet de mieux comprendre votre profil avant un contact avec notre équipe, qui reste pleinement impliquée dans le suivi de votre candidature.</p>",
-      "target_diploma": null,
-      "desired_skills": [],
-      "to_be_acquired_skills": [],
-      "access_conditions": [],
-      "publication": {
-        "creation": "2026-10-19T07:36:20.353Z",
-        "expiration": "2026-12-12T08:30:01.000Z"
-      },
-      "opening_count": 1,
-      "status": "Active",
-      "to_applicant_questions": null
-    },
-    "is_delegated": false
-  },
-  {
-    "identifier": {
-      "id": "6ad5c80b2c77d038809ded8f",
-      "partner_label": "Direct Emploi",
-      "partner_job_id": "56753541"
-    },
-    "lba_url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6ad5c80b2c77d038809ded8f/auxiliaire-de-vie-en-alternance-h-f",
-    "workplace": {
-      "siret": "45105338300837",
-      "brand": null,
-      "legal_name": "VITALLIANCE",
-      "website": null,
-      "name": "VITALLIANCE",
-      "description": "<p>Vitalliance est un acteur majeur des services à la personne en France, spécialisé dans l’aide à domicile pour les personnes âgées et les personnes en situation de handicap.</p><p>Elle propose des prestations sur mesure 24h/24 et 7j/7, telles que l’aide au quotidien, l’habitat inclusif, la téléassistance, ainsi que des accompagnements pour le sport ou les loisirs. Il s'agit d'une société à mission, engagée dans la qualité humaine et sociétale de ses services</p>",
-      "size": "5 000 à 9 999 salariés",
-      "location": {
-        "address": "34300 Agde",
-        "geopoint": {
-          "coordinates": [
-            3.484797,
-            43.302779
-          ],
-          "type": "Point"
-        }
-      },
-      "domain": {
-        "idcc": 3127,
-        "opco": "Opco entreprises de proximité",
-        "naf": {
-          "code": "88.10A",
-          "label": "Aide à domicile"
-        }
-      }
-    },
-    "apply": {
-      "url": "https://www.directemploi.com/candidatOffre/56753541?utm_source=labonnealternance&utm_medium=referral&utm_campaign=La-bonne-alternance",
-      "phone": null,
-      "recipient_id": "partners_6ad5c80b2c77d038809ded8f"
-    },
-    "contract": {
-      "start": null,
-      "start_type": null,
-      "start_is_flexible": null,
-      "duration": null,
-      "type": [
-        "Apprentissage",
-        "Professionnalisation"
-      ],
-      "remote": null
-    },
-    "offer": {
-      "title": "Auxiliaire de vie en alternance H/F",
-      "multicast": true,
-      "rome_codes": [
-        "K1302"
-      ],
-      "description": "<p>À Propos de Nous<br />Rejoignez Vitalliance, le leader de l'aide à domicile en France ! Avec plus de 237 agences et 11000 collaborateurs.Vitalliance est une société à mission notre raison d’être est :<br />\"Prendre soin des personnes en perte d’autonomie et bâtir ensemble une société du mieux vivre à domicile accessible à tous.\"<br />Notre mot d’ordre : Savoir être là.</p><p>Missions<br />Vous souhaitez donner un nouveau sens à votre carrière ?</p><p>Votre mission, en tant qu’auxiliaire de vie (ADV) en contrat d’apprentissage ou professionnalisation, vous êtes un véritable partenaire de vie pour les personnes accompagnées. Concrètement, vous serez amené(e) à en binôme :</p><p>- Accompagner les personnes en situation de handicap ou âgées dans les actes de la vie quotidienne : lever, coucher, hygiène, mobilité, repas, courses, soutien moral...</p><p>- Adapter votre communication, votre rythme et vos gestes selon les besoins uniques de chaque bénéficiaire, dans le respect de sa dignité et de son intimité.</p><p>- Être attentif(ve) aux attentes de la personne et de ses proches, et contribuer à son bien-être et à son autonomie.</p><p>- Incarner au quotidien notre raison d’être : « Savoir être là », avec écoute, respect et bienveillance.</p><p>Profil recherché<br />Même sans expérience ni diplôme, nous vous accompagnons pas à pas dans votre reconversion vers un métier humain et porteur de sens.Nous recherchons des personnes capables de :</p><p>- Faire preuve d’empathie, de patience et de respect</p><p>- Être à l’écoute et savoir s’adapter aux situations imprévues</p><p>- Être fiable, ponctuel(le) et responsable</p><p>Contrat et avantages<br />Ce que nous offrons : Chez Vitalliance, nous savons que prendre soin des autres commence par prendre soin de vous .</p><p>- Un contrat d’apprentissage ou professionnalisation : temps plein</p><p>- Une rémunération valorisante : salaire en fonction du smic 78 à 100 %</p><p>- Des déplacements indemnisés : remboursement intégral du titre de transport ou 0,40<br />€/km + temps de trajet payé (selon règles internes)</p><p>- Une mutuelle moderne, avantageuse et rapide, prise en charge à 50 %.</p><p>- Un service social dédié pour vous accompagner dans vos démarches personnelles<br />et professionnelles.</p><p>- Des événements réguliers pour rencontrer, échanger et créer du lien avec vos<br />collègues.</p><p>- De vraies perspectives d’évolution grâce à notre centre de formation interne. (ADV<br />Formateur, ADV Référent, ADV Contrôleur Qualité)</p><p>Rejoindre Vitalliance, c’est intégrer une équipe engagée, humaine et solidaire.<br />C’est donner du sens à votre métier, et participer à une aventure collective : construire une société plus inclusive et bienveillante.</p><p>Chez Vitalliance, nous reconnaissons les compétences des personnes en situation de handicap et leur donnons les moyens d'exprimer tous leurs talents.</p><p>Dans le cadre de notre processus de recrutement, un premier échange téléphonique peut être réalisé par un assistant virtuel. Cet échange nous permet de mieux comprendre votre profil avant un contact avec notre équipe, qui reste pleinement impliquée dans le suivi de votre candidature.</p>",
-      "target_diploma": null,
-      "desired_skills": [],
-      "to_be_acquired_skills": [],
-      "access_conditions": [],
-      "publication": {
-        "creation": "2026-10-19T07:36:20.353Z",
-        "expiration": "2026-12-12T08:30:01.000Z"
-      },
-      "opening_count": 1,
-      "status": "Active",
-      "to_applicant_questions": null
-    },
-    "is_delegated": false
-  },
-  {
-    "identifier": {
-      "id": "6ad3248d5334fda8505dd66f",
-      "partner_label": "Direct Emploi",
-      "partner_job_id": "56735020"
-    },
-    "lba_url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6ad3248d5334fda8505dd66f/auxiliaire-de-vie-en-alternance-h-f",
-    "workplace": {
-      "siret": "45105338300837",
-      "brand": null,
-      "legal_name": "VITALLIANCE",
-      "website": null,
-      "name": "VITALLIANCE",
-      "description": "<p>Vitalliance est un acteur majeur des services à la personne en France, spécialisé dans l’aide à domicile pour les personnes âgées et les personnes en situation de handicap.</p><p>Elle propose des prestations sur mesure 24h/24 et 7j/7, telles que l’aide au quotidien, l’habitat inclusif, la téléassistance, ainsi que des accompagnements pour le sport ou les loisirs. Il s'agit d'une société à mission, engagée dans la qualité humaine et sociétale de ses services</p>",
-      "size": "5 000 à 9 999 salariés",
-      "location": {
-        "address": "34000 Montpellier",
-        "geopoint": {
-          "coordinates": [
-            3.87048,
-            43.610476
-          ],
-          "type": "Point"
-        }
-      },
-      "domain": {
-        "idcc": 3127,
-        "opco": "Opco entreprises de proximité",
-        "naf": {
-          "code": "88.10A",
-          "label": "Aide à domicile"
-        }
-      }
-    },
-    "apply": {
-      "url": "https://www.directemploi.com/candidatOffre/56735020?utm_source=labonnealternance&utm_medium=referral&utm_campaign=La-bonne-alternance",
-      "phone": null,
-      "recipient_id": "partners_6ad3248d5334fda8505dd66f"
-    },
-    "contract": {
-      "start": null,
-      "start_type": null,
-      "start_is_flexible": null,
-      "duration": null,
-      "type": [
-        "Apprentissage",
-        "Professionnalisation"
-      ],
-      "remote": null
-    },
-    "offer": {
-      "title": "Auxiliaire de vie en alternance H/F",
-      "multicast": true,
-      "rome_codes": [
-        "K1302"
-      ],
-      "description": "<p>À Propos de Nous<br />Rejoignez Vitalliance, le leader de l'aide à domicile en France ! Avec plus de 237 agences et 11000 collaborateurs.Vitalliance est une société à mission notre raison d’être est :<br />\"Prendre soin des personnes en perte d’autonomie et bâtir ensemble une société du mieux vivre à domicile accessible à tous.\"<br />Notre mot d’ordre : Savoir être là.</p><p>Missions<br />Vous souhaitez donner un nouveau sens à votre carrière ?</p><p>Votre mission, en tant qu’auxiliaire de vie (ADV) en contrat d’apprentissage ou professionnalisation, vous êtes un véritable partenaire de vie pour les personnes accompagnées. Concrètement, vous serez amené(e) à en binôme :</p><p>- Accompagner les personnes en situation de handicap ou âgées dans les actes de la vie quotidienne : lever, coucher, hygiène, mobilité, repas, courses, soutien moral...</p><p>- Adapter votre communication, votre rythme et vos gestes selon les besoins uniques de chaque bénéficiaire, dans le respect de sa dignité et de son intimité.</p><p>- Être attentif(ve) aux attentes de la personne et de ses proches, et contribuer à son bien-être et à son autonomie.</p><p>- Incarner au quotidien notre raison d’être : « Savoir être là », avec écoute, respect et bienveillance.</p><p>Profil recherché<br />Même sans expérience ni diplôme, nous vous accompagnons pas à pas dans votre reconversion vers un métier humain et porteur de sens.Nous recherchons des personnes capables de :</p><p>- Faire preuve d’empathie, de patience et de respect</p><p>- Être à l’écoute et savoir s’adapter aux situations imprévues</p><p>- Être fiable, ponctuel(le) et responsable</p><p>Contrat et avantages<br />Ce que nous offrons : Chez Vitalliance, nous savons que prendre soin des autres commence par prendre soin de vous .</p><p>- Un contrat d’apprentissage ou professionnalisation : temps plein</p><p>- Une rémunération valorisante : salaire en fonction du smic 78 à 100 %</p><p>- Des déplacements indemnisés : remboursement intégral du titre de transport ou 0,40<br />€/km + temps de trajet payé (selon règles internes)</p><p>- Une mutuelle moderne, avantageuse et rapide, prise en charge à 50 %.</p><p>- Un service social dédié pour vous accompagner dans vos démarches personnelles<br />et professionnelles.</p><p>- Des événements réguliers pour rencontrer, échanger et créer du lien avec vos<br />collègues.</p><p>- De vraies perspectives d’évolution grâce à notre centre de formation interne. (ADV<br />Formateur, ADV Référent, ADV Contrôleur Qualité)</p><p>Rejoindre Vitalliance, c’est intégrer une équipe engagée, humaine et solidaire.<br />C’est donner du sens à votre métier, et participer à une aventure collective : construire une société plus inclusive et bienveillante.</p><p>Chez Vitalliance, nous reconnaissons les compétences des personnes en situation de handicap et leur donnons les moyens d'exprimer tous leurs talents.</p><p>Dans le cadre de notre processus de recrutement, un premier échange téléphonique peut être réalisé par un assistant virtuel. Cet échange nous permet de mieux comprendre votre profil avant un contact avec notre équipe, qui reste pleinement impliquée dans le suivi de votre candidature.</p>",
-      "target_diploma": null,
-      "desired_skills": [],
-      "to_be_acquired_skills": [],
-      "access_conditions": [],
-      "publication": {
-        "creation": "2026-10-17T07:36:15.181Z",
-        "expiration": "2026-12-12T08:30:01.000Z"
-      },
-      "opening_count": 1,
-      "status": "Active",
-      "to_applicant_questions": null
-    },
-    "is_delegated": false
-  },
-  {
-    "identifier": {
-      "id": "6acfa75922ce23a2ad44431d",
-      "partner_label": "Direct Emploi",
-      "partner_job_id": "54404122"
-    },
-    "lba_url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6acfa75922ce23a2ad44431d/cuisinier-ère-en-alternance-st-clement-de-rivière-34",
-    "workplace": {
-      "siret": "40125156602093",
-      "brand": null,
-      "legal_name": "EMEIS",
-      "website": "https://www.emeis-group.com/",
-      "name": "EMEIS",
-      "description": "<p>L'ACCOMPAGNEMENT ET LE SOIN PERSONNALISÉS POUR CHAQUE PERSONNE FRAGILISÉE</p><p>Nous sommes 76 000 médecins, infirmiers, aides-soignants, auxiliaires de vie, rééducateurs, psychologues, cuisiniers, gouvernants, et métiers d’appui… engagés chaque jour auprès des plus fragiles :</p><p>- Au sein de nos maisons de retraite (EHPAD)<br />- Au sein de nos cliniques de soins médicaux et de réadaptation<br />- Au sein de nos cliniques de santé mentale<br />- Avec des services d’aide à domicile.</p><p>Nous proposons à chacune des personnes dont nous prenons soin un parcours sur-mesure, avec une réponse à chaque étape (de la prévention au traitement et jusqu’à la réadaptation). Nous construisons avec et pour chacune d’elles un projet de soins personnalisé qui intègre tous ses besoins (médical, psychique, humain et social) car chaque résident, patient et bénéficiaire est unique.</p><p>Chez emeis, nous sommes forces de vie.</p>",
-      "size": "10 000 salariés et plus",
-      "location": {
-        "address": "34230 Usclas-d'Hérault",
-        "geopoint": {
-          "coordinates": [
-            3.462912,
-            43.521255
-          ],
-          "type": "Point"
-        }
-      },
-      "domain": {
-        "idcc": null,
-        "opco": "Opco Santé",
-        "naf": {
-          "code": "70.10Z",
-          "label": "Activités des sièges sociaux"
-        }
-      }
-    },
-    "apply": {
-      "url": "https://emeis-career.talent-soft.com/offre-de-emploi/emploi-cuisinier-ere-en-alternance-st-clement-de-riviere-34-_41640.aspx",
-      "phone": null,
-      "recipient_id": null
-    },
-    "contract": {
-      "start": null,
-      "start_type": null,
-      "start_is_flexible": null,
-      "duration": null,
-      "type": [
-        "Apprentissage",
-        "Professionnalisation"
-      ],
-      "remote": null
-    },
-    "offer": {
-      "title": "Cuisinier.ère en alternance - St Clement de Rivière (34)",
-      "multicast": true,
-      "rome_codes": [
-        "G1606"
-      ],
-      "description": "<p>Nous mettons les petits plats dans les grands pour nos alternant.e.s en restauration ! Qui sommes-nous ? L’accompagnement et le soin personnalisés pour chaque personne fragiliséeNous sommes 83 500 médecins, infirmier.ère.s, aides-soignant.e.s, auxiliaires de vie, rééducateur.trice.s, psychologues, cuisinier.ère.s, gouvernant.e.s, et métiers d’appui… engagé.e.s chaque jour auprès des plus fragiles :· Au sein de nos maisons de retraite (EHPAD)· Au sein de nos cliniques de soins médicaux et de réadaptation· Au sein de nos cliniques de santé mentale· Avec des services d’aide à domicile.Nous proposons à chacune des personnes dont nous prenons soin un parcours sur-mesure, avec une réponse à chaque étape (de la prévention au traitement et jusqu’à la réadaptation).Nous construisons avec et pour chacune d’elles un projet de soins personnalisé qui intègre tous ses besoins (médical, psychique, humain et social) car chaque résident.e, patient.e et bénéficiaire est unique. Chez emeis, nous sommes forces de vie. Vos missions, si vous les acceptez :Vous participez à la qualité de la prestation de restauration pour nos patients et assurez leur sécurité alimentaire (contrôles de T°, traçabilité…). Au cours de votre alternance, vous pourrez être amené.e selon votre niveau de formation :Apprendre et respecter les normes HACCP en cuisine,Participer à la plonge et au nettoyage de la cuisine,Participer à la fabrication des plats en tenant compte des régimes particuliers et des préconisations de l’équipe soignante,Respecter les conditions de fabrication (traçabilité, températures et refroidissement),Dresser les préparations en respectant les zones de fabrication,Respecter les recettes mises à disposition par le.la chef.fe de cuisine,Participerez à l’amélioration de la prestation de cuisine en collaboration avec l’équipe Ce que vous aimerez chez nous :Exercer des missions utiles, porteuses de sens et d'impact ;Construire une carrière épanouissante et riche d’opportunités dans le secteur du soin ;Travailler au sein d’une équipe solidaire dans laquelle chacun compte, apprend des autres et s'entraide ;Être accompagné par un tuteur dédié, mais aussi bénéficier de l’expérience de toute une équipe ;Rejoindre une communauté d’alternant.e.s qui, comme vous, s’investit dans un métier d’avenir. Plus qu'une alternance, c'est un parcours que nous vous proposons et nous serons là pour vous aider à le construire.</p>",
-      "target_diploma": null,
-      "desired_skills": [],
-      "to_be_acquired_skills": [],
-      "access_conditions": [],
-      "publication": {
-        "creation": "2026-10-14T16:06:26.251Z",
-        "expiration": "2027-01-05T08:30:02.000Z"
       },
       "opening_count": 1,
       "status": "Active",
@@ -16111,67 +16001,68 @@
   },
   {
     "identifier": {
-      "id": "6ace3b0ed37fcd71a1ea2cf7",
-      "partner_label": "OPCO EP",
-      "partner_job_id": "6ace3b0ed37fcd71a1ea2cf7"
+      "id": "6acfa75922ce23a2ad44431d",
+      "partner_label": "Direct Emploi",
+      "partner_job_id": "54404122"
     },
-    "lba_url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6ace3b0ed37fcd71a1ea2cf7/coiffeur-coiffeuse",
+    "lba_url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6acfa75922ce23a2ad44431d/cuisinier-ère-en-alternance-st-clement-de-rivière-34",
     "workplace": {
-      "siret": "91318472700018",
-      "brand": "NEHRIA",
-      "legal_name": "NEHRIA",
-      "website": null,
-      "name": "NEHRIA",
-      "description": null,
-      "size": "1 ou 2 salariés",
+      "siret": "40125156602093",
+      "brand": null,
+      "legal_name": "EMEIS",
+      "website": "https://www.emeis-group.com/",
+      "name": "EMEIS",
+      "description": "<p>L'ACCOMPAGNEMENT ET LE SOIN PERSONNALISÉS POUR CHAQUE PERSONNE FRAGILISÉE</p><p>Nous sommes 76 000 médecins, infirmiers, aides-soignants, auxiliaires de vie, rééducateurs, psychologues, cuisiniers, gouvernants, et métiers d’appui… engagés chaque jour auprès des plus fragiles :</p><p>- Au sein de nos maisons de retraite (EHPAD)<br />- Au sein de nos cliniques de soins médicaux et de réadaptation<br />- Au sein de nos cliniques de santé mentale<br />- Avec des services d’aide à domicile.</p><p>Nous proposons à chacune des personnes dont nous prenons soin un parcours sur-mesure, avec une réponse à chaque étape (de la prévention au traitement et jusqu’à la réadaptation). Nous construisons avec et pour chacune d’elles un projet de soins personnalisé qui intègre tous ses besoins (médical, psychique, humain et social) car chaque résident, patient et bénéficiaire est unique.</p><p>Chez emeis, nous sommes forces de vie.</p>",
+      "size": "10 000 salariés et plus",
       "location": {
-        "address": "8 Place de la République 34560 Villeveyrac",
+        "address": "34230 Usclas-d'Hérault",
         "geopoint": {
           "coordinates": [
-            3.605878,
-            43.499162
+            3.462912,
+            43.521255
           ],
           "type": "Point"
         }
       },
       "domain": {
         "idcc": null,
-        "opco": "Opco entreprises de proximité",
+        "opco": "Opco Santé",
         "naf": {
-          "code": "96.02A",
-          "label": "Coiffure"
+          "code": "70.10Z",
+          "label": "Activités des sièges sociaux"
         }
       }
     },
     "apply": {
-      "url": "https://hub-alternance.opcoep.fr/jeune/je-cherche-un-emploi/offre-emploi/6ace3b0e4bc5282510f89af8",
+      "url": "https://emeis-career.talent-soft.com/offre-de-emploi/emploi-cuisinier-ere-en-alternance-st-clement-de-riviere-34-_41640.aspx",
       "phone": null,
-      "recipient_id": "partners_6ace3b0ed37fcd71a1ea2cf7"
+      "recipient_id": null
     },
     "contract": {
-      "start": "2026-10-19T00:00:00.000Z",
+      "start": null,
       "start_type": null,
       "start_is_flexible": null,
-      "duration": 24,
+      "duration": null,
       "type": [
-        "Apprentissage"
+        "Apprentissage",
+        "Professionnalisation"
       ],
       "remote": null
     },
     "offer": {
-      "title": "Coiffeur / Coiffeuse",
+      "title": "Cuisinier.ère en alternance - St Clement de Rivière (34)",
       "multicast": true,
       "rome_codes": [
-        "D1202"
+        "G1606"
       ],
-      "description": "Doté(e) d'un sens aigu de créativité, cet artiste du cheveu sculpte, colore et soigne les chevelures pour sublimer chaque client.\\nAccueille et conseille les clients en fonction de leur style et de leurs attentes\\nRéalise des coupes, des colorations et des coiffures adaptées à chaque individu\\nPropose et effectue des soins capillaires pour améliorer la santé des cheveux\\nGère les rendez-vous et l'organisation quotidienne du salon",
+      "description": "<p>Nous mettons les petits plats dans les grands pour nos alternant.e.s en restauration ! Qui sommes-nous ? L’accompagnement et le soin personnalisés pour chaque personne fragiliséeNous sommes 83 500 médecins, infirmier.ère.s, aides-soignant.e.s, auxiliaires de vie, rééducateur.trice.s, psychologues, cuisinier.ère.s, gouvernant.e.s, et métiers d’appui… engagé.e.s chaque jour auprès des plus fragiles :· Au sein de nos maisons de retraite (EHPAD)· Au sein de nos cliniques de soins médicaux et de réadaptation· Au sein de nos cliniques de santé mentale· Avec des services d’aide à domicile.Nous proposons à chacune des personnes dont nous prenons soin un parcours sur-mesure, avec une réponse à chaque étape (de la prévention au traitement et jusqu’à la réadaptation).Nous construisons avec et pour chacune d’elles un projet de soins personnalisé qui intègre tous ses besoins (médical, psychique, humain et social) car chaque résident.e, patient.e et bénéficiaire est unique. Chez emeis, nous sommes forces de vie. Vos missions, si vous les acceptez :Vous participez à la qualité de la prestation de restauration pour nos patients et assurez leur sécurité alimentaire (contrôles de T°, traçabilité…). Au cours de votre alternance, vous pourrez être amené.e selon votre niveau de formation :Apprendre et respecter les normes HACCP en cuisine,Participer à la plonge et au nettoyage de la cuisine,Participer à la fabrication des plats en tenant compte des régimes particuliers et des préconisations de l’équipe soignante,Respecter les conditions de fabrication (traçabilité, températures et refroidissement),Dresser les préparations en respectant les zones de fabrication,Respecter les recettes mises à disposition par le.la chef.fe de cuisine,Participerez à l’amélioration de la prestation de cuisine en collaboration avec l’équipe Ce que vous aimerez chez nous :Exercer des missions utiles, porteuses de sens et d'impact ;Construire une carrière épanouissante et riche d’opportunités dans le secteur du soin ;Travailler au sein d’une équipe solidaire dans laquelle chacun compte, apprend des autres et s'entraide ;Être accompagné par un tuteur dédié, mais aussi bénéficier de l’expérience de toute une équipe ;Rejoindre une communauté d’alternant.e.s qui, comme vous, s’investit dans un métier d’avenir. Plus qu'une alternance, c'est un parcours que nous vous proposons et nous serons là pour vous aider à le construire.</p>",
       "target_diploma": null,
       "desired_skills": [],
       "to_be_acquired_skills": [],
       "access_conditions": [],
       "publication": {
-        "creation": "2026-10-13T14:07:10.828Z",
-        "expiration": "2026-12-12T14:07:10.828Z"
+        "creation": "2026-10-14T16:06:26.251Z",
+        "expiration": "2027-01-05T08:30:02.000Z"
       },
       "opening_count": 1,
       "status": "Active",
