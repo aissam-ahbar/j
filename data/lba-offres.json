@@ -1,6 +1,118 @@
 [
   {
     "identifier": {
+      "id": "6b227b35c1b7c9a2b4a836ee",
+      "partner_label": "offres_emploi_lba",
+      "partner_job_id": "6b227b35c1b7c9a2b4a836ee"
+    },
+    "lba_url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6b227b35c1b7c9a2b4a836ee/employé-polyvalent-employée-polyvalente-de-restaurant",
+    "workplace": {
+      "siret": "94839448100022",
+      "brand": null,
+      "legal_name": "ATO",
+      "website": null,
+      "name": "ATO",
+      "description": "TURKISH KEBAB PİZZA GRİLL AGDE est un établissement de restauration rapide spécialisé dans la cuisine turque et les spécialités de kebab.\n\nNous proposons un environnement de travail dynamique et convivial, au sein d’une équipe motivée. Nous souhaitons accueillir un(e) apprenti(e) désireux(se) d’apprendre les métiers de la restauration, de développer ses compétences et d’acquérir une véritable expérience professionnelle.",
+      "size": "3 à 5 salariés",
+      "location": {
+        "address": "31 AVENUE GENERAL DE GAULLE 34300 AGDE",
+        "geopoint": {
+          "coordinates": [
+            3.476609,
+            43.31164
+          ],
+          "type": "Point"
+        }
+      },
+      "domain": {
+        "idcc": null,
+        "opco": "AKTO / Opco entreprises et salariés des services à forte intensité de main d'oeuvre",
+        "naf": {
+          "code": "56.10C",
+          "label": "Restauration de type rapide"
+        }
+      }
+    },
+    "apply": {
+      "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6b227b35c1b7c9a2b4a836ee/employé-polyvalent-employée-polyvalente-de-restaurant",
+      "phone": null,
+      "recipient_id": "partners_6b227b35c1b7c9a2b4a836ee"
+    },
+    "contract": {
+      "start": "2026-12-16T11:51:17.378Z",
+      "start_type": "des_que_possible",
+      "start_is_flexible": false,
+      "duration": 12,
+      "type": [
+        "Apprentissage"
+      ],
+      "remote": null
+    },
+    "offer": {
+      "title": "Employé polyvalent / Employée polyvalente de restaurant",
+      "multicast": true,
+      "rome_codes": [
+        "G1603"
+      ],
+      "description": "L'Équipier polyvalent de restauration rapide travaille principalement en fast-food, garantissant un service rapide et de qualité. Assure la préparation et la vente de produits alimentaires selon les normes d'hygiène Gère les commandes et le stock de produits frais Maintient la propreté des équipements et du lieu de travail Peut effectuer des livraisons en respectant les délais promis Fournit un service clientèle rapide et courtois Participe à la gestion quotidienne du restaurant ou du point de vente",
+      "target_diploma": {
+        "european": "3",
+        "label": "CAP, BEP (Infrabac)"
+      },
+      "desired_skills": [
+        "Avoir l'esprit d'équipe",
+        "Avoir le sens du service",
+        "Faire preuve de rigueur et de précision",
+        "Organiser son travail selon les priorités et les objectifs"
+      ],
+      "to_be_acquired_skills": [
+        "Production, Fabrication\tMettre en oeuvre les processus et les modes opératoires techniques",
+        "Production, Fabrication\tPréparer des boissons chaudes ou froides",
+        "Production, Fabrication\tPréparer ou réchauffer des pains et des viennoiseries",
+        "Production, Fabrication\tPréparer, assembler des plats simples",
+        "Production, Fabrication\tRelever, contrôler, ajuster des mesures et dosages",
+        "Production, Fabrication\tRéagir rapidement aux changements de volume de commande",
+        "Production, Fabrication\tUtiliser des équipements de cuisine spécifiques",
+        "Maintenance, Réparation\tAssurer le nettoyage des équipements et du lieu de travail",
+        "Maintenance, Réparation\tEntretenir, nettoyer un espace, un lieu, un local",
+        "Maintenance, Réparation\tRéaliser la plonge",
+        "Prévention des risques\tGérer les situations de stress en heure de pointe",
+        "Gestion des stocks\tConditionner des produits",
+        "Gestion des stocks\tRéceptionner des produits, des matières premières, vérifier la conformité d'une livraison",
+        "Transport\tLivrer une commande",
+        "Gestion administrative et comptable\tProcéder à l'encaissement",
+        "Relation client\tAssurer un service client rapide et courtois",
+        "Relation client\tRemettre la commande au client (service à l'assiette, emballage à emporter, plateau, ...)",
+        "Relation client\tRenseigner le client sur la composition des produits, allergènes, provenance",
+        "Relation client\tRéaliser un service en salle",
+        "Relation client\tRépondre aux attentes d'un client",
+        "Développement commercial\tAppliquer les promotions et les offres spéciales",
+        "Développement commercial\tAssurer une présentation attrayante des produits",
+        "Communication\tCommuniquer efficacement avec l'équipe et les clients",
+        "Organisation\tMaintenir un environnement de travail propre et organisé",
+        "Organisation\tMaintenir un environnement de travail sécurisé",
+        "Organisation\tRespecter des règles, des consignes, normes et procédures opérationnelles",
+        "Organisation\tRespecter les règles de Qualité, Hygiène, Sécurité, Santé et Environnement (QHSSE)"
+      ],
+      "access_conditions": [
+        "Cet emploi est accessible avec une formation de niveau CAP ou BEP (niveau 3 CEC) qui permet d'acquérir les compétences nécessaires pour travailler dans la restauration rapide. La formation Hygiène Alimentaire dans l'activité de restauration commerciale (HACCP) est obligatoire."
+      ],
+      "publication": {
+        "creation": "2026-12-16T11:51:17.378Z",
+        "expiration": "2027-02-16T00:00:00.000Z"
+      },
+      "opening_count": 1,
+      "status": "Active",
+      "to_applicant_questions": [
+        "Pourquoi souhaitez-vous rejoindre notre entreprise ?",
+        "Qu’aimeriez-vous apprendre à travers cette alternance ?",
+        "Décrivez vos expériences passées (stage, job, bénévolat) en lien avec ce poste."
+      ]
+    },
+    "is_delegated": false
+  },
+  {
+    "identifier": {
       "id": "6b214127d1bcee61e068332d",
       "partner_label": "offres_emploi_lba",
       "partner_job_id": "6b214127d1bcee61e068332d"
@@ -9612,6 +9724,79 @@
   },
   {
     "identifier": {
+      "id": "6b11f8744ff2f5008fffdcf2",
+      "partner_label": "Meteojob",
+      "partner_job_id": "58473519"
+    },
+    "lba_url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6b11f8744ff2f5008fffdcf2/stagiaire-ressources-humaines-h-f",
+    "workplace": {
+      "siret": null,
+      "brand": null,
+      "legal_name": null,
+      "website": null,
+      "name": "Domino RH",
+      "description": "Le groupe Domino RH se distingue depuis 26 ans sur le marché des solutions RH. Pour nous, RH signifie Richesses Humaines. Nous considérons chaque personnalité comme une valeur ajoutée que nous accompagnons dans son parcours de vie professionnelle chez nos clients. <br /> <br /> Avec 850 collaborateurs permanents, 250 agences/cabinets en France et à l'étranger et 450 MEUR de CA, nos activités travail temporaire et recrutement se structurent en branches : tertiaire « Staff », médico-social « Care », BTP, Transport Logistique, Industrie « Missions » ainsi que le réseau « Toma Intérim » et 4 marques de cabinets spécialisés. À cela s'ajoute une offre de diversification RH « Ascenso Conseil » : portage salarial, formation, évaluation, management de transition. <br />",
+      "size": null,
+      "location": {
+        "address": "34000 Montpellier",
+        "geopoint": {
+          "coordinates": [
+            3.87048,
+            43.610476
+          ],
+          "type": "Point"
+        }
+      },
+      "domain": {
+        "idcc": null,
+        "opco": null,
+        "naf": null
+      }
+    },
+    "apply": {
+      "url": "https://www.meteojob.com/jobs/58473519?utm_source=labonnealternance&utm_medium=aggregator-free&utm_campaign=alternance",
+      "phone": null,
+      "recipient_id": null
+    },
+    "contract": {
+      "start": null,
+      "start_type": null,
+      "start_is_flexible": null,
+      "duration": null,
+      "type": [
+        "Apprentissage",
+        "Professionnalisation"
+      ],
+      "remote": null
+    },
+    "offer": {
+      "title": "Stagiaire Ressources Humaines (H/F)",
+      "multicast": true,
+      "rome_codes": [
+        "M1501"
+      ],
+      "description": "Rattaché(e) à la responsable d'agence, vous aurez différentes missions : <br /> Missions administratives : <br /> - Saisie de dossiers candidats et tenue de la base de données <br /> - Gestion administrative <br /> Recrutement : <br /> - Rédaction et publication d'annonces d'emploi sur différents Jobboards <br /> - Sourcing : présélection de candidats ciblés sur CVthèques <br /> - Entretiens téléphoniques <br /> - Entretiens physiques avec un(e) chargé(e) de recrutement <br /> Missions commerciales : <br /> - Tenue d'une base de prospect <br /> - Contacts avec nos prospects <br /> - Prise de référence <br /> - Accompagnement de la prospection <br />\r\n\r\nSecteur: Recrutement et placement\r\n\r\nPoste: Assistant d'équipe Ressources Humaines et Recrutement (H/F)\r\n\r\nTemps Plein\r\n\r\nAvantages: 15 000 € - 30 000 € par an\r\n\r\n-\r\n\r\nProfil: Nous recherchons un profil dynamique et rigoureux. <br /> Niveau III (DUT, BTS, Bac+2...). Bac +2 en ressources humaines, assistanat de gestion ou équivalent. <br /> Sens de l'organisation, fiabilité, autonomie et réactivité. <br /> Travail en équipe et polyvalence. Réelle capacité d'adaptation. Maîtrise de l'outil informatique. Très bon relationnel, discrétion et sens de la confidentialité. <br />",
+      "target_diploma": {
+        "european": "5",
+        "label": "BTS, DEUST (Bac+2)"
+      },
+      "desired_skills": [],
+      "to_be_acquired_skills": [],
+      "access_conditions": [
+        "débutant à 1 an"
+      ],
+      "publication": {
+        "creation": "2026-12-03T17:47:35.177Z",
+        "expiration": "2027-02-03T17:47:35.177Z"
+      },
+      "opening_count": 1,
+      "status": "Active",
+      "to_applicant_questions": null
+    },
+    "is_delegated": false
+  },
+  {
+    "identifier": {
       "id": "6b112938a26b7a7c20a03bba",
       "partner_label": "Direct Emploi",
       "partner_job_id": "57252775"
@@ -14617,77 +14802,6 @@
   },
   {
     "identifier": {
-      "id": "6acfa757eb1fb948b46ab9d7",
-      "partner_label": "Direct Emploi",
-      "partner_job_id": "54404116"
-    },
-    "lba_url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6acfa757eb1fb948b46ab9d7/agent-e-de-maintenance-en-alternance-st-clément-de-rivière-34",
-    "workplace": {
-      "siret": "40125156602093",
-      "brand": null,
-      "legal_name": "EMEIS",
-      "website": "https://www.emeis-group.com/",
-      "name": "EMEIS",
-      "description": "<p>L'ACCOMPAGNEMENT ET LE SOIN PERSONNALISÉS POUR CHAQUE PERSONNE FRAGILISÉE</p><p>Nous sommes 76 000 médecins, infirmiers, aides-soignants, auxiliaires de vie, rééducateurs, psychologues, cuisiniers, gouvernants, et métiers d’appui… engagés chaque jour auprès des plus fragiles :</p><p>- Au sein de nos maisons de retraite (EHPAD)<br />- Au sein de nos cliniques de soins médicaux et de réadaptation<br />- Au sein de nos cliniques de santé mentale<br />- Avec des services d’aide à domicile.</p><p>Nous proposons à chacune des personnes dont nous prenons soin un parcours sur-mesure, avec une réponse à chaque étape (de la prévention au traitement et jusqu’à la réadaptation). Nous construisons avec et pour chacune d’elles un projet de soins personnalisé qui intègre tous ses besoins (médical, psychique, humain et social) car chaque résident, patient et bénéficiaire est unique.</p><p>Chez emeis, nous sommes forces de vie.</p>",
-      "size": "10 000 salariés et plus",
-      "location": {
-        "address": "34230 Usclas-d'Hérault",
-        "geopoint": {
-          "coordinates": [
-            3.462912,
-            43.521255
-          ],
-          "type": "Point"
-        }
-      },
-      "domain": {
-        "idcc": null,
-        "opco": "Opco Santé",
-        "naf": {
-          "code": "70.10Z",
-          "label": "Activités des sièges sociaux"
-        }
-      }
-    },
-    "apply": {
-      "url": "https://emeis-career.talent-soft.com/offre-de-emploi/emploi-agent-e-de-maintenance-en-alternance-st-clement-de-riviere-34-_41644.aspx",
-      "phone": null,
-      "recipient_id": null
-    },
-    "contract": {
-      "start": null,
-      "start_type": null,
-      "start_is_flexible": null,
-      "duration": null,
-      "type": [
-        "Apprentissage",
-        "Professionnalisation"
-      ],
-      "remote": null
-    },
-    "offer": {
-      "title": "Agent.e de Maintenance en alternance - St Clément de Rivière (34)",
-      "multicast": true,
-      "rome_codes": [
-        "I1309"
-      ],
-      "description": "<p>Agent.e de maintenance ou futur.e Agent.e de maintenance, et si c’était vous notre talent de demain ?Vous aimez la polyvalence de votre métier et souhaitez contribuer au bien-être et confort de nos résidents/patients ? Vous êtes au bon endroit ! Quel que soit votre parcours ou vos diplômes, nous avons une opportunité pour vous ! Nous accompagnons, grâce à la formation, les personnes désireuses d'apprendre un nouveau métier ou souhaitant entreprendre une reconversion professionnelle.Au sein d'emeis, nous recherchons avant tout des personnes engagées et enthousiastes pour rejoindre nos équipes et exercer à nos côtés une mission porteuse de sens ! Vos missions :Veiller aux respect des normes de sécurité et au confort des personnes,Tenir à jour le registre de sécurité et le carnet sanitaire,Mise en œuvre des activités de prévention et sensibilisation du personnel au risque incendie,Assurer le bon fonctionnement des équipements des installations concourant à la sécurité des personnes, des biens et de l’environnement,Piloter et assurer le suivi des entretiens préventifs prévus avec les sociétés de maintenance et les visites des bureaux de contrôle,Utiliser un logiciel GMAO dans le cadre des opérations de maintenance,Faire chiffrer les travaux correctifs pour son établissement,Assister le chargé d’affaires maintenance pour faire chiffrer les travaux d’investissement (visite avec entreprise, métrés…),Organiser, suivre et réceptionner des travaux ou des levées de réserves auprès des prestataires externes et sociétés de maintenance,Piloter l’entretien des espaces verts,Gérer les commandes et les stocks des consommables et outillages nécessaire à la maintenance du bâtiment.Assurer une bonne communication et un reporting auprès de sa Direction et du chargé d’affaire maintenance,Piloter les consommations énergétiques en lien avec la Direction d’établissement et le chargé d’affaires maintenance. Rejoindre emeis, c’est aussi trouver :Le sens et l’utilité de vos missions au quotidien ;Une équipe solidaire dans laquelle chacun compte ;L’opportunité de contribuer à la santé et au bien-être des plus fragiles ;La possibilité de développer vos compétences, diversifier vos connaissances et enrichir votre parcours à travers des formations personnalisées ;Des possibilités d’évoluer dans votre métier.</p>",
-      "target_diploma": null,
-      "desired_skills": [],
-      "to_be_acquired_skills": [],
-      "access_conditions": [],
-      "publication": {
-        "creation": "2026-10-14T16:06:26.251Z",
-        "expiration": "2027-01-05T08:30:02.000Z"
-      },
-      "opening_count": 1,
-      "status": "Active",
-      "to_applicant_questions": null
-    },
-    "is_delegated": false
-  },
-  {
-    "identifier": {
       "id": "6acfa75922ce23a2ad44431d",
       "partner_label": "Direct Emploi",
       "partner_job_id": "54404122"
@@ -14743,6 +14857,77 @@
         "G1606"
       ],
       "description": "<p>Nous mettons les petits plats dans les grands pour nos alternant.e.s en restauration ! Qui sommes-nous ? L’accompagnement et le soin personnalisés pour chaque personne fragiliséeNous sommes 83 500 médecins, infirmier.ère.s, aides-soignant.e.s, auxiliaires de vie, rééducateur.trice.s, psychologues, cuisinier.ère.s, gouvernant.e.s, et métiers d’appui… engagé.e.s chaque jour auprès des plus fragiles :· Au sein de nos maisons de retraite (EHPAD)· Au sein de nos cliniques de soins médicaux et de réadaptation· Au sein de nos cliniques de santé mentale· Avec des services d’aide à domicile.Nous proposons à chacune des personnes dont nous prenons soin un parcours sur-mesure, avec une réponse à chaque étape (de la prévention au traitement et jusqu’à la réadaptation).Nous construisons avec et pour chacune d’elles un projet de soins personnalisé qui intègre tous ses besoins (médical, psychique, humain et social) car chaque résident.e, patient.e et bénéficiaire est unique. Chez emeis, nous sommes forces de vie. Vos missions, si vous les acceptez :Vous participez à la qualité de la prestation de restauration pour nos patients et assurez leur sécurité alimentaire (contrôles de T°, traçabilité…). Au cours de votre alternance, vous pourrez être amené.e selon votre niveau de formation :Apprendre et respecter les normes HACCP en cuisine,Participer à la plonge et au nettoyage de la cuisine,Participer à la fabrication des plats en tenant compte des régimes particuliers et des préconisations de l’équipe soignante,Respecter les conditions de fabrication (traçabilité, températures et refroidissement),Dresser les préparations en respectant les zones de fabrication,Respecter les recettes mises à disposition par le.la chef.fe de cuisine,Participerez à l’amélioration de la prestation de cuisine en collaboration avec l’équipe Ce que vous aimerez chez nous :Exercer des missions utiles, porteuses de sens et d'impact ;Construire une carrière épanouissante et riche d’opportunités dans le secteur du soin ;Travailler au sein d’une équipe solidaire dans laquelle chacun compte, apprend des autres et s'entraide ;Être accompagné par un tuteur dédié, mais aussi bénéficier de l’expérience de toute une équipe ;Rejoindre une communauté d’alternant.e.s qui, comme vous, s’investit dans un métier d’avenir. Plus qu'une alternance, c'est un parcours que nous vous proposons et nous serons là pour vous aider à le construire.</p>",
+      "target_diploma": null,
+      "desired_skills": [],
+      "to_be_acquired_skills": [],
+      "access_conditions": [],
+      "publication": {
+        "creation": "2026-10-14T16:06:26.251Z",
+        "expiration": "2027-01-05T08:30:02.000Z"
+      },
+      "opening_count": 1,
+      "status": "Active",
+      "to_applicant_questions": null
+    },
+    "is_delegated": false
+  },
+  {
+    "identifier": {
+      "id": "6acfa757eb1fb948b46ab9d7",
+      "partner_label": "Direct Emploi",
+      "partner_job_id": "54404116"
+    },
+    "lba_url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6acfa757eb1fb948b46ab9d7/agent-e-de-maintenance-en-alternance-st-clément-de-rivière-34",
+    "workplace": {
+      "siret": "40125156602093",
+      "brand": null,
+      "legal_name": "EMEIS",
+      "website": "https://www.emeis-group.com/",
+      "name": "EMEIS",
+      "description": "<p>L'ACCOMPAGNEMENT ET LE SOIN PERSONNALISÉS POUR CHAQUE PERSONNE FRAGILISÉE</p><p>Nous sommes 76 000 médecins, infirmiers, aides-soignants, auxiliaires de vie, rééducateurs, psychologues, cuisiniers, gouvernants, et métiers d’appui… engagés chaque jour auprès des plus fragiles :</p><p>- Au sein de nos maisons de retraite (EHPAD)<br />- Au sein de nos cliniques de soins médicaux et de réadaptation<br />- Au sein de nos cliniques de santé mentale<br />- Avec des services d’aide à domicile.</p><p>Nous proposons à chacune des personnes dont nous prenons soin un parcours sur-mesure, avec une réponse à chaque étape (de la prévention au traitement et jusqu’à la réadaptation). Nous construisons avec et pour chacune d’elles un projet de soins personnalisé qui intègre tous ses besoins (médical, psychique, humain et social) car chaque résident, patient et bénéficiaire est unique.</p><p>Chez emeis, nous sommes forces de vie.</p>",
+      "size": "10 000 salariés et plus",
+      "location": {
+        "address": "34230 Usclas-d'Hérault",
+        "geopoint": {
+          "coordinates": [
+            3.462912,
+            43.521255
+          ],
+          "type": "Point"
+        }
+      },
+      "domain": {
+        "idcc": null,
+        "opco": "Opco Santé",
+        "naf": {
+          "code": "70.10Z",
+          "label": "Activités des sièges sociaux"
+        }
+      }
+    },
+    "apply": {
+      "url": "https://emeis-career.talent-soft.com/offre-de-emploi/emploi-agent-e-de-maintenance-en-alternance-st-clement-de-riviere-34-_41644.aspx",
+      "phone": null,
+      "recipient_id": null
+    },
+    "contract": {
+      "start": null,
+      "start_type": null,
+      "start_is_flexible": null,
+      "duration": null,
+      "type": [
+        "Apprentissage",
+        "Professionnalisation"
+      ],
+      "remote": null
+    },
+    "offer": {
+      "title": "Agent.e de Maintenance en alternance - St Clément de Rivière (34)",
+      "multicast": true,
+      "rome_codes": [
+        "I1309"
+      ],
+      "description": "<p>Agent.e de maintenance ou futur.e Agent.e de maintenance, et si c’était vous notre talent de demain ?Vous aimez la polyvalence de votre métier et souhaitez contribuer au bien-être et confort de nos résidents/patients ? Vous êtes au bon endroit ! Quel que soit votre parcours ou vos diplômes, nous avons une opportunité pour vous ! Nous accompagnons, grâce à la formation, les personnes désireuses d'apprendre un nouveau métier ou souhaitant entreprendre une reconversion professionnelle.Au sein d'emeis, nous recherchons avant tout des personnes engagées et enthousiastes pour rejoindre nos équipes et exercer à nos côtés une mission porteuse de sens ! Vos missions :Veiller aux respect des normes de sécurité et au confort des personnes,Tenir à jour le registre de sécurité et le carnet sanitaire,Mise en œuvre des activités de prévention et sensibilisation du personnel au risque incendie,Assurer le bon fonctionnement des équipements des installations concourant à la sécurité des personnes, des biens et de l’environnement,Piloter et assurer le suivi des entretiens préventifs prévus avec les sociétés de maintenance et les visites des bureaux de contrôle,Utiliser un logiciel GMAO dans le cadre des opérations de maintenance,Faire chiffrer les travaux correctifs pour son établissement,Assister le chargé d’affaires maintenance pour faire chiffrer les travaux d’investissement (visite avec entreprise, métrés…),Organiser, suivre et réceptionner des travaux ou des levées de réserves auprès des prestataires externes et sociétés de maintenance,Piloter l’entretien des espaces verts,Gérer les commandes et les stocks des consommables et outillages nécessaire à la maintenance du bâtiment.Assurer une bonne communication et un reporting auprès de sa Direction et du chargé d’affaire maintenance,Piloter les consommations énergétiques en lien avec la Direction d’établissement et le chargé d’affaires maintenance. Rejoindre emeis, c’est aussi trouver :Le sens et l’utilité de vos missions au quotidien ;Une équipe solidaire dans laquelle chacun compte ;L’opportunité de contribuer à la santé et au bien-être des plus fragiles ;La possibilité de développer vos compétences, diversifier vos connaissances et enrichir votre parcours à travers des formations personnalisées ;Des possibilités d’évoluer dans votre métier.</p>",
       "target_diploma": null,
       "desired_skills": [],
       "to_be_acquired_skills": [],
