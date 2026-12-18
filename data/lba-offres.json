@@ -5259,6 +5259,154 @@
   },
   {
     "identifier": {
+      "id": "6b246ca24a20adeb854904dd",
+      "partner_label": "France Travail",
+      "partner_job_id": "217TJJF"
+    },
+    "lba_url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6b246ca24a20adeb854904dd/auxiliaire-de-vie-en-alternance-grande-dépendance-h-f",
+    "workplace": {
+      "siret": "45105338302189",
+      "brand": null,
+      "legal_name": "VITALLIANCE",
+      "website": null,
+      "name": "VITALLIANCE",
+      "description": null,
+      "size": "5 000 à 9 999 salariés",
+      "location": {
+        "address": "34140 Loupian",
+        "geopoint": {
+          "coordinates": [
+            3.626491,
+            43.439678
+          ],
+          "type": "Point"
+        }
+      },
+      "domain": {
+        "idcc": 3127,
+        "opco": "Opco entreprises de proximité",
+        "naf": {
+          "code": "88.10A",
+          "label": "Aide à domicile"
+        }
+      }
+    },
+    "apply": {
+      "url": "https://candidat.francetravail.fr/offres/recherche/detail/217TJJF",
+      "phone": null,
+      "recipient_id": null
+    },
+    "contract": {
+      "start": null,
+      "start_type": null,
+      "start_is_flexible": null,
+      "duration": 12,
+      "type": [
+        "Professionnalisation"
+      ],
+      "remote": null
+    },
+    "offer": {
+      "title": "Auxiliaire de vie en alternance - Grande Dépendance (H/F)",
+      "multicast": true,
+      "rome_codes": [
+        "K1302"
+      ],
+      "description": "Rejoignez Vitalliance, le leader de l'aide à domicile en France ! Avec plus de 237 agences et 11000 collaborateurs.\nVitalliance est une société à mission notre raison d'être est :\n\"Prendre soin des personnes en perte d'autonomie et bâtir ensemble une société du mieux vivre à domicile accessible à tous.\"\nNotre mot d'ordre : Savoir être là.\n\nMissions :\nVous souhaitez donner un nouveau sens à votre carrière ?\nVotre mission, en tant qu'auxiliaire de vie (ADV) en contrat d'apprentissage ou professionnalisation, vous êtes un véritable partenaire de vie pour les personnes accompagnées, notamment auprès d'un jeune homme tétraplégique sur la commune de LOUPIAN. \n\nConcrètement, vous serez amené(e) à en binôme :\nAccompagner les personnes en situation de handicap ou âgées dans les actes de la vie quotidienne : lever, coucher, hygiène, mobilité, repas, courses, soutien moral...\nAdapter votre communication, votre rythme et vos gestes selon les besoins uniques de chaque bénéficiaire, dans le respect de sa dignité et de son intimité.\nÊtre attentif(ve) aux attentes de la personne et de ses proches, et contribuer à son bien-être et à son autonomie.\nIncarner au quotidien notre raison d'être : « Savoir être là », avec écoute, respect et bienveillance.\n\nProfil recherché :\nMême sans expérience ni diplôme, nous vous accompagnons pas à pas dans votre reconversion vers un métier humain et porteur de sens.Nous recherchons des personnes capables de :\nFaire preuve d'empathie, de patience et de respect\nÊtre à l'écoute et savoir s'adapter aux situations imprévues\nÊtre fiable, ponctuel(le) et responsable\n\nContrat et Avantages :\nCe que nous offrons : Chez Vitalliance, nous savons que prendre soin des autres commence par prendre soin de vous .\nUn contrat d'apprentissage ou professionnalisation : temps plein\nUne rémunération valorisante : salaire en fonction du smic 78 à 100 %\nDes déplacements indemnisés : remboursement intégral du titre de transport ou 0,40\n€/km + temps de trajet payé  (selon règles internes)\nUne mutuelle moderne, avantageuse et rapide, prise en charge à 50 %.\nUn service social dédié pour vous accompagner dans vos démarches personnelles\net professionnelles.\nDes événements réguliers pour rencontrer, échanger et créer du lien avec vos\ncollègues.\nDe vraies perspectives d'évolution grâce à notre centre de formation interne. (ADV\nFormateur, ADV Référent, ADV Contrôleur Qualité)\nRejoindre Vitalliance, c'est intégrer une équipe engagée, humaine et solidaire.\nC'est donner du sens à votre métier, et participer à une aventure collective : construire une société plus inclusive et bienveillante.\n\nChez Vitalliance, nous reconnaissons les compétences des personnes en situation de handicap et leur donnons les moyens d'exprimer tous leurs talents.\n\n\nDans le cadre de notre processus de recrutement, un premier échange téléphonique peut être réalisé par un assistant virtuel. Cet échange nous permet de mieux comprendre votre profil avant un contact avec notre équipe, qui reste pleinement impliquée dans le suivi de votre candidature.",
+      "target_diploma": null,
+      "desired_skills": [],
+      "to_be_acquired_skills": [
+        "Effectuer les courses d'une personne",
+        "Surveiller l'état de santé d'une personne"
+      ],
+      "access_conditions": [],
+      "publication": {
+        "creation": "2026-12-17T16:29:57.406Z",
+        "expiration": "2027-02-17T16:29:57.406Z"
+      },
+      "opening_count": 1,
+      "status": "Active",
+      "to_applicant_questions": null
+    },
+    "is_delegated": false
+  },
+  {
+    "identifier": {
+      "id": "6b246ca24a20adeb854904d7",
+      "partner_label": "France Travail",
+      "partner_job_id": "217SSGJ"
+    },
+    "lba_url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6b246ca24a20adeb854904d7/alternant-en-maintenance-des-bâtiments-h-f",
+    "workplace": {
+      "siret": "47080135800016",
+      "brand": null,
+      "legal_name": "CLINIQUE CLEMENTVILLE",
+      "website": null,
+      "name": "CLINIQUE CLEMENTVILLE",
+      "description": null,
+      "size": "250 à 499 salariés",
+      "location": {
+        "address": "34000 Montpellier",
+        "geopoint": {
+          "coordinates": [
+            3.87048,
+            43.610476
+          ],
+          "type": "Point"
+        }
+      },
+      "domain": {
+        "idcc": null,
+        "opco": "Opco Santé",
+        "naf": {
+          "code": "86.10Z",
+          "label": "Activités hospitalières"
+        }
+      }
+    },
+    "apply": {
+      "url": "https://candidat.francetravail.fr/offres/recherche/detail/217SSGJ",
+      "phone": null,
+      "recipient_id": null
+    },
+    "contract": {
+      "start": null,
+      "start_type": null,
+      "start_is_flexible": null,
+      "duration": 12,
+      "type": [
+        "Apprentissage"
+      ],
+      "remote": null
+    },
+    "offer": {
+      "title": "Alternant en maintenance des bâtiments (H/F)",
+      "multicast": true,
+      "rome_codes": [
+        "I1203"
+      ],
+      "description": "Au sein du service technique, vous participerez aux missions suivantes :\n- Maintenance générale des bâtiments,\n- Relevé et suivi des travaux à effectuer inscrits sur le logiciel des pannes,\n- Assistance, conseil et formation des équipes, des utilisateurs, spécifiques au domaine d'activité,\n- Établissement / actualisation et mise en œuvre de procédures, protocoles, consignes, spécifiques à son domaine,\n- Maintenance / prévention des matériels, équipements, systèmes, dans son domaine,\n- Mise en conformité des installations, en application des normes et règlementations en vigueur,\n- Planification des activités / interventions internes/externes, spécifiques au domaine d'activité,\n- Tenue à jour des données / des fichiers relatifs au domaine d'activité,\n- Réalisation de divers travaux de remplacement d'appareillages électriques ( en fonction de l'habilitation), pose d'ampoules...,\n- Recensement / constat et analyse d'anomalies, de pannes, de dysfonctionnements des matériels, équipements, installations spécifiques au domaine d'activité,\n- Suivi des contrôles et des organismes agréés,\n- Veille spécifique à son domaine d'activité,\n- Manutention diverses.",
+      "target_diploma": null,
+      "desired_skills": [],
+      "to_be_acquired_skills": [
+        "Constater une panne sur une installation (éclairage, chauffage, sanitaires)",
+        "Contrôler la qualité des installations électriques",
+        "Entretenir l'installation sanitaire, de chauffage et de production d'eau chaude",
+        "Réparer ou remplacer les poignées, vitres, rails de portes ou de fenêtres"
+      ],
+      "access_conditions": [],
+      "publication": {
+        "creation": "2026-12-17T08:56:19.360Z",
+        "expiration": "2027-02-17T08:56:19.360Z"
+      },
+      "opening_count": 1,
+      "status": "Active",
+      "to_applicant_questions": null
+    },
+    "is_delegated": false
+  },
+  {
+    "identifier": {
       "id": "6b21c9934a20adeb8548f7f9",
       "partner_label": "France Travail",
       "partner_job_id": "217RQLH"
@@ -5336,151 +5484,6 @@
   },
   {
     "identifier": {
-      "id": "6b1c83862520638729899794",
-      "partner_label": "France Travail",
-      "partner_job_id": "217NPNV"
-    },
-    "lba_url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6b1c83862520638729899794/alternant-en-maintenance-des-bâtiments-h-f",
-    "workplace": {
-      "siret": "47080135800016",
-      "brand": null,
-      "legal_name": "CLINIQUE CLEMENTVILLE",
-      "website": null,
-      "name": "CLINIQUE CLEMENTVILLE",
-      "description": null,
-      "size": "250 à 499 salariés",
-      "location": {
-        "address": "34000 Montpellier",
-        "geopoint": {
-          "coordinates": [
-            3.87048,
-            43.610476
-          ],
-          "type": "Point"
-        }
-      },
-      "domain": {
-        "idcc": null,
-        "opco": "Opco Santé",
-        "naf": {
-          "code": "86.10Z",
-          "label": "Activités hospitalières"
-        }
-      }
-    },
-    "apply": {
-      "url": "https://candidat.francetravail.fr/offres/recherche/detail/217NPNV",
-      "phone": null,
-      "recipient_id": null
-    },
-    "contract": {
-      "start": null,
-      "start_type": null,
-      "start_is_flexible": null,
-      "duration": 12,
-      "type": [
-        "Apprentissage"
-      ],
-      "remote": null
-    },
-    "offer": {
-      "title": "Alternant en maintenance des bâtiments (H/F)",
-      "multicast": true,
-      "rome_codes": [
-        "I1203"
-      ],
-      "description": "Au sein du service technique, vous participerez aux missions suivantes :\n- Maintenance générale des bâtiments,\n- Relevé et suivi des travaux à effectuer inscrits sur le logiciel des pannes,\n- Assistance, conseil et formation des équipes, des utilisateurs, spécifiques au domaine d'activité,\n- Établissement / actualisation et mise en œuvre de procédures, protocoles, consignes, spécifiques à son domaine,\n- Maintenance / prévention des matériels, équipements, systèmes, dans son domaine,\n- Mise en conformité des installations, en application des normes et règlementations en vigueur,\n- Planification des activités / interventions internes/externes, spécifiques au domaine d'activité,\n- Tenue à jour des données / des fichiers relatifs au domaine d'activité,\n- Réalisation de divers travaux de remplacement d'appareillages électriques ( en fonction de l'habilitation), pose d'ampoules...,\n- Recensement / constat et analyse d'anomalies, de pannes, de dysfonctionnements des matériels, équipements, installations spécifiques au domaine d'activité,\n- Suivi des contrôles et des organismes agréés,\n- Veille spécifique à son domaine d'activité,\n- Manutention diverses.",
-      "target_diploma": null,
-      "desired_skills": [],
-      "to_be_acquired_skills": [
-        "Constater une panne sur une installation (éclairage, chauffage, sanitaires)",
-        "Contrôler la qualité des installations électriques",
-        "Entretenir l'installation sanitaire, de chauffage et de production d'eau chaude",
-        "Réparer ou remplacer les poignées, vitres, rails de portes ou de fenêtres"
-      ],
-      "access_conditions": [],
-      "publication": {
-        "creation": "2026-12-11T12:20:48.489Z",
-        "expiration": "2027-02-11T12:20:48.489Z"
-      },
-      "opening_count": 1,
-      "status": "Active",
-      "to_applicant_questions": null
-    },
-    "is_delegated": false
-  },
-  {
-    "identifier": {
-      "id": "6b173d6f2cebe08e43e78bef",
-      "partner_label": "France Travail",
-      "partner_job_id": "9559398"
-    },
-    "lba_url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6b173d6f2cebe08e43e78bef/super-u-employé-employée-de-rayon-h-f",
-    "workplace": {
-      "siret": null,
-      "brand": null,
-      "legal_name": null,
-      "website": null,
-      "name": "Super U",
-      "description": null,
-      "size": null,
-      "location": {
-        "address": "34190 Ganges",
-        "geopoint": {
-          "coordinates": [
-            3.710699,
-            43.937614
-          ],
-          "type": "Point"
-        }
-      },
-      "domain": {
-        "idcc": null,
-        "opco": null,
-        "naf": {
-          "code": "46.17A",
-          "label": "Centrales d'achat alimentaires"
-        }
-      }
-    },
-    "apply": {
-      "url": "https://offres.u-emploi.com/fr/annonce/4724773-apprenti-employe-commercial-hf-34190-ganges?s_o=France+Travail&s_b=DigitalRecruiters",
-      "phone": null,
-      "recipient_id": null
-    },
-    "contract": {
-      "start": null,
-      "start_type": null,
-      "start_is_flexible": null,
-      "duration": 12,
-      "type": [
-        "Professionnalisation"
-      ],
-      "remote": null
-    },
-    "offer": {
-      "title": "Super U - Employé / Employée de rayon (H/F)",
-      "multicast": true,
-      "rome_codes": [
-        "D1507"
-      ],
-      "description": "Ce que nous vous proposons ? Plus qu'une formation, un métier d'avenir !\nSous la supervision de votre tuteur, vous optimisez le rayon et la gestion des stocks. En collaboration avec l'équipe, vous perfectionnez vos techniques de vente et vous assurez la satisfaction des clients.\n\nAssure la logistique et la gestion des marchandises\nSuivi des opérations saisonnières / Valorisation de la présentation du rayon\nConseil et fidélisation des clients / Partage des offres promotionnelles\n\nVotre sommet chez U : des valeurs pour grandir ensemble\nVous avez envie de vous investir dans un métier passionnant et un emploi d'avenir. Nous vous aidons à vous épanouir au quotidien et à avancer dans votre projet professionnel.\nDes questions ? On vous dit tout sur le métier d'employé commercial suivez le lien -&gt; https://urlr.me/5PNxj\nChez U, tout commence avec vous\nVous, qui êtes.\n\nPrêt à prendre des initiatives pour vous épanouir dans votre environnement professionnel\nAdepte du travail d'équipe, c'est le collectif qui vous fait vibrer\nRigoureux, enthousiaste et attentif à la clientèle\n\nCe qui fait notre différence ? Notre approche de la formation autrement !\n\nUn apprentissage pratique pour vous former au plus près de votre futur métier !\nDes rencontres avec nos partenaires locaux.\n\nVous aider à vous réaliser et atteindre votre sommet, c'est ça, être Commerçants autrement.\nÇa vous tente et vous voulez atteindre votre sommet à nos côtés ? Postulez !\nTous nos postes sont ouverts aux personnes en situation de handicap.",
-      "target_diploma": null,
-      "desired_skills": [],
-      "to_be_acquired_skills": [],
-      "access_conditions": [],
-      "publication": {
-        "creation": "2026-12-07T21:16:12.720Z",
-        "expiration": "2027-02-07T21:16:12.720Z"
-      },
-      "opening_count": 1,
-      "status": "Active",
-      "to_applicant_questions": null
-    },
-    "is_delegated": false
-  },
-  {
-    "identifier": {
       "id": "6b173d6f2cebe08e43e78bee",
       "partner_label": "France Travail",
       "partner_job_id": "217JHYX"
@@ -5546,83 +5549,6 @@
       "publication": {
         "creation": "2026-12-07T15:38:21.360Z",
         "expiration": "2027-02-07T15:38:21.360Z"
-      },
-      "opening_count": 1,
-      "status": "Active",
-      "to_applicant_questions": null
-    },
-    "is_delegated": false
-  },
-  {
-    "identifier": {
-      "id": "6b188f192cebe08e43e792e5",
-      "partner_label": "France Travail",
-      "partner_job_id": "217HFCM"
-    },
-    "lba_url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6b188f192cebe08e43e792e5/alternant-e-en-master-ess-fundraising-h-f",
-    "workplace": {
-      "siret": "77605625100049",
-      "brand": null,
-      "legal_name": "ASSOCIATION DIOCESAINE DE MONTPELLIER",
-      "website": null,
-      "name": "ASSOCIATION DIOCESAINE DE MONTPELLIER",
-      "description": null,
-      "size": "50 à 99 salariés",
-      "location": {
-        "address": "34000 Montpellier",
-        "geopoint": {
-          "coordinates": [
-            3.87048,
-            43.610476
-          ],
-          "type": "Point"
-        }
-      },
-      "domain": {
-        "idcc": null,
-        "opco": "AKTO / Opco entreprises et salariés des services à forte intensité de main d'oeuvre",
-        "naf": {
-          "code": "94.91Z",
-          "label": "Activités des organisations religieuses"
-        }
-      }
-    },
-    "apply": {
-      "url": "https://candidat.francetravail.fr/offres/recherche/detail/217HFCM",
-      "phone": null,
-      "recipient_id": null
-    },
-    "contract": {
-      "start": null,
-      "start_type": null,
-      "start_is_flexible": null,
-      "duration": 12,
-      "type": [
-        "Apprentissage"
-      ],
-      "remote": null
-    },
-    "offer": {
-      "title": "Alternant-e en Master ESS - Fundraising (H/F)",
-      "multicast": true,
-      "rome_codes": [
-        "M1705"
-      ],
-      "description": "Notre service Ressources financières cherche un-e alternant-e pour développer sa collecte :\n→ stratégie de fundraising et campagnes de dons\n→ relation avec les donateurs et fidélisation\n→ legs et successions\n→ dons en ligne, tableaux de bord et outils numériques\n→ accompagnement des paroisses\n\nLe profil : un Master Économie sociale et solidaire (M1 ou M2), idéalement le parcours ACAP.\nLe poste : 12 ou 24 mois en apprentissage ou contrat pro, à la Maison diocésaine de Montpellier, dès que possible.\n\nUne vraie expérience de fundraising, complète, au cœur d'une organisation qui en dépend entièrement.",
-      "target_diploma": null,
-      "desired_skills": [],
-      "to_be_acquired_skills": [
-        "Mettre en place des solutions d'amélioration de la performance",
-        "Rédiger un rapport, un compte rendu d'activité",
-        "Analyser les tendances de consommation des clients",
-        "Concevoir des supports de communication et d'image",
-        "Développer l'image et la notoriété de la structure",
-        "Elaborer une stratégie de marketing digital"
-      ],
-      "access_conditions": [],
-      "publication": {
-        "creation": "2026-12-04T18:51:07.005Z",
-        "expiration": "2027-02-04T18:51:07.005Z"
       },
       "opening_count": 1,
       "status": "Active",
@@ -6893,82 +6819,6 @@
   },
   {
     "identifier": {
-      "id": "6ae52575bfbdb64c1a6ae2c6",
-      "partner_label": "France Travail",
-      "partner_job_id": "215WGDL"
-    },
-    "lba_url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6ae52575bfbdb64c1a6ae2c6/apprenti-boulanger-h-f",
-    "workplace": {
-      "siret": "99251902500017",
-      "brand": "BOULANGERIE FEUILLETTE",
-      "legal_name": "BOULANGERIE -F- BALARUC LES BAINS",
-      "website": null,
-      "name": "BOULANGERIE -F- BALARUC LES BAINS",
-      "description": null,
-      "size": "Non diffusé",
-      "location": {
-        "address": "34540 Balaruc-les-Bains",
-        "geopoint": {
-          "coordinates": [
-            3.690774,
-            43.446804
-          ],
-          "type": "Point"
-        }
-      },
-      "domain": {
-        "idcc": null,
-        "opco": "AKTO / Opco entreprises et salariés des services à forte intensité de main d'oeuvre",
-        "naf": {
-          "code": "56.10C",
-          "label": "Restauration de type rapide"
-        }
-      }
-    },
-    "apply": {
-      "url": "https://candidat.francetravail.fr/offres/recherche/detail/215WGDL",
-      "phone": null,
-      "recipient_id": null
-    },
-    "contract": {
-      "start": null,
-      "start_type": null,
-      "start_is_flexible": null,
-      "duration": 24,
-      "type": [
-        "Apprentissage"
-      ],
-      "remote": null
-    },
-    "offer": {
-      "title": "Apprenti boulanger (H/F)",
-      "multicast": true,
-      "rome_codes": [
-        "D1102"
-      ],
-      "description": "CONTRAT D'APPRENTISSAGE\n\nRejoignez une équipe dynamique et passionnée chez « Feuillette », la célèbre enseigne de boulangerie pâtisserie. Depuis 10 ans, Feuillette se développe dans toute la France. Nous comptons plus de 100 magasins sur tout le territoire.\n\nNous recrutons 1 apprenti boulanger (H/F)\nVous souhaitez apprendre le métier de boulanger dans un environnement structuré, exigeant et bienveillant. Vous êtes motivé(e), curieux(se) et avez envie de progresser aux côtés de professionnels passionnés ? Rejoignez l'aventure Feuillette !\n\nAccompagné(e) par l'équipe boulangerie, vous participerez progressivement à :\nLa fabrication des produits de boulangerie dans le respect des fiches techniques.\nLe pétrissage, le façonnage et la cuisson des pains et viennoiseries.\nLe respect des règles d'hygiène et de sécurité alimentaire (HACCP).\nL'organisation et le nettoyage du laboratoire.\nLa coordination avec l'équipe de vente pour assurer la fraîcheur et la disponibilité des produits.\n\nIntégration :\nVous bénéficierez d'un parcours de formation et d'accompagnement adapté à votre diplôme et à votre niveau, en lien avec votre centre de formation.\nChez Feuillette, l'apprentissage est un véritable tremplin vers l'emploi : une embauche en CDI pourra être envisagée à l'issue de votre contrat, selon votre engagement.\n\nAvantages :\n-30 % de réduction sur les produits Feuillette (hors promotions)\n1 baguette offerte chaque jour travaillé\nIndemnité de blanchissage\n\nMerci de préciser votre motivation pour l'apprentissage du métier de boulanger par une lettre de motivation avec arguments",
-      "target_diploma": null,
-      "desired_skills": [],
-      "to_be_acquired_skills": [
-        "Caractéristiques des farines levure, additifs",
-        "Entretenir, nettoyer un espace, un lieu, un local",
-        "Entretenir un équipement, une machine, une installation",
-        "Bouler et effectuer la tourne ou le façonnage des pâtons",
-        "Cuire des pièces de viennoiserie"
-      ],
-      "access_conditions": [],
-      "publication": {
-        "creation": "2026-10-30T11:13:33.292Z",
-        "expiration": "2026-12-30T11:13:33.292Z"
-      },
-      "opening_count": 1,
-      "status": "Active",
-      "to_applicant_questions": null
-    },
-    "is_delegated": false
-  },
-  {
-    "identifier": {
       "id": "6ae52575bfbdb64c1a6ae2c4",
       "partner_label": "France Travail",
       "partner_job_id": "215WBLR"
@@ -7178,6 +7028,154 @@
       "publication": {
         "creation": "2026-10-26T10:25:48.778Z",
         "expiration": "2026-12-26T10:25:48.778Z"
+      },
+      "opening_count": 1,
+      "status": "Active",
+      "to_applicant_questions": null
+    },
+    "is_delegated": false
+  },
+  {
+    "identifier": {
+      "id": "6b246ca24a20adeb854904dd",
+      "partner_label": "France Travail",
+      "partner_job_id": "217TJJF"
+    },
+    "lba_url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6b246ca24a20adeb854904dd/auxiliaire-de-vie-en-alternance-grande-dépendance-h-f",
+    "workplace": {
+      "siret": "45105338302189",
+      "brand": null,
+      "legal_name": "VITALLIANCE",
+      "website": null,
+      "name": "VITALLIANCE",
+      "description": null,
+      "size": "5 000 à 9 999 salariés",
+      "location": {
+        "address": "34140 Loupian",
+        "geopoint": {
+          "coordinates": [
+            3.626491,
+            43.439678
+          ],
+          "type": "Point"
+        }
+      },
+      "domain": {
+        "idcc": 3127,
+        "opco": "Opco entreprises de proximité",
+        "naf": {
+          "code": "88.10A",
+          "label": "Aide à domicile"
+        }
+      }
+    },
+    "apply": {
+      "url": "https://candidat.francetravail.fr/offres/recherche/detail/217TJJF",
+      "phone": null,
+      "recipient_id": null
+    },
+    "contract": {
+      "start": null,
+      "start_type": null,
+      "start_is_flexible": null,
+      "duration": 12,
+      "type": [
+        "Professionnalisation"
+      ],
+      "remote": null
+    },
+    "offer": {
+      "title": "Auxiliaire de vie en alternance - Grande Dépendance (H/F)",
+      "multicast": true,
+      "rome_codes": [
+        "K1302"
+      ],
+      "description": "Rejoignez Vitalliance, le leader de l'aide à domicile en France ! Avec plus de 237 agences et 11000 collaborateurs.\nVitalliance est une société à mission notre raison d'être est :\n\"Prendre soin des personnes en perte d'autonomie et bâtir ensemble une société du mieux vivre à domicile accessible à tous.\"\nNotre mot d'ordre : Savoir être là.\n\nMissions :\nVous souhaitez donner un nouveau sens à votre carrière ?\nVotre mission, en tant qu'auxiliaire de vie (ADV) en contrat d'apprentissage ou professionnalisation, vous êtes un véritable partenaire de vie pour les personnes accompagnées, notamment auprès d'un jeune homme tétraplégique sur la commune de LOUPIAN. \n\nConcrètement, vous serez amené(e) à en binôme :\nAccompagner les personnes en situation de handicap ou âgées dans les actes de la vie quotidienne : lever, coucher, hygiène, mobilité, repas, courses, soutien moral...\nAdapter votre communication, votre rythme et vos gestes selon les besoins uniques de chaque bénéficiaire, dans le respect de sa dignité et de son intimité.\nÊtre attentif(ve) aux attentes de la personne et de ses proches, et contribuer à son bien-être et à son autonomie.\nIncarner au quotidien notre raison d'être : « Savoir être là », avec écoute, respect et bienveillance.\n\nProfil recherché :\nMême sans expérience ni diplôme, nous vous accompagnons pas à pas dans votre reconversion vers un métier humain et porteur de sens.Nous recherchons des personnes capables de :\nFaire preuve d'empathie, de patience et de respect\nÊtre à l'écoute et savoir s'adapter aux situations imprévues\nÊtre fiable, ponctuel(le) et responsable\n\nContrat et Avantages :\nCe que nous offrons : Chez Vitalliance, nous savons que prendre soin des autres commence par prendre soin de vous .\nUn contrat d'apprentissage ou professionnalisation : temps plein\nUne rémunération valorisante : salaire en fonction du smic 78 à 100 %\nDes déplacements indemnisés : remboursement intégral du titre de transport ou 0,40\n€/km + temps de trajet payé  (selon règles internes)\nUne mutuelle moderne, avantageuse et rapide, prise en charge à 50 %.\nUn service social dédié pour vous accompagner dans vos démarches personnelles\net professionnelles.\nDes événements réguliers pour rencontrer, échanger et créer du lien avec vos\ncollègues.\nDe vraies perspectives d'évolution grâce à notre centre de formation interne. (ADV\nFormateur, ADV Référent, ADV Contrôleur Qualité)\nRejoindre Vitalliance, c'est intégrer une équipe engagée, humaine et solidaire.\nC'est donner du sens à votre métier, et participer à une aventure collective : construire une société plus inclusive et bienveillante.\n\nChez Vitalliance, nous reconnaissons les compétences des personnes en situation de handicap et leur donnons les moyens d'exprimer tous leurs talents.\n\n\nDans le cadre de notre processus de recrutement, un premier échange téléphonique peut être réalisé par un assistant virtuel. Cet échange nous permet de mieux comprendre votre profil avant un contact avec notre équipe, qui reste pleinement impliquée dans le suivi de votre candidature.",
+      "target_diploma": null,
+      "desired_skills": [],
+      "to_be_acquired_skills": [
+        "Effectuer les courses d'une personne",
+        "Surveiller l'état de santé d'une personne"
+      ],
+      "access_conditions": [],
+      "publication": {
+        "creation": "2026-12-17T16:29:57.406Z",
+        "expiration": "2027-02-17T16:29:57.406Z"
+      },
+      "opening_count": 1,
+      "status": "Active",
+      "to_applicant_questions": null
+    },
+    "is_delegated": false
+  },
+  {
+    "identifier": {
+      "id": "6b246ca24a20adeb854904d7",
+      "partner_label": "France Travail",
+      "partner_job_id": "217SSGJ"
+    },
+    "lba_url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6b246ca24a20adeb854904d7/alternant-en-maintenance-des-bâtiments-h-f",
+    "workplace": {
+      "siret": "47080135800016",
+      "brand": null,
+      "legal_name": "CLINIQUE CLEMENTVILLE",
+      "website": null,
+      "name": "CLINIQUE CLEMENTVILLE",
+      "description": null,
+      "size": "250 à 499 salariés",
+      "location": {
+        "address": "34000 Montpellier",
+        "geopoint": {
+          "coordinates": [
+            3.87048,
+            43.610476
+          ],
+          "type": "Point"
+        }
+      },
+      "domain": {
+        "idcc": null,
+        "opco": "Opco Santé",
+        "naf": {
+          "code": "86.10Z",
+          "label": "Activités hospitalières"
+        }
+      }
+    },
+    "apply": {
+      "url": "https://candidat.francetravail.fr/offres/recherche/detail/217SSGJ",
+      "phone": null,
+      "recipient_id": null
+    },
+    "contract": {
+      "start": null,
+      "start_type": null,
+      "start_is_flexible": null,
+      "duration": 12,
+      "type": [
+        "Apprentissage"
+      ],
+      "remote": null
+    },
+    "offer": {
+      "title": "Alternant en maintenance des bâtiments (H/F)",
+      "multicast": true,
+      "rome_codes": [
+        "I1203"
+      ],
+      "description": "Au sein du service technique, vous participerez aux missions suivantes :\n- Maintenance générale des bâtiments,\n- Relevé et suivi des travaux à effectuer inscrits sur le logiciel des pannes,\n- Assistance, conseil et formation des équipes, des utilisateurs, spécifiques au domaine d'activité,\n- Établissement / actualisation et mise en œuvre de procédures, protocoles, consignes, spécifiques à son domaine,\n- Maintenance / prévention des matériels, équipements, systèmes, dans son domaine,\n- Mise en conformité des installations, en application des normes et règlementations en vigueur,\n- Planification des activités / interventions internes/externes, spécifiques au domaine d'activité,\n- Tenue à jour des données / des fichiers relatifs au domaine d'activité,\n- Réalisation de divers travaux de remplacement d'appareillages électriques ( en fonction de l'habilitation), pose d'ampoules...,\n- Recensement / constat et analyse d'anomalies, de pannes, de dysfonctionnements des matériels, équipements, installations spécifiques au domaine d'activité,\n- Suivi des contrôles et des organismes agréés,\n- Veille spécifique à son domaine d'activité,\n- Manutention diverses.",
+      "target_diploma": null,
+      "desired_skills": [],
+      "to_be_acquired_skills": [
+        "Constater une panne sur une installation (éclairage, chauffage, sanitaires)",
+        "Contrôler la qualité des installations électriques",
+        "Entretenir l'installation sanitaire, de chauffage et de production d'eau chaude",
+        "Réparer ou remplacer les poignées, vitres, rails de portes ou de fenêtres"
+      ],
+      "access_conditions": [],
+      "publication": {
+        "creation": "2026-12-17T08:56:19.360Z",
+        "expiration": "2027-02-17T08:56:19.360Z"
       },
       "opening_count": 1,
       "status": "Active",
@@ -7761,81 +7759,6 @@
   },
   {
     "identifier": {
-      "id": "6b1c83862520638729899794",
-      "partner_label": "France Travail",
-      "partner_job_id": "217NPNV"
-    },
-    "lba_url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6b1c83862520638729899794/alternant-en-maintenance-des-bâtiments-h-f",
-    "workplace": {
-      "siret": "47080135800016",
-      "brand": null,
-      "legal_name": "CLINIQUE CLEMENTVILLE",
-      "website": null,
-      "name": "CLINIQUE CLEMENTVILLE",
-      "description": null,
-      "size": "250 à 499 salariés",
-      "location": {
-        "address": "34000 Montpellier",
-        "geopoint": {
-          "coordinates": [
-            3.87048,
-            43.610476
-          ],
-          "type": "Point"
-        }
-      },
-      "domain": {
-        "idcc": null,
-        "opco": "Opco Santé",
-        "naf": {
-          "code": "86.10Z",
-          "label": "Activités hospitalières"
-        }
-      }
-    },
-    "apply": {
-      "url": "https://candidat.francetravail.fr/offres/recherche/detail/217NPNV",
-      "phone": null,
-      "recipient_id": null
-    },
-    "contract": {
-      "start": null,
-      "start_type": null,
-      "start_is_flexible": null,
-      "duration": 12,
-      "type": [
-        "Apprentissage"
-      ],
-      "remote": null
-    },
-    "offer": {
-      "title": "Alternant en maintenance des bâtiments (H/F)",
-      "multicast": true,
-      "rome_codes": [
-        "I1203"
-      ],
-      "description": "Au sein du service technique, vous participerez aux missions suivantes :\n- Maintenance générale des bâtiments,\n- Relevé et suivi des travaux à effectuer inscrits sur le logiciel des pannes,\n- Assistance, conseil et formation des équipes, des utilisateurs, spécifiques au domaine d'activité,\n- Établissement / actualisation et mise en œuvre de procédures, protocoles, consignes, spécifiques à son domaine,\n- Maintenance / prévention des matériels, équipements, systèmes, dans son domaine,\n- Mise en conformité des installations, en application des normes et règlementations en vigueur,\n- Planification des activités / interventions internes/externes, spécifiques au domaine d'activité,\n- Tenue à jour des données / des fichiers relatifs au domaine d'activité,\n- Réalisation de divers travaux de remplacement d'appareillages électriques ( en fonction de l'habilitation), pose d'ampoules...,\n- Recensement / constat et analyse d'anomalies, de pannes, de dysfonctionnements des matériels, équipements, installations spécifiques au domaine d'activité,\n- Suivi des contrôles et des organismes agréés,\n- Veille spécifique à son domaine d'activité,\n- Manutention diverses.",
-      "target_diploma": null,
-      "desired_skills": [],
-      "to_be_acquired_skills": [
-        "Constater une panne sur une installation (éclairage, chauffage, sanitaires)",
-        "Contrôler la qualité des installations électriques",
-        "Entretenir l'installation sanitaire, de chauffage et de production d'eau chaude",
-        "Réparer ou remplacer les poignées, vitres, rails de portes ou de fenêtres"
-      ],
-      "access_conditions": [],
-      "publication": {
-        "creation": "2026-12-11T12:20:48.489Z",
-        "expiration": "2027-02-11T12:20:48.489Z"
-      },
-      "opening_count": 1,
-      "status": "Active",
-      "to_applicant_questions": null
-    },
-    "is_delegated": false
-  },
-  {
-    "identifier": {
       "id": "6b1bb50b0e90dac97d6dcdb5",
       "partner_label": "Direct Emploi",
       "partner_job_id": "57342874"
@@ -8262,76 +8185,6 @@
   },
   {
     "identifier": {
-      "id": "6b173d6f2cebe08e43e78bef",
-      "partner_label": "France Travail",
-      "partner_job_id": "9559398"
-    },
-    "lba_url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6b173d6f2cebe08e43e78bef/super-u-employé-employée-de-rayon-h-f",
-    "workplace": {
-      "siret": null,
-      "brand": null,
-      "legal_name": null,
-      "website": null,
-      "name": "Super U",
-      "description": null,
-      "size": null,
-      "location": {
-        "address": "34190 Ganges",
-        "geopoint": {
-          "coordinates": [
-            3.710699,
-            43.937614
-          ],
-          "type": "Point"
-        }
-      },
-      "domain": {
-        "idcc": null,
-        "opco": null,
-        "naf": {
-          "code": "46.17A",
-          "label": "Centrales d'achat alimentaires"
-        }
-      }
-    },
-    "apply": {
-      "url": "https://offres.u-emploi.com/fr/annonce/4724773-apprenti-employe-commercial-hf-34190-ganges?s_o=France+Travail&s_b=DigitalRecruiters",
-      "phone": null,
-      "recipient_id": null
-    },
-    "contract": {
-      "start": null,
-      "start_type": null,
-      "start_is_flexible": null,
-      "duration": 12,
-      "type": [
-        "Professionnalisation"
-      ],
-      "remote": null
-    },
-    "offer": {
-      "title": "Super U - Employé / Employée de rayon (H/F)",
-      "multicast": true,
-      "rome_codes": [
-        "D1507"
-      ],
-      "description": "Ce que nous vous proposons ? Plus qu'une formation, un métier d'avenir !\nSous la supervision de votre tuteur, vous optimisez le rayon et la gestion des stocks. En collaboration avec l'équipe, vous perfectionnez vos techniques de vente et vous assurez la satisfaction des clients.\n\nAssure la logistique et la gestion des marchandises\nSuivi des opérations saisonnières / Valorisation de la présentation du rayon\nConseil et fidélisation des clients / Partage des offres promotionnelles\n\nVotre sommet chez U : des valeurs pour grandir ensemble\nVous avez envie de vous investir dans un métier passionnant et un emploi d'avenir. Nous vous aidons à vous épanouir au quotidien et à avancer dans votre projet professionnel.\nDes questions ? On vous dit tout sur le métier d'employé commercial suivez le lien -&gt; https://urlr.me/5PNxj\nChez U, tout commence avec vous\nVous, qui êtes.\n\nPrêt à prendre des initiatives pour vous épanouir dans votre environnement professionnel\nAdepte du travail d'équipe, c'est le collectif qui vous fait vibrer\nRigoureux, enthousiaste et attentif à la clientèle\n\nCe qui fait notre différence ? Notre approche de la formation autrement !\n\nUn apprentissage pratique pour vous former au plus près de votre futur métier !\nDes rencontres avec nos partenaires locaux.\n\nVous aider à vous réaliser et atteindre votre sommet, c'est ça, être Commerçants autrement.\nÇa vous tente et vous voulez atteindre votre sommet à nos côtés ? Postulez !\nTous nos postes sont ouverts aux personnes en situation de handicap.",
-      "target_diploma": null,
-      "desired_skills": [],
-      "to_be_acquired_skills": [],
-      "access_conditions": [],
-      "publication": {
-        "creation": "2026-12-07T21:16:12.720Z",
-        "expiration": "2027-02-07T21:16:12.720Z"
-      },
-      "opening_count": 1,
-      "status": "Active",
-      "to_applicant_questions": null
-    },
-    "is_delegated": false
-  },
-  {
-    "identifier": {
       "id": "6b173d6f2cebe08e43e78bee",
       "partner_label": "France Travail",
       "partner_job_id": "217JHYX"
@@ -8681,83 +8534,6 @@
       "publication": {
         "creation": "2026-12-06T08:36:17.851Z",
         "expiration": "2027-01-05T08:30:02.000Z"
-      },
-      "opening_count": 1,
-      "status": "Active",
-      "to_applicant_questions": null
-    },
-    "is_delegated": false
-  },
-  {
-    "identifier": {
-      "id": "6b188f192cebe08e43e792e5",
-      "partner_label": "France Travail",
-      "partner_job_id": "217HFCM"
-    },
-    "lba_url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6b188f192cebe08e43e792e5/alternant-e-en-master-ess-fundraising-h-f",
-    "workplace": {
-      "siret": "77605625100049",
-      "brand": null,
-      "legal_name": "ASSOCIATION DIOCESAINE DE MONTPELLIER",
-      "website": null,
-      "name": "ASSOCIATION DIOCESAINE DE MONTPELLIER",
-      "description": null,
-      "size": "50 à 99 salariés",
-      "location": {
-        "address": "34000 Montpellier",
-        "geopoint": {
-          "coordinates": [
-            3.87048,
-            43.610476
-          ],
-          "type": "Point"
-        }
-      },
-      "domain": {
-        "idcc": null,
-        "opco": "AKTO / Opco entreprises et salariés des services à forte intensité de main d'oeuvre",
-        "naf": {
-          "code": "94.91Z",
-          "label": "Activités des organisations religieuses"
-        }
-      }
-    },
-    "apply": {
-      "url": "https://candidat.francetravail.fr/offres/recherche/detail/217HFCM",
-      "phone": null,
-      "recipient_id": null
-    },
-    "contract": {
-      "start": null,
-      "start_type": null,
-      "start_is_flexible": null,
-      "duration": 12,
-      "type": [
-        "Apprentissage"
-      ],
-      "remote": null
-    },
-    "offer": {
-      "title": "Alternant-e en Master ESS - Fundraising (H/F)",
-      "multicast": true,
-      "rome_codes": [
-        "M1705"
-      ],
-      "description": "Notre service Ressources financières cherche un-e alternant-e pour développer sa collecte :\n→ stratégie de fundraising et campagnes de dons\n→ relation avec les donateurs et fidélisation\n→ legs et successions\n→ dons en ligne, tableaux de bord et outils numériques\n→ accompagnement des paroisses\n\nLe profil : un Master Économie sociale et solidaire (M1 ou M2), idéalement le parcours ACAP.\nLe poste : 12 ou 24 mois en apprentissage ou contrat pro, à la Maison diocésaine de Montpellier, dès que possible.\n\nUne vraie expérience de fundraising, complète, au cœur d'une organisation qui en dépend entièrement.",
-      "target_diploma": null,
-      "desired_skills": [],
-      "to_be_acquired_skills": [
-        "Mettre en place des solutions d'amélioration de la performance",
-        "Rédiger un rapport, un compte rendu d'activité",
-        "Analyser les tendances de consommation des clients",
-        "Concevoir des supports de communication et d'image",
-        "Développer l'image et la notoriété de la structure",
-        "Elaborer une stratégie de marketing digital"
-      ],
-      "access_conditions": [],
-      "publication": {
-        "creation": "2026-12-04T18:51:07.005Z",
-        "expiration": "2027-02-04T18:51:07.005Z"
       },
       "opening_count": 1,
       "status": "Active",
@@ -10482,11 +10258,11 @@
   },
   {
     "identifier": {
-      "id": "6b07ee3c9d3bbf8c2262bd41",
+      "id": "6b07ee339d3bbf8c2262bd36",
       "partner_label": "Direct Emploi",
-      "partner_job_id": "57180566"
+      "partner_job_id": "57180562"
     },
-    "lba_url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6b07ee3c9d3bbf8c2262bd41/alternance-facteur-f-h",
+    "lba_url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6b07ee339d3bbf8c2262bd36/alternance-facteur-f-h",
     "workplace": {
       "siret": "35600000000048",
       "brand": "LA POSTE",
@@ -10496,11 +10272,11 @@
       "description": "<p>La Poste est une société anonyme française majoritairement présente en tant qu'opérateur de services postaux (courrier, colis et express), de services bancaires et assurantiels, opérateur de téléphonie mobile, fournisseur de services numériques et de solutions commerce, commerce en ligne (marketing, logistique) et de collecte et vente de données</p>",
       "size": "10 000 salariés et plus",
       "location": {
-        "address": "34400 Lunel",
+        "address": "34980 Saint-Gély-du-Fesc",
         "geopoint": {
           "coordinates": [
-            4.134681,
-            43.682153
+            3.813999,
+            43.685148
           ],
           "type": "Point"
         }
@@ -10515,7 +10291,7 @@
       }
     },
     "apply": {
-      "url": "https://recrutement.lapostegroupe.com/offres/job/LUNEL-Alternance-Facteur-FH-34-34400/1378492255/",
+      "url": "https://recrutement.lapostegroupe.com/offres/job/ST-GELY-DU-FESC-Alternance-Facteur-FH-34-34980/1378489655/",
       "phone": null,
       "recipient_id": null
     },
@@ -10553,11 +10329,11 @@
   },
   {
     "identifier": {
-      "id": "6b07ee339d3bbf8c2262bd36",
+      "id": "6b07ee3c9d3bbf8c2262bd41",
       "partner_label": "Direct Emploi",
-      "partner_job_id": "57180562"
+      "partner_job_id": "57180566"
     },
-    "lba_url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6b07ee339d3bbf8c2262bd36/alternance-facteur-f-h",
+    "lba_url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6b07ee3c9d3bbf8c2262bd41/alternance-facteur-f-h",
     "workplace": {
       "siret": "35600000000048",
       "brand": "LA POSTE",
@@ -10567,11 +10343,11 @@
       "description": "<p>La Poste est une société anonyme française majoritairement présente en tant qu'opérateur de services postaux (courrier, colis et express), de services bancaires et assurantiels, opérateur de téléphonie mobile, fournisseur de services numériques et de solutions commerce, commerce en ligne (marketing, logistique) et de collecte et vente de données</p>",
       "size": "10 000 salariés et plus",
       "location": {
-        "address": "34980 Saint-Gély-du-Fesc",
+        "address": "34400 Lunel",
         "geopoint": {
           "coordinates": [
-            3.813999,
-            43.685148
+            4.134681,
+            43.682153
           ],
           "type": "Point"
         }
@@ -10586,7 +10362,7 @@
       }
     },
     "apply": {
-      "url": "https://recrutement.lapostegroupe.com/offres/job/ST-GELY-DU-FESC-Alternance-Facteur-FH-34-34980/1378489655/",
+      "url": "https://recrutement.lapostegroupe.com/offres/job/LUNEL-Alternance-Facteur-FH-34-34400/1378492255/",
       "phone": null,
       "recipient_id": null
     },
@@ -12153,82 +11929,6 @@
   },
   {
     "identifier": {
-      "id": "6ae52575bfbdb64c1a6ae2c6",
-      "partner_label": "France Travail",
-      "partner_job_id": "215WGDL"
-    },
-    "lba_url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6ae52575bfbdb64c1a6ae2c6/apprenti-boulanger-h-f",
-    "workplace": {
-      "siret": "99251902500017",
-      "brand": "BOULANGERIE FEUILLETTE",
-      "legal_name": "BOULANGERIE -F- BALARUC LES BAINS",
-      "website": null,
-      "name": "BOULANGERIE -F- BALARUC LES BAINS",
-      "description": null,
-      "size": "Non diffusé",
-      "location": {
-        "address": "34540 Balaruc-les-Bains",
-        "geopoint": {
-          "coordinates": [
-            3.690774,
-            43.446804
-          ],
-          "type": "Point"
-        }
-      },
-      "domain": {
-        "idcc": null,
-        "opco": "AKTO / Opco entreprises et salariés des services à forte intensité de main d'oeuvre",
-        "naf": {
-          "code": "56.10C",
-          "label": "Restauration de type rapide"
-        }
-      }
-    },
-    "apply": {
-      "url": "https://candidat.francetravail.fr/offres/recherche/detail/215WGDL",
-      "phone": null,
-      "recipient_id": null
-    },
-    "contract": {
-      "start": null,
-      "start_type": null,
-      "start_is_flexible": null,
-      "duration": 24,
-      "type": [
-        "Apprentissage"
-      ],
-      "remote": null
-    },
-    "offer": {
-      "title": "Apprenti boulanger (H/F)",
-      "multicast": true,
-      "rome_codes": [
-        "D1102"
-      ],
-      "description": "CONTRAT D'APPRENTISSAGE\n\nRejoignez une équipe dynamique et passionnée chez « Feuillette », la célèbre enseigne de boulangerie pâtisserie. Depuis 10 ans, Feuillette se développe dans toute la France. Nous comptons plus de 100 magasins sur tout le territoire.\n\nNous recrutons 1 apprenti boulanger (H/F)\nVous souhaitez apprendre le métier de boulanger dans un environnement structuré, exigeant et bienveillant. Vous êtes motivé(e), curieux(se) et avez envie de progresser aux côtés de professionnels passionnés ? Rejoignez l'aventure Feuillette !\n\nAccompagné(e) par l'équipe boulangerie, vous participerez progressivement à :\nLa fabrication des produits de boulangerie dans le respect des fiches techniques.\nLe pétrissage, le façonnage et la cuisson des pains et viennoiseries.\nLe respect des règles d'hygiène et de sécurité alimentaire (HACCP).\nL'organisation et le nettoyage du laboratoire.\nLa coordination avec l'équipe de vente pour assurer la fraîcheur et la disponibilité des produits.\n\nIntégration :\nVous bénéficierez d'un parcours de formation et d'accompagnement adapté à votre diplôme et à votre niveau, en lien avec votre centre de formation.\nChez Feuillette, l'apprentissage est un véritable tremplin vers l'emploi : une embauche en CDI pourra être envisagée à l'issue de votre contrat, selon votre engagement.\n\nAvantages :\n-30 % de réduction sur les produits Feuillette (hors promotions)\n1 baguette offerte chaque jour travaillé\nIndemnité de blanchissage\n\nMerci de préciser votre motivation pour l'apprentissage du métier de boulanger par une lettre de motivation avec arguments",
-      "target_diploma": null,
-      "desired_skills": [],
-      "to_be_acquired_skills": [
-        "Caractéristiques des farines levure, additifs",
-        "Entretenir, nettoyer un espace, un lieu, un local",
-        "Entretenir un équipement, une machine, une installation",
-        "Bouler et effectuer la tourne ou le façonnage des pâtons",
-        "Cuire des pièces de viennoiserie"
-      ],
-      "access_conditions": [],
-      "publication": {
-        "creation": "2026-10-30T11:13:33.292Z",
-        "expiration": "2026-12-30T11:13:33.292Z"
-      },
-      "opening_count": 1,
-      "status": "Active",
-      "to_applicant_questions": null
-    },
-    "is_delegated": false
-  },
-  {
-    "identifier": {
       "id": "6ae52575bfbdb64c1a6ae2c4",
       "partner_label": "France Travail",
       "partner_job_id": "215WBLR"
@@ -12508,76 +12208,6 @@
       "publication": {
         "creation": "2026-10-21T12:23:54.543Z",
         "expiration": "2026-12-20T12:23:54.543Z"
-      },
-      "opening_count": 1,
-      "status": "Active",
-      "to_applicant_questions": null
-    },
-    "is_delegated": false
-  },
-  {
-    "identifier": {
-      "id": "6ad5e9e61f0749091ffadccf",
-      "partner_label": "OPCO EP",
-      "partner_job_id": "6ad5e9e61f0749091ffadccf"
-    },
-    "lba_url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6ad5e9e61f0749091ffadccf/educateur-educatrice-de-jeunes-enfants",
-    "workplace": {
-      "siret": "88799137000016",
-      "brand": "MICRO-CRECHE LES MAINS ENCHANTEES",
-      "legal_name": "ARC EN CIEL",
-      "website": null,
-      "name": "ARC EN CIEL",
-      "description": null,
-      "size": "3 à 5 salariés",
-      "location": {
-        "address": "8 Chemin des Peyroules 34660 Cournonterral",
-        "geopoint": {
-          "coordinates": [
-            3.71037,
-            43.557656
-          ],
-          "type": "Point"
-        }
-      },
-      "domain": {
-        "idcc": 1261,
-        "opco": "Uniformation, l'Opco de la Cohésion sociale",
-        "naf": {
-          "code": "88.91A",
-          "label": "Accueil de jeunes enfants"
-        }
-      }
-    },
-    "apply": {
-      "url": "https://hub-alternance.opcoep.fr/jeune/je-cherche-un-emploi/offre-emploi/6ad5e9e64bc5282510fb013c",
-      "phone": null,
-      "recipient_id": "partners_6ad5e9e61f0749091ffadccf"
-    },
-    "contract": {
-      "start": "2026-11-02T00:00:00.000Z",
-      "start_type": null,
-      "start_is_flexible": null,
-      "duration": 12,
-      "type": [
-        "Apprentissage"
-      ],
-      "remote": null
-    },
-    "offer": {
-      "title": "Educateur / Educatrice de jeunes enfants",
-      "multicast": true,
-      "rome_codes": [
-        "K1202"
-      ],
-      "description": "L'éducateur de jeunes enfants veille au maintien de la continuité éducative dans le respect du milieu familial, social et culturel. \\nAccompagne les enfants dans leur développement psychomoteur et socio-affectif\\nConçoit et met en œuvre des activités éducatives favorisant l'éveil des enfants\\nAssure la sécurité et le bien-être des enfants au sein de la structure\\nCollabore avec les parents et les autres professionnels pour suivre l'évolution de l'enfant\\nParticipe à la gestion et à l'organisation de la structure d'accueil\\nPeut coordonner une équipe en petite enfance ou un relais d'assistantes maternelles",
-      "target_diploma": null,
-      "desired_skills": [],
-      "to_be_acquired_skills": [],
-      "access_conditions": [],
-      "publication": {
-        "creation": "2026-10-19T09:59:02.392Z",
-        "expiration": "2026-12-18T09:59:02.392Z"
       },
       "opening_count": 1,
       "status": "Active",
