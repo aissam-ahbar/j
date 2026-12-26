@@ -1,6 +1,83 @@
 [
   {
     "identifier": {
+      "id": "6b2d2192c1b7c9a2b4aaf563",
+      "partner_label": "offres_emploi_lba",
+      "partner_job_id": "6b2d2192c1b7c9a2b4aaf563"
+    },
+    "lba_url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6b2d2192c1b7c9a2b4aaf563/employé-e-commercial-e-polyvalent-e-alternance",
+    "workplace": {
+      "siret": "10704024800018",
+      "brand": null,
+      "legal_name": "NH BEAUTY",
+      "website": null,
+      "name": "NH BEAUTY",
+      "description": "BeauTea Avenue est un concept innovant situé à Montpellier, réunissant deux univers complémentaires : la beauté et la gourmandise.\n\nNotre établissement associe un espace dédié aux prestations esthétiques et un bar à desserts proposant des gaufres, crêpes, pancakes, créations gourmandes, bubble tea, milkshakes, matcha et iced coffee.\n\nNous souhaitons offrir à notre clientèle une véritable expérience dans un cadre chaleureux, convivial et soigné.\n\nDans le cadre de notre développement, nous recherchons une personne dynamique, motivée et désireuse d’apprendre, souhaitant évoluer au sein d’une entreprise à taille humaine.\n\nNous accordons une importance particulière à la qualité du service, à la satisfaction client, à l’esprit d’équipe et à l’accompagnement de nos alternants dans leur montée en",
+      "size": "Non diffusé",
+      "location": {
+        "address": "1200 AVENUE DE TOULOUSE 34070 MONTPELLIER",
+        "geopoint": {
+          "coordinates": [
+            3.85882,
+            43.592552
+          ],
+          "type": "Point"
+        }
+      },
+      "domain": {
+        "idcc": null,
+        "opco": "AKTO / Opco entreprises et salariés des services à forte intensité de main d'oeuvre",
+        "naf": {
+          "code": "56.10C",
+          "label": "Restauration de type rapide"
+        }
+      }
+    },
+    "apply": {
+      "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6b2d2192c1b7c9a2b4aaf563/employé-e-commercial-e-polyvalent-e-alternance",
+      "phone": null,
+      "recipient_id": "partners_6b2d2192c1b7c9a2b4aaf563"
+    },
+    "contract": {
+      "start": "2026-12-24T13:43:46.192Z",
+      "start_type": "des_que_possible",
+      "start_is_flexible": false,
+      "duration": 12,
+      "type": [
+        "Apprentissage"
+      ],
+      "remote": null
+    },
+    "offer": {
+      "title": "Employé(e) commercial(e) polyvalent(e) – Alternance",
+      "multicast": true,
+      "rome_codes": [
+        "D1401"
+      ],
+      "description": "Vous souhaitez développer vos compétences dans le commerce, la relation client et le service ? Rejoignez l’équipe BeauTea Avenue !\n\nAccompagné(e) par la direction, vous participerez au fonctionnement quotidien et au développement commercial de notre bar à desserts.\n\nVos principales missions :\n\nAccueil, vente et relation client\n\n* Accueillir, renseigner et conseiller la clientèle.\n* Présenter les produits et les différentes offres commerciales.\n* Développer les ventes additionnelles.\n* Prendre les commandes et procéder aux encaissements.\n* Participer à la fidélisation et à la satisfaction client.\n\nPréparation et service\n\n* Préparer les desserts et les boissons dans le respect des fiches techniques.\n* Assurer le dressage, la présentation et le service des commandes.\n* Gérer les commandes sur place, à emporter et via les plateformes de livraison.\n\nGestion commerciale et organisation\n\n* Participer à la gestion des stocks et aux inventaires.\n* Anticiper les besoins en réapprovisionnement.\n* Participer à la mise en valeur des produits et aux opérations commerciales.\n* Appliquer les procédures d’ouverture et de fermeture de l’établissement.\n* Veiller à la propreté des espaces de travail et au respect des règles d’hygiène et de sécurité alimentaire.\n\nProfil recherché :\n\n* Dynamisme et motivation.\n* Sens de l’accueil et du service client.\n* Rigueur, ponctualité et organisation.\n* Esprit d’équipe et capacité à prendre des initiatives.\n* Envie d’apprendre et de gagner progressivement en autonomie.\n\nUne première expérience dans la vente ou la restauration n'ai pas obligatoire, mais la motivation et l’envie d’apprendre restent essentielles.",
+      "target_diploma": {
+        "european": "3",
+        "label": "CAP, BEP (Infrabac)"
+      },
+      "desired_skills": [],
+      "to_be_acquired_skills": [],
+      "access_conditions": [],
+      "publication": {
+        "creation": "2026-12-24T13:43:46.192Z",
+        "expiration": "2027-02-24T00:00:00.000Z"
+      },
+      "opening_count": 1,
+      "status": "Active",
+      "to_applicant_questions": [
+        "Pourquoi souhaitez-vous effectuer votre alternance dans ce secteur d'activité ?",
+        "Pourquoi souhaitez-vous rejoindre notre entreprise ?",
+        "Qu’aimeriez-vous apprendre à travers cette alternance ?"
+      ]
+    },
+    "is_delegated": false
+  },
+  {
+    "identifier": {
       "id": "6b227b35c1b7c9a2b4a836ee",
       "partner_label": "offres_emploi_lba",
       "partner_job_id": "6b227b35c1b7c9a2b4a836ee"
@@ -2764,230 +2841,6 @@
   },
   {
     "identifier": {
-      "id": "6a99b9933d397359dc344553",
-      "partner_label": "offres_emploi_lba",
-      "partner_job_id": "6a99b9933d397359dc344553"
-    },
-    "lba_url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6a99b9933d397359dc344553/technicien-technicienne-distribution-en-eau-potable",
-    "workplace": {
-      "siret": "88349758800029",
-      "brand": null,
-      "legal_name": "HP2O",
-      "website": null,
-      "name": "HP2O",
-      "description": null,
-      "size": "1 ou 2 salariés",
-      "location": {
-        "address": "2 PASSAGE DE L’ARGELE 34980 MONTFERRIER-SUR-LEZ",
-        "geopoint": {
-          "coordinates": [
-            3.859501,
-            43.667321
-          ],
-          "type": "Point"
-        }
-      },
-      "domain": {
-        "idcc": null,
-        "opco": "inconnu",
-        "naf": {
-          "code": "81.29B",
-          "label": "Autres activités de nettoyage n.c.a."
-        }
-      }
-    },
-    "apply": {
-      "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6a99b9933d397359dc344553/technicien-technicienne-distribution-en-eau-potable",
-      "phone": null,
-      "recipient_id": "partners_6a99b9933d397359dc344553"
-    },
-    "contract": {
-      "start": "2026-10-26T10:24:08.741Z",
-      "start_type": "des_que_possible",
-      "start_is_flexible": false,
-      "duration": 12,
-      "type": [
-        "Apprentissage"
-      ],
-      "remote": null
-    },
-    "offer": {
-      "title": "Technicien / Technicienne distribution en eau potable",
-      "multicast": true,
-      "rome_codes": [
-        "K2301"
-      ],
-      "description": "L'agent d'exploitation des réseaux d'assainissement joue un rôle important dans la gestion et le maintien de la salubrité des systèmes d'assainissement urbains. Inspecte et entretient les réseaux d'assainissement pour garantir leur bon fonctionnement Réalise des opérations de curage pour prévenir les obstructions et les débordements Contrôle et répare les équipements et infrastructures liés à l'assainissement Surveille les indicateurs de performance des systèmes d'assainissement et propose des améliorations Assure la conformité des opérations avec les normes de sécurité et environnementales Participe à des interventions d'urgence pour résoudre les problèmes critiques d'assainissement",
-      "target_diploma": {
-        "european": "4",
-        "label": "Bac, Bac Pro, BP (Bac)"
-      },
-      "desired_skills": [
-        "Avoir l'esprit d'équipe",
-        "Faire preuve d'autonomie",
-        "Faire preuve de rigueur et de précision",
-        "Faire preuve de réactivité"
-      ],
-      "to_be_acquired_skills": [
-        "Production, Fabrication\tAnalyser la qualité de l'eau par rapport à des référentiels de qualité chimique et biochimique",
-        "Production, Fabrication\tMaîtriser le fonctionnement des systèmes de distribution d'eau",
-        "Production, Fabrication\tPréparer du matériel en prévision d'un travail",
-        "Production, Fabrication\tRégler des équipements d'exploitation ou de prélèvement d'eau",
-        "Production, Fabrication\tUtiliser une caméra autoguidée",
-        "Construction\tInstaller des équipements d'exploitation ou de prélèvement d'eau",
-        "Construction\tPoser les éléments d'assainissement",
-        "Maintenance, Réparation\tIdentifier et résoudre les dysfonctionnements du réseau",
-        "Maintenance, Réparation\tMettre en oeuvre les techniques de pompage et stockage d'eau potable",
-        "Maintenance, Réparation\tMettre en oeuvre les techniques de traitement chimique de l'eau",
-        "Maintenance, Réparation\tPurger et contrôler les ventouses, entretenir les poteaux incendie et les postes de relèvement",
-        "Maintenance, Réparation\tRepérer les fuites et les obstructions d'un réseau d'assainissement",
-        "Maintenance, Réparation\tRepérer les fuites et les vulnérabilités d'un réseau d'eau potable",
-        "Maintenance, Réparation\tRéaliser le curage manuel",
-        "Maintenance, Réparation\tRéaliser le curage mécanisé, hydrodynamique, hydrocurage",
-        "Maintenance, Réparation\tRéaliser ou superviser les interventions de maintenance préventive et corrective",
-        "Prévention des risques\tAssurer la conformité des opérations de maintenance",
-        "Prévention des risques\tContrôler un réseau ou un équipement d'exploitation",
-        "Prévention des risques\tContrôler une canalisation",
-        "Prévention des risques\tEffectuer des tests de fonctionnement sur des équipements",
-        "Prévention des risques\tEvaluer les risques liés aux interventions sur les réseaux",
-        "Prévention des risques\tSurveiller le fonctionnement des systèmes d'assainissement et intervenir en cas d'anomalie",
-        "Prévention des risques\tVérifier l'étanchéité d'une tuyauterie",
-        "Qualité\tDiagnostiquer les travaux de modernisation d'un réseau d'assainissement",
-        "Qualité\tEffectuer des prélèvements pour des tests de qualité",
-        "Gestion administrative et comptable\tRédiger des rapports détaillés sur les interventions effectuées",
-        "Gestion administrative et comptable\tRédiger un rapport, un compte rendu d'activité",
-        "Organisation\tAppliquer la réglementation spécifiant les normes d'assainissement",
-        "Organisation\tExpliquer et faire respecter les règles et procédures",
-        "Organisation\tFormer les nouveaux employés aux procédures d'assainissement",
-        "Organisation\tGérer les incidents et les urgences sur les sites d'assainissement",
-        "Organisation\tRespecter les normes de sécurité en vigueur",
-        "Organisation\tUtiliser les outils numériques"
-      ],
-      "access_conditions": [
-        "Cet emploi est accessible avec un diplôme de niveau CAP/BEP à Bac + 2 dans le domaine du traitement de l'eau ou des travaux publics. Un concours est exigé si l'on souhaite travailler pour le compte d'une collectivité territoriale."
-      ],
-      "publication": {
-        "creation": "2026-09-03T18:16:51.644Z",
-        "expiration": "2026-12-26T00:00:00.000Z"
-      },
-      "opening_count": 1,
-      "status": "Active",
-      "to_applicant_questions": [
-        "Pourquoi souhaitez-vous rejoindre notre entreprise ?",
-        "Qu’aimeriez-vous apprendre à travers cette alternance ?",
-        "Pourquoi souhaitez-vous effectuer votre alternance dans ce secteur d'activité ?"
-      ]
-    },
-    "is_delegated": false
-  },
-  {
-    "identifier": {
-      "id": "6a99a6af3d397359dc3432d5",
-      "partner_label": "offres_emploi_lba",
-      "partner_job_id": "6a99a6af3d397359dc3432d5"
-    },
-    "lba_url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6a99a6af3d397359dc3432d5/boucher-charcutier-bouchère-charcutière",
-    "workplace": {
-      "siret": "10538926600013",
-      "brand": null,
-      "legal_name": "LA BELLE COTE",
-      "website": null,
-      "name": "LA BELLE COTE",
-      "description": "LA BELLE CÔTE est une boucherie de proximité spécialisée dans la sélection et la préparation de viandes de qualité. Nous mettons au cœur de notre activité le savoir-faire, la fraîcheur des produits et la satisfaction de nos clients.\n\nNous sommes une équipe dynamique et conviviale, attachée au travail bien fait et à la qualité du service. Nous recherchons des personnes motivées, sérieuses et impliquées souhaitant rejoindre notre équipe et participer au développement de notre boucherie.",
-      "size": "Non diffusé",
-      "location": {
-        "address": "275 ROUTE DE NIMES 34170 CASTELNAU-LE-LEZ",
-        "geopoint": {
-          "coordinates": [
-            3.924363,
-            43.635414
-          ],
-          "type": "Point"
-        }
-      },
-      "domain": {
-        "idcc": null,
-        "opco": "Opco entreprises de proximité",
-        "naf": {
-          "code": "47.22Z",
-          "label": "Commerce de détail de viandes et de produits à base de viande en magasin spécialisé"
-        }
-      }
-    },
-    "apply": {
-      "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6a99a6af3d397359dc3432d5/boucher-charcutier-bouchère-charcutière",
-      "phone": null,
-      "recipient_id": "partners_6a99a6af3d397359dc3432d5"
-    },
-    "contract": {
-      "start": "2026-10-26T21:06:55.128Z",
-      "start_type": "des_que_possible",
-      "start_is_flexible": false,
-      "duration": 12,
-      "type": [
-        "Apprentissage"
-      ],
-      "remote": null
-    },
-    "offer": {
-      "title": "Boucher-charcutier / Bouchère-charcutière",
-      "multicast": true,
-      "rome_codes": [
-        "D1101"
-      ],
-      "description": "Doté(e) d'un sens aigu du détail, cet artisan de la viande garantit des produits de qualité. Sélectionne et achète les carcasses de viande chez les grossistes ou les abattoirs Découpe, désosse et prépare les pièces de viande Présente et vend la viande en respectant les normes d'hygiène et de sécurité alimentaires Conseille les clients sur le choix des produits et leur préparation Peut préparer des plats cuisinés ou des spécialités bouchères Gère les stocks et l'approvisionnement de son commerce",
-      "target_diploma": {
-        "european": "3",
-        "label": "CAP, BEP (Infrabac)"
-      },
-      "desired_skills": [
-        "Avoir l'esprit d'équipe",
-        "Etre force de proposition",
-        "Faire preuve de rigueur et de précision",
-        "Organiser son travail selon les priorités et les objectifs"
-      ],
-      "to_be_acquired_skills": [
-        "Conseil, Transmission\tTransmettre une technique, un savoir-faire",
-        "Production, Fabrication\tDécouper, désosser, parer de la viande",
-        "Production, Fabrication\tIdentifier les types et morceaux de viande",
-        "Production, Fabrication\tPréparer des produits bouchers selon les commandes",
-        "Production, Fabrication\tRéaliser la salaison d'une viande",
-        "Production, Fabrication\tRéaliser le fumage d'une viande",
-        "Production, Fabrication\tVider et nettoyer des bêtes",
-        "Maintenance, Réparation\tAssurer la propreté et l'ordre dans l'espace de travail",
-        "Maintenance, Réparation\tVérifier et maintenir l'état de propreté des équipements",
-        "Qualité\tAnalyser la qualité de la viande et des produits carnés",
-        "Qualité\tContrôler la qualité et la conformité d'un produit",
-        "Qualité\tVeiller au respect des normes d'hygiène",
-        "Gestion des stocks\tAssurer le suivi des stocks en temps réel",
-        "Gestion des stocks\tDéfinir des besoins en approvisionnement",
-        "Gestion des stocks\tGérer les commandes et l'inventaire de viandes",
-        "Gestion des stocks\tGérer les stocks de viandes et de produits associés",
-        "Gestion des stocks\tRéceptionner des produits, des matières premières, vérifier la conformité d'une livraison",
-        "Gestion des stocks\tTrier des pièces de viande",
-        "Relation client\tAccueillir, orienter et renseigner un client",
-        "Relation client\tConseiller les clients sur les types de viandes",
-        "Relation client\tPrendre une commande client",
-        "Développement commercial\tPromouvoir les produits auprès des clients",
-        "Organisation\tRespecter les règles d'hygiène et de sécurité alimentaire"
-      ],
-      "access_conditions": [
-        "Cet emploi est accessible avec un CAP Boucher, un Brevet Professionnel Boucher ou un Bac Professionnel Boucher Charcutier Traiteur."
-      ],
-      "publication": {
-        "creation": "2026-09-03T16:56:15.706Z",
-        "expiration": "2026-12-26T00:00:00.000Z"
-      },
-      "opening_count": 2,
-      "status": "Active",
-      "to_applicant_questions": [
-        "Avez-vous déjà réalisé une expérience (stage, job, bénévolat) en lien avec ce poste ?"
-      ]
-    },
-    "is_delegated": false
-  },
-  {
-    "identifier": {
       "id": "6a5d31bc1ae407c4c7b76914",
       "partner_label": "offres_emploi_lba",
       "partner_job_id": "6a5d31bc1ae407c4c7b76914"
@@ -3026,7 +2879,7 @@
       "recipient_id": "partners_6a5d31bc1ae407c4c7b76914"
     },
     "contract": {
-      "start": "2026-11-03T08:22:39.336Z",
+      "start": "2026-12-26T08:28:31.351Z",
       "start_type": "des_que_possible",
       "start_is_flexible": false,
       "duration": 12,
@@ -3104,7 +2957,7 @@
       ],
       "publication": {
         "creation": "2026-07-19T20:21:16.042Z",
-        "expiration": "2027-01-03T00:00:00.000Z"
+        "expiration": "2027-02-26T00:00:00.000Z"
       },
       "opening_count": 1,
       "status": "Active",
@@ -3156,7 +3009,7 @@
       "recipient_id": "partners_6a5d316be5fa1b20ee1237c7"
     },
     "contract": {
-      "start": "2026-11-03T19:09:37.084Z",
+      "start": "2026-12-26T08:28:13.672Z",
       "start_type": "des_que_possible",
       "start_is_flexible": false,
       "duration": 12,
@@ -3218,7 +3071,7 @@
       ],
       "publication": {
         "creation": "2026-07-19T20:19:55.189Z",
-        "expiration": "2027-01-03T00:00:00.000Z"
+        "expiration": "2027-02-26T00:00:00.000Z"
       },
       "opening_count": 1,
       "status": "Active",
@@ -8282,76 +8135,6 @@
   },
   {
     "identifier": {
-      "id": "6b11f4b04ff2f5008fffd7e2",
-      "partner_label": "APEC",
-      "partner_job_id": "179919252W"
-    },
-    "lba_url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6b11f4b04ff2f5008fffd7e2/alternant-assistant-de-direction-amp-transformation-digitale-f-h",
-    "workplace": {
-      "siret": null,
-      "brand": null,
-      "legal_name": null,
-      "website": null,
-      "name": "Groupe Darver",
-      "description": null,
-      "size": null,
-      "location": {
-        "address": "34160 Castries",
-        "geopoint": {
-          "coordinates": [
-            3.98781,
-            43.685056
-          ],
-          "type": "Point"
-        }
-      },
-      "domain": {
-        "idcc": null,
-        "opco": null,
-        "naf": {
-          "code": "43.91Y",
-          "label": "Travaux de maçonnerie et de pose de briques"
-        }
-      }
-    },
-    "apply": {
-      "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179919252W?xtor=#at_medium=affiliate&at_campaign=Export_offres_la_bonne_alternance&at_type=partenaire_export",
-      "phone": null,
-      "recipient_id": null
-    },
-    "contract": {
-      "start": null,
-      "start_type": null,
-      "start_is_flexible": null,
-      "duration": 20,
-      "type": [
-        "Apprentissage"
-      ],
-      "remote": null
-    },
-    "offer": {
-      "title": "Alternant assistant de direction &amp; transformation digitale F/H",
-      "multicast": true,
-      "rome_codes": [
-        "M1604"
-      ],
-      "description": "<p></p><p><strong>Vos missions</strong></p><p>Rattaché(e) directement au Président et en collaboration avec l'Assistante de Direction, vous contribuerez à la transformation digitale du Groupe.</p><p>À ce titre, vous serez amené(e) à :</p><ul><li><p>Identifier les tâches administratives répétitives pouvant être simplifiées ou automatisées.</p></li><li><p>Déployer et utiliser des outils d'intelligence artificielle pour faciliter la rédaction de courriers, comptes rendus, synthèses, présentations et autres documents de Direction.</p></li><li><p>Concevoir des assistants et automatisations permettant de gagner du temps dans les activités quotidiennes de la Direction et des différents services.</p></li><li><p>Participer à la création et à l'amélioration d'un <strong>Agent IA interne</strong>, capable d'accompagner les collaborateurs dans leurs recherches d'informations, la consultation des procédures internes, la rédaction documentaire et l'automatisation de certaines tâches.</p></li><li><p>Assurer une veille sur les nouvelles solutions d'intelligence artificielle et proposer des améliorations concrètes pour accompagner la transformation numérique du Groupe.</p></li><li><p>Accompagner progressivement les équipes dans l'adoption des nouveaux outils digitaux et des bonnes pratiques liées à l'IA.</p></li></ul><p>Au-delà des missions quotidiennes, cette alternance vous permettra de contribuer directement à la modernisation des méthodes de travail du Groupe DARVER en faisant de l'intelligence artificielle un véritable levier de performance au service des collaborateurs et de la Direction.</p><p></p><br /><p></p><p>Vous préparez une Licence ou un Master en :</p><ul><li><p>Transformation digitale</p></li><li><p>Systèmes d'information</p></li></ul><p>Vous êtes à l'aise avec :</p><ul><li><p>Microsoft Office (Word, Excel, PowerPoint)</p></li><li><p>Les outils numériques collaboratifs</p></li><li><p>Les nouvelles technologies et l'Intelligence Artificielle.</p></li></ul><p>Une première expérience avec Claude, ChatGPT, Microsoft Copilot, Gemini, Notion AI ou des outils d'automatisation est impérative.</p><p><strong>Qualités recherchées</strong></p><ul><li><p>Curiosité et goût pour l'innovation</p></li><li><p>Organisation et rigueur</p></li><li><p>Autonomie</p></li><li><p>Esprit d'analyse</p></li><li><p>Force de proposition</p></li><li><p>Sens de la confidentialité</p></li><li><p>Excellent relationnel</p></li><li><p>Envie d'apprendre et de faire évoluer les méthodes de travail</p></li></ul><p><strong>Ce que nous vous proposons</strong></p><ul><li><p>Une alternance mêlant management, organisation et innovation.</p></li><li><p>Une forte proximité avec la Direction Générale.</p></li><li><p>La possibilité de piloter un véritable projet IA à fort impact.</p></li><li><p>Un environnement où vos idées pourront être mises en œuvre rapidement.</p></li><li><p>Des équipements modernes et un cadre de travail agréable à Castries.</p></li><li><p>Mutuelle d'entreprise.</p></li></ul><p> </p><p></p><br /><p></p><p>Depuis plus de 30 ans, le Groupe DARVER accompagne les professionnels, les collectivités et les particuliers dans leurs projets de construction, de rénovation et de réhabilitation.</p><p>Implanté à Castries (Hérault) et Nîmes (Gard) à travers ses deux entités, DARVER et DARVER 30, le groupe rassemble aujourd'hui près de 130 collaborateurs et réalise plus de 30 millions d'euros de chiffre d'affaires annuel.</p><p>Spécialiste du Gros Œuvre, du Tous Corps d'État et de la Conception Réalisation, le Groupe DARVER intervient sur une grande diversité de projets : logements, bâtiments industriels et commerciaux, équipements publics, établissements scolaires et de santé, ouvrages liés aux énergies renouvelables ou encore travaux de proximité pour les collectivités.</p><p>Fort de son expertise technique, de son ancrage territorial et de l'engagement de ses équipes, le Groupe DARVER propose des solutions sur mesure et accompagne ses clients à chaque étape de leurs projets, de l'étude à la réalisation.</p><p><strong>Construire durablement, relever les défis techniques et placer l'humain au cœur de chaque projet : telle est l'ambition qui anime le Groupe DARVER au quotidien.</strong></p><p></p>",
-      "target_diploma": null,
-      "desired_skills": [],
-      "to_be_acquired_skills": [],
-      "access_conditions": [],
-      "publication": {
-        "creation": "2026-12-02T15:44:39.000Z",
-        "expiration": "2027-02-02T15:44:39.000Z"
-      },
-      "opening_count": 1,
-      "status": "Active",
-      "to_applicant_questions": null
-    },
-    "is_delegated": false
-  },
-  {
-    "identifier": {
       "id": "6b0f5563dfc2c41b753eeac4",
       "partner_label": "France Travail",
       "partner_job_id": "9388300"
@@ -9281,11 +9064,11 @@
   },
   {
     "identifier": {
-      "id": "6b07ee3c9d3bbf8c2262bd41",
+      "id": "6b07ee339d3bbf8c2262bd36",
       "partner_label": "Direct Emploi",
-      "partner_job_id": "57180566"
+      "partner_job_id": "57180562"
     },
-    "lba_url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6b07ee3c9d3bbf8c2262bd41/alternance-facteur-f-h",
+    "lba_url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6b07ee339d3bbf8c2262bd36/alternance-facteur-f-h",
     "workplace": {
       "siret": "35600000000048",
       "brand": "LA POSTE",
@@ -9295,11 +9078,11 @@
       "description": "<p>La Poste est une société anonyme française majoritairement présente en tant qu'opérateur de services postaux (courrier, colis et express), de services bancaires et assurantiels, opérateur de téléphonie mobile, fournisseur de services numériques et de solutions commerce, commerce en ligne (marketing, logistique) et de collecte et vente de données</p>",
       "size": "10 000 salariés et plus",
       "location": {
-        "address": "34400 Lunel",
+        "address": "34980 Saint-Gély-du-Fesc",
         "geopoint": {
           "coordinates": [
-            4.134681,
-            43.682153
+            3.813999,
+            43.685148
           ],
           "type": "Point"
         }
@@ -9314,7 +9097,7 @@
       }
     },
     "apply": {
-      "url": "https://recrutement.lapostegroupe.com/offres/job/LUNEL-Alternance-Facteur-FH-34-34400/1378492255/",
+      "url": "https://recrutement.lapostegroupe.com/offres/job/ST-GELY-DU-FESC-Alternance-Facteur-FH-34-34980/1378489655/",
       "phone": null,
       "recipient_id": null
     },
@@ -9352,11 +9135,11 @@
   },
   {
     "identifier": {
-      "id": "6b07ee339d3bbf8c2262bd36",
+      "id": "6b07ee3c9d3bbf8c2262bd41",
       "partner_label": "Direct Emploi",
-      "partner_job_id": "57180562"
+      "partner_job_id": "57180566"
     },
-    "lba_url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6b07ee339d3bbf8c2262bd36/alternance-facteur-f-h",
+    "lba_url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6b07ee3c9d3bbf8c2262bd41/alternance-facteur-f-h",
     "workplace": {
       "siret": "35600000000048",
       "brand": "LA POSTE",
@@ -9366,11 +9149,11 @@
       "description": "<p>La Poste est une société anonyme française majoritairement présente en tant qu'opérateur de services postaux (courrier, colis et express), de services bancaires et assurantiels, opérateur de téléphonie mobile, fournisseur de services numériques et de solutions commerce, commerce en ligne (marketing, logistique) et de collecte et vente de données</p>",
       "size": "10 000 salariés et plus",
       "location": {
-        "address": "34980 Saint-Gély-du-Fesc",
+        "address": "34400 Lunel",
         "geopoint": {
           "coordinates": [
-            3.813999,
-            43.685148
+            4.134681,
+            43.682153
           ],
           "type": "Point"
         }
@@ -9385,7 +9168,7 @@
       }
     },
     "apply": {
-      "url": "https://recrutement.lapostegroupe.com/offres/job/ST-GELY-DU-FESC-Alternance-Facteur-FH-34-34980/1378489655/",
+      "url": "https://recrutement.lapostegroupe.com/offres/job/LUNEL-Alternance-Facteur-FH-34-34400/1378492255/",
       "phone": null,
       "recipient_id": null
     },
@@ -9487,77 +9270,6 @@
       "publication": {
         "creation": "2026-11-25T10:53:36.372Z",
         "expiration": "2027-01-25T10:53:36.372Z"
-      },
-      "opening_count": 1,
-      "status": "Active",
-      "to_applicant_questions": null
-    },
-    "is_delegated": false
-  },
-  {
-    "identifier": {
-      "id": "6b069d4e879ca39b3c0d894d",
-      "partner_label": "Direct Emploi",
-      "partner_job_id": "57151797"
-    },
-    "lba_url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6b069d4e879ca39b3c0d894d/auxiliaire-de-vie-en-alternance-h-f",
-    "workplace": {
-      "siret": "45105338300837",
-      "brand": null,
-      "legal_name": "VITALLIANCE",
-      "website": null,
-      "name": "VITALLIANCE",
-      "description": "<p>Vitalliance est un acteur majeur des services à la personne en France, spécialisé dans l’aide à domicile pour les personnes âgées et les personnes en situation de handicap.</p><p>Elle propose des prestations sur mesure 24h/24 et 7j/7, telles que l’aide au quotidien, l’habitat inclusif, la téléassistance, ainsi que des accompagnements pour le sport ou les loisirs. Il s'agit d'une société à mission, engagée dans la qualité humaine et sociétale de ses services</p>",
-      "size": "5 000 à 9 999 salariés",
-      "location": {
-        "address": "34570 Vailhauquès",
-        "geopoint": {
-          "coordinates": [
-            3.729135,
-            43.661352
-          ],
-          "type": "Point"
-        }
-      },
-      "domain": {
-        "idcc": 3127,
-        "opco": "Opco entreprises de proximité",
-        "naf": {
-          "code": "88.10A",
-          "label": "Aide à domicile"
-        }
-      }
-    },
-    "apply": {
-      "url": "https://www.directemploi.com/candidatOffre/57151797?utm_source=labonnealternance&utm_medium=referral&utm_campaign=La-bonne-alternance",
-      "phone": null,
-      "recipient_id": "partners_6b069d4e879ca39b3c0d894d"
-    },
-    "contract": {
-      "start": null,
-      "start_type": null,
-      "start_is_flexible": null,
-      "duration": null,
-      "type": [
-        "Apprentissage",
-        "Professionnalisation"
-      ],
-      "remote": null
-    },
-    "offer": {
-      "title": "Auxiliaire de vie en alternance H/F",
-      "multicast": true,
-      "rome_codes": [
-        "K1302"
-      ],
-      "description": "<p>À Propos de Nous<br />Rejoignez Vitalliance, le leader de l'aide à domicile en France ! Avec plus de 237 agences et 11000 collaborateurs.Vitalliance est une société à mission notre raison d’être est :<br />\"Prendre soin des personnes en perte d’autonomie et bâtir ensemble une société du mieux vivre à domicile accessible à tous.\"<br />Notre mot d’ordre : Savoir être là.</p><p>Missions<br />Vous souhaitez donner un nouveau sens à votre carrière ?</p><p>Votre mission, en tant qu’auxiliaire de vie (ADV) en contrat d’apprentissage ou professionnalisation, vous êtes un véritable partenaire de vie pour les personnes accompagnées. Concrètement, vous serez amené(e) à en binôme :</p><p>- Accompagner les personnes en situation de handicap ou âgées dans les actes de la vie quotidienne : lever, coucher, hygiène, mobilité, repas, courses, soutien moral...</p><p>- Adapter votre communication, votre rythme et vos gestes selon les besoins uniques de chaque bénéficiaire, dans le respect de sa dignité et de son intimité.</p><p>- Être attentif(ve) aux attentes de la personne et de ses proches, et contribuer à son bien-être et à son autonomie.</p><p>- Incarner au quotidien notre raison d’être : « Savoir être là », avec écoute, respect et bienveillance.</p><p>Profil recherché<br />Même sans expérience ni diplôme, nous vous accompagnons pas à pas dans votre reconversion vers un métier humain et porteur de sens.Nous recherchons des personnes capables de :</p><p>- Faire preuve d’empathie, de patience et de respect</p><p>- Être à l’écoute et savoir s’adapter aux situations imprévues</p><p>- Être fiable, ponctuel(le) et responsable</p><p>Contrat et avantages<br />Ce que nous offrons : Chez Vitalliance, nous savons que prendre soin des autres commence par prendre soin de vous .</p><p>- Un contrat d’apprentissage ou professionnalisation : temps plein</p><p>- Une rémunération valorisante : salaire en fonction du smic 78 à 100 %</p><p>- Des déplacements indemnisés : remboursement intégral du titre de transport ou 0,40<br />€/km + temps de trajet payé (selon règles internes)</p><p>- Une mutuelle moderne, avantageuse et rapide, prise en charge à 50 %.</p><p>- Un service social dédié pour vous accompagner dans vos démarches personnelles<br />et professionnelles.</p><p>- Des événements réguliers pour rencontrer, échanger et créer du lien avec vos<br />collègues.</p><p>- De vraies perspectives d’évolution grâce à notre centre de formation interne. (ADV<br />Formateur, ADV Référent, ADV Contrôleur Qualité)</p><p>Rejoindre Vitalliance, c’est intégrer une équipe engagée, humaine et solidaire.<br />C’est donner du sens à votre métier, et participer à une aventure collective : construire une société plus inclusive et bienveillante.</p><p>Chez Vitalliance, nous reconnaissons les compétences des personnes en situation de handicap et leur donnons les moyens d'exprimer tous leurs talents.</p><p>Dans le cadre de notre processus de recrutement, un premier échange téléphonique peut être réalisé par un assistant virtuel. Cet échange nous permet de mieux comprendre votre profil avant un contact avec notre équipe, qui reste pleinement impliquée dans le suivi de votre candidature.</p>",
-      "target_diploma": null,
-      "desired_skills": [],
-      "to_be_acquired_skills": [],
-      "access_conditions": [],
-      "publication": {
-        "creation": "2026-11-25T08:33:18.144Z",
-        "expiration": "2026-12-25T08:30:01.000Z"
       },
       "opening_count": 1,
       "status": "Active",
