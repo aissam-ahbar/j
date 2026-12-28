@@ -1815,400 +1815,6 @@
   },
   {
     "identifier": {
-      "id": "6ae22a4dbbefc38a6cee9390",
-      "partner_label": "offres_emploi_lba",
-      "partner_job_id": "6ae22a4dbbefc38a6cee9390"
-    },
-    "lba_url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6ae22a4dbbefc38a6cee9390/alternance-commis-de-cuisine-en-alternance-à-aix-en-provence-h-f",
-    "workplace": {
-      "siret": "10096041800018",
-      "brand": null,
-      "legal_name": "ALTERNEO",
-      "website": null,
-      "name": "ALTERNEO",
-      "description": "Pour le compte de l'un de nos partenaires, un restaurant réputé d'Aix en Provence implanté depuis des années dans le centre-ville, nous recherchons leur futur Commis de Cuisine (H/F) en alternance. Vous serez donc basé à Aix en Provence.",
-      "size": "Non diffusé",
-      "location": {
-        "address": "10 RUE DU FOUR A CHAUX 34160 SUSSARGUES",
-        "geopoint": {
-          "coordinates": [
-            4.003882,
-            43.709487
-          ],
-          "type": "Point"
-        }
-      },
-      "domain": {
-        "idcc": null,
-        "opco": "ATLAS",
-        "naf": {
-          "code": "78.10Z",
-          "label": "Activités des agences de placement de main-d'œuvre"
-        }
-      }
-    },
-    "apply": {
-      "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6ae22a4dbbefc38a6cee9390/commis-de-cuisine-en-alternance-à-aix-en-provence-h-f",
-      "phone": null,
-      "recipient_id": "partners_6ae22a4dbbefc38a6cee9390"
-    },
-    "contract": {
-      "start": "2026-10-28T17:01:01.459Z",
-      "start_type": "des_que_possible",
-      "start_is_flexible": false,
-      "duration": 24,
-      "type": [
-        "Apprentissage"
-      ],
-      "remote": null
-    },
-    "offer": {
-      "title": "Alternance - Commis de Cuisine en Alternance à Aix en Provence (H/F)",
-      "multicast": true,
-      "rome_codes": [
-        "G1602"
-      ],
-      "description": "Nous recherchons un(e) commis de cuisine en alternance, motivé(e) et dynamique, pour rejoindre l'équipe de notre partenaire à Aix en Provence.\n\nVous aurez pour principales missions :\n\n- Participer à la préparation des plats.\n- Réaliser la mise en place.\n- Assurer le nettoyage et l’entretien du poste de travail.\n- Respecter les règles d’hygiène et de sécurité alimentaire.\n- Travailler en équipe sous la supervision du chef de cuisine.\n\nProfil recherché :\n\nMotivé(e), sérieux(se) et organisé(e).\nEnvie d’apprendre le métier de cuisinier.\nVous souhaitez réaliser un Titre Professionnel Niveau 3 en tant que Commis de Cuisine ? N'attendez plus, transmettez nous votre CV !",
-      "target_diploma": {
-        "european": "3",
-        "label": "CAP, BEP (Infrabac)"
-      },
-      "desired_skills": [],
-      "to_be_acquired_skills": [],
-      "access_conditions": [],
-      "publication": {
-        "creation": "2026-10-28T17:01:01.459Z",
-        "expiration": "2026-12-28T00:00:00.000Z"
-      },
-      "opening_count": 1,
-      "status": "Active",
-      "to_applicant_questions": []
-    },
-    "is_delegated": false
-  },
-  {
-    "identifier": {
-      "id": "6ae1b489bbefc38a6cee10d7",
-      "partner_label": "offres_emploi_lba",
-      "partner_job_id": "6ae1b489bbefc38a6cee10d7"
-    },
-    "lba_url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6ae1b489bbefc38a6cee10d7/recherche-apprenti-e-en-pâtisserie",
-    "workplace": {
-      "siret": "84030256600012",
-      "brand": null,
-      "legal_name": "LA GOURMANDISERIE",
-      "website": null,
-      "name": "LA GOURMANDISERIE",
-      "description": "Petite pâtisserie artisanale au cœur du Minervois (Olonzac), nous faisons une pâtisserie plutôt moderne, des biscuits, de la confiserie et du chocolat. Nous cherchons toujours de sortir des sentiers battus, que ce soit en terme d’association de saveurs, ou de moulages de chocolat.",
-      "size": "1 ou 2 salariés",
-      "location": {
-        "address": "7 AVENUE DE BEZIERS 34210 OLONZAC",
-        "geopoint": {
-          "coordinates": [
-            2.732281,
-            43.284255
-          ],
-          "type": "Point"
-        }
-      },
-      "domain": {
-        "idcc": null,
-        "opco": "inconnu",
-        "naf": {
-          "code": "10.71D",
-          "label": "Pâtisserie"
-        }
-      }
-    },
-    "apply": {
-      "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6ae1b489bbefc38a6cee10d7/recherche-apprenti-e-en-pâtisserie",
-      "phone": null,
-      "recipient_id": "partners_6ae1b489bbefc38a6cee10d7"
-    },
-    "contract": {
-      "start": "2027-08-03T00:00:00.000Z",
-      "start_type": "precise_date",
-      "start_is_flexible": true,
-      "duration": 12,
-      "type": [
-        "Apprentissage"
-      ],
-      "remote": null
-    },
-    "offer": {
-      "title": "Recherche apprenti(e) en pâtisserie",
-      "multicast": true,
-      "rome_codes": [
-        "D1104"
-      ],
-      "description": "Nous recherchons un.e apprenti.e en CAP Pâtisserie ou CAP chocolatier-confiseur ou Mention complémentaire, à partir du 1er août 2027.\n\nLe travail se fera sur Olonzac, du mardi au samedi, de 8h30 à 12h30 et de 15h30 à 18h30.\n\nQue ce soit en parcours classique ou suite à une reconversion professionnelle, nous cherchons une personne motivée, dynamique et créative pour rejoindre notre toute petite équipe.\n\nPour plus d’informations, n’hésitez pas à nous contacter par 06xxxxxxxx ou à vous présenter directement à la pâtisserie.",
-      "target_diploma": {
-        "european": "3",
-        "label": "CAP, BEP (Infrabac)"
-      },
-      "desired_skills": [],
-      "to_be_acquired_skills": [],
-      "access_conditions": [],
-      "publication": {
-        "creation": "2026-10-28T08:38:33.616Z",
-        "expiration": "2026-12-28T00:00:00.000Z"
-      },
-      "opening_count": 1,
-      "status": "Active",
-      "to_applicant_questions": [
-        "Pourquoi souhaitez-vous rejoindre notre entreprise ?",
-        "Qu’aimeriez-vous apprendre à travers cette alternance ?",
-        "Décrivez vos expériences passées (stage, job, bénévolat) en lien avec ce poste."
-      ]
-    },
-    "is_delegated": false
-  },
-  {
-    "identifier": {
-      "id": "6ae15d03149b034bd055ce6f",
-      "partner_label": "offres_emploi_lba",
-      "partner_job_id": "6ae15d03149b034bd055ce6f"
-    },
-    "lba_url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6ae15d03149b034bd055ce6f/second-seconde-de-cuisine",
-    "workplace": {
-      "siret": "93902926000014",
-      "brand": null,
-      "legal_name": "MILS TACOS",
-      "website": null,
-      "name": "MILS TACOS",
-      "description": "Mils tacos est une enseigne spécialisée dans la restauration rapide.",
-      "size": "Non diffusé",
-      "location": {
-        "address": "238 AVENUE DES GARRATS 34080 MONTPELLIER",
-        "geopoint": {
-          "coordinates": [
-            3.838753,
-            43.611842
-          ],
-          "type": "Point"
-        }
-      },
-      "domain": {
-        "idcc": null,
-        "opco": "AKTO / Opco entreprises et salariés des services à forte intensité de main d'oeuvre",
-        "naf": {
-          "code": "56.10C",
-          "label": "Restauration de type rapide"
-        }
-      }
-    },
-    "apply": {
-      "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6ae15d03149b034bd055ce6f/second-seconde-de-cuisine",
-      "phone": null,
-      "recipient_id": "partners_6ae15d03149b034bd055ce6f"
-    },
-    "contract": {
-      "start": "2026-10-28T02:25:07.075Z",
-      "start_type": "des_que_possible",
-      "start_is_flexible": false,
-      "duration": 12,
-      "type": [
-        "Apprentissage"
-      ],
-      "remote": null
-    },
-    "offer": {
-      "title": "Second / Seconde de cuisine",
-      "multicast": true,
-      "rome_codes": [
-        "G1609"
-      ],
-      "description": "Le Cuisinier, créateur de saveurs et d'expériences culinaires, est au cœur de l'art gastronomique. Prépare et cuisine des mets selon un plan de production culinaire, les règles d'hygiène et de sécurité alimentaires et la charte qualité de l'établissement Coordonne une équipe en cuisine lors de la préparation des plats Assure la mise en valeur des plats, en respectant les techniques de dressage et de décoration. Gère les stocks et approvisionnements de produits nécessaires à la réalisation des mets Peut élaborer de nouveaux menus et recettes en fonction des saisons et des tendances culinaires Contrôle la propreté de la cuisine et des équipements utilisés",
-      "target_diploma": {
-        "european": "4",
-        "label": "Bac, Bac Pro, BP (Bac)"
-      },
-      "desired_skills": [
-        "Avoir l'esprit d'équipe",
-        "Faire preuve d'autonomie",
-        "Faire preuve de créativité, d'inventivité",
-        "Faire preuve de réactivité"
-      ],
-      "to_be_acquired_skills": [
-        "Management\tAnimer, coordonner une équipe",
-        "Management\tAnticiper les périodes de travail plus soutenues en recrutant des saisonniers et des intérimaires",
-        "Management\tIdentifier les besoins et définir les actions de formation à mettre en place afin de développer les compétences de ses équipes en cuisine",
-        "Management\tPlanifier et organiser l'activité du personnel relevant de sa responsabilité",
-        "Gestion des Ressources Humaines\tAménager un poste et les conditions de travail",
-        "Conseil, Transmission\tFormer le personnel aux nouvelles techniques culinaires",
-        "Conseil, Transmission\tTransmettre une technique, un savoir-faire",
-        "Communication, Multimédia\tOrganiser des événements culinaires spéciaux",
-        "Production, Fabrication\tAdapter les recettes pour des besoins spécifiques (allergies, régimes alimentaires, préférences)",
-        "Production, Fabrication\tConcevoir des recettes et menus",
-        "Production, Fabrication\tCréer des menus saisonniers pour refléter la diversité des produits",
-        "Production, Fabrication\tCuire des viandes, poissons ou légumes",
-        "Production, Fabrication\tCuisiner des sauces pour accompagner les produits",
-        "Production, Fabrication\tDresser des plats pour le service",
-        "Production, Fabrication\tGoûter les préparations culinaires, ajuster leur assaisonnement et prêter attention à l'esthétique des plats avant de les servir",
-        "Production, Fabrication\tGérer le timing de préparation pour un service efficace",
-        "Production, Fabrication\tParticiper à l'élaboration des menus et des cartes avec le responsable de restaurant ou d'établissement",
-        "Production, Fabrication\tPréparer des glaces et des sorbets",
-        "Production, Fabrication\tPréparer des plats culinaires",
-        "Production, Fabrication\tPréparer des plats à base de produits locaux",
-        "Production, Fabrication\tPréparer les viandes et les poissons",
-        "Production, Fabrication\tSuperviser la préparation des produits culinaires",
-        "Maintenance, Réparation\tAssurer la propreté de la zone de travail",
-        "Maintenance, Réparation\tEntretenir des équipements de cuisine professionnelle",
-        "Qualité\tAnalyser les possibles dysfonctionnements présents en cuisine, et proposer des mesures correctives afin d'y remédier",
-        "Qualité\tAssurer le respect des normes d'hygiène et de sécurité alimentaire",
-        "Qualité\tContrôler la qualité de la production de ses équipes, ainsi que la bonne utilisation des équipements et matériels présents en cuisine",
-        "Qualité\tOptimiser les coûts des ingrédients tout en maintenant la qualité",
-        "Qualité\tRéaliser des tests de contrôle de fraîcheur des aliments, des préparations et prélever des échantillons pour le service d'hygiène",
-        "Gestion des stocks\tConditionner des produits",
-        "Gestion des stocks\tGérer l'approvisionnement des matières premières nécessaires en cuisine afin d'éviter les excédents ou la rupture de stock",
-        "Gestion des stocks\tOrganiser le stockage des denrées, en les triant par dates de péremption par exemple",
-        "Gestion des stocks\tRéceptionner des produits, des matières premières, vérifier la conformité d'une livraison",
-        "Pilotage et maîtrise des coûts\tCommander les produits et matières premières auprès des différents fournisseurs et agriculteurs de sa région",
-        "Pilotage et maîtrise des coûts\tDéterminer les coûts de revient des préparations culinaires",
-        "Pilotage et maîtrise des coûts\tLutter contre le gaspillage alimentaire",
-        "Pilotage et maîtrise des coûts\tRéaliser les fiches techniques pour chaque plat (ingrédients, quantités, prix, ...)",
-        "Gestion et contrôle\tSuivre le budget de fonctionnement du périmètre confié",
-        "Protection des personnes et de l'environnement\tEvacuer et trier des déchets, des produits",
-        "Protection des personnes et de l'environnement\tIntégrer l'éco-responsabilité dans toutes les dimensions de son activité",
-        "Développement commercial\tEvaluer la satisfaction client",
-        "Développement commercial\tInnover dans la présentation des plats et des menus",
-        "Communication\tFavoriser un environnement de travail collaboratif",
-        "Organisation\tExpliquer et faire respecter les règles et procédures",
-        "Organisation\tGérer les urgences et les imprévus en cuisine"
-      ],
-      "access_conditions": [
-        "Cet emploi est accessible principalement avec une certification de niveau CAP à Bac de l'hôtellerie-restauration, selon expérience."
-      ],
-      "publication": {
-        "creation": "2026-10-28T02:25:07.075Z",
-        "expiration": "2026-12-28T00:00:00.000Z"
-      },
-      "opening_count": 1,
-      "status": "Active",
-      "to_applicant_questions": [
-        "Qu’aimeriez-vous apprendre à travers cette alternance ?",
-        "Quels outils ou méthodes de travail maîtrisez-vous et souhaitez-vous approfondir ?",
-        "Décrivez vos expériences passées (stage, job, bénévolat) en lien avec ce poste."
-      ]
-    },
-    "is_delegated": false
-  },
-  {
-    "identifier": {
-      "id": "6ae15c5b149b034bd055ce3a",
-      "partner_label": "offres_emploi_lba",
-      "partner_job_id": "6ae15c5b149b034bd055ce3a"
-    },
-    "lba_url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6ae15c5b149b034bd055ce3a/commis-commise-de-restaurant",
-    "workplace": {
-      "siret": "93902926000014",
-      "brand": null,
-      "legal_name": "MILS TACOS",
-      "website": null,
-      "name": "MILS TACOS",
-      "description": "Mils Tacos est une enseigne spécialisée dans la restauration rapide.",
-      "size": "Non diffusé",
-      "location": {
-        "address": "238 AVENUE DES GARRATS 34080 MONTPELLIER",
-        "geopoint": {
-          "coordinates": [
-            3.838753,
-            43.611842
-          ],
-          "type": "Point"
-        }
-      },
-      "domain": {
-        "idcc": null,
-        "opco": "AKTO / Opco entreprises et salariés des services à forte intensité de main d'oeuvre",
-        "naf": {
-          "code": "56.10C",
-          "label": "Restauration de type rapide"
-        }
-      }
-    },
-    "apply": {
-      "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6ae15c5b149b034bd055ce3a/commis-commise-de-restaurant",
-      "phone": null,
-      "recipient_id": "partners_6ae15c5b149b034bd055ce3a"
-    },
-    "contract": {
-      "start": "2026-10-28T02:22:19.335Z",
-      "start_type": "des_que_possible",
-      "start_is_flexible": false,
-      "duration": 12,
-      "type": [
-        "Apprentissage"
-      ],
-      "remote": null
-    },
-    "offer": {
-      "title": "Commis / Commise de restaurant",
-      "multicast": true,
-      "rome_codes": [
-        "G1803"
-      ],
-      "description": "Le Serveur en restauration joue un rôle clé dans l'accueil et la réalisation d'un service à table de qualité. Accueille et installe les clients à leur table avec courtoisie Conseille les clients sur la carte, les différents plats et les boissons Prend les commandes et sert les clients avec efficacité Gère les encaissements et les transactions financières Veille à la propreté et à la bonne présentation des tables Assure le suivi des stocks de nourriture et de boissons Peut organiser et servir lors d'événements spéciaux ou de banquets",
-      "target_diploma": {
-        "european": "5",
-        "label": "BTS, DEUST (Bac+2)"
-      },
-      "desired_skills": [
-        "Avoir l'esprit d'équipe",
-        "Avoir le sens du service",
-        "Faire preuve de contrôle de soi",
-        "Organiser son travail selon les priorités et les objectifs"
-      ],
-      "to_be_acquired_skills": [
-        "Production, Fabrication\tPréparer des boissons chaudes ou froides",
-        "Production, Fabrication\tPréparer, assembler des plats simples",
-        "Production, Fabrication\tVeiller à la présentation soignée des plats",
-        "Aménagement\tRéaliser la mise en place de la salle et de l'office",
-        "Maintenance, Réparation\tEntretenir, nettoyer un espace, un lieu, un local",
-        "Maintenance, Réparation\tEssuyer et ranger la vaisselle, la verrerie, les ustensiles de cuisine",
-        "Prévention des risques\tMaintenir un environnement de travail sécurisé et organisé",
-        "Gestion des stocks\tParticiper à la gestion des stocks de nourriture et de boissons",
-        "Gestion des stocks\tParticiper à un inventaire",
-        "Gestion des stocks\tRanger des produits ou marchandises selon leurs dates de validité et les conditions de conservation",
-        "Gestion des stocks\tRéceptionner des produits, des matières premières, vérifier la conformité d'une livraison",
-        "Gestion administrative et comptable\tProcéder à l'encaissement",
-        "Pilotage et maîtrise des coûts\tSaisir une commande sur informatique",
-        "Droit, contentieux et négociation\tGérer les situations d'urgence ou les plaintes des clients",
-        "Protection des personnes et de l'environnement\tAssister et aider les personnes en attendant les secours",
-        "Protection des personnes et de l'environnement\tIntégrer l'éco-responsabilité dans toutes les dimensions de son activité",
-        "Relation client\tAccueillir le client et l'installer",
-        "Relation client\tConseiller le client dans ses choix de boissons ou plats selon ses goûts",
-        "Relation client\tEffectuer le service des plats à table",
-        "Relation client\tEvaluer la satisfaction des clients et recueillir les feedbacks",
-        "Relation client\tGarantir la satisfaction du client",
-        "Relation client\tPrendre une commande client",
-        "Relation client\tProposer des produits additionnels",
-        "Relation client\tRenseigner le client sur la composition des produits, allergènes, provenance",
-        "Communication\tMaintenir une communication claire et professionnelle",
-        "Communication\tRendre compte de son action, de risques ou d'anomalies au responsable",
-        "Communication\tS'exprimer avec politesse et courtoisie",
-        "Organisation\tRespecter des règles, des consignes, normes et procédures opérationnelles",
-        "Organisation\tRespecter les règles de Qualité, Hygiène, Sécurité, Santé et Environnement (QHSSE)"
-      ],
-      "access_conditions": [
-        "Cet emploi est accessible avec une certification de niveau CAP à Bac (niveau 3 ou 4) de l'hôtellerie/restauration."
-      ],
-      "publication": {
-        "creation": "2026-10-28T02:22:19.335Z",
-        "expiration": "2026-12-28T00:00:00.000Z"
-      },
-      "opening_count": 1,
-      "status": "Active",
-      "to_applicant_questions": [
-        "Qu’aimeriez-vous apprendre à travers cette alternance ?",
-        "Quels outils ou méthodes de travail maîtrisez-vous et souhaitez-vous approfondir ?",
-        "Décrivez vos expériences passées (stage, job, bénévolat) en lien avec ce poste."
-      ]
-    },
-    "is_delegated": false
-  },
-  {
-    "identifier": {
       "id": "6ae097fbbbefc38a6ced74ce",
       "partner_label": "offres_emploi_lba",
       "partner_job_id": "6ae097fbbbefc38a6ced74ce"
@@ -4791,6 +4397,77 @@
       "publication": {
         "creation": "2026-10-30T09:39:40.392Z",
         "expiration": "2026-12-30T09:39:40.392Z"
+      },
+      "opening_count": 1,
+      "status": "Active",
+      "to_applicant_questions": null
+    },
+    "is_delegated": false
+  },
+  {
+    "identifier": {
+      "id": "6b30ce2ffe8942750e060db7",
+      "partner_label": "Direct Emploi",
+      "partner_job_id": "57513651"
+    },
+    "lba_url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6b30ce2ffe8942750e060db7/auxiliaire-de-vie-en-alternance-h-f",
+    "workplace": {
+      "siret": "45105338300837",
+      "brand": null,
+      "legal_name": "VITALLIANCE",
+      "website": null,
+      "name": "VITALLIANCE",
+      "description": "<p>Vitalliance est un acteur majeur des services à la personne en France, spécialisé dans l’aide à domicile pour les personnes âgées et les personnes en situation de handicap.</p><p>Elle propose des prestations sur mesure 24h/24 et 7j/7, telles que l’aide au quotidien, l’habitat inclusif, la téléassistance, ainsi que des accompagnements pour le sport ou les loisirs. Il s'agit d'une société à mission, engagée dans la qualité humaine et sociétale de ses services</p>",
+      "size": "5 000 à 9 999 salariés",
+      "location": {
+        "address": "34000 Montpellier",
+        "geopoint": {
+          "coordinates": [
+            3.87048,
+            43.610476
+          ],
+          "type": "Point"
+        }
+      },
+      "domain": {
+        "idcc": 3127,
+        "opco": "Opco entreprises de proximité",
+        "naf": {
+          "code": "88.10A",
+          "label": "Aide à domicile"
+        }
+      }
+    },
+    "apply": {
+      "url": "https://www.directemploi.com/candidatOffre/57513651?utm_source=labonnealternance&utm_medium=referral&utm_campaign=La-bonne-alternance",
+      "phone": null,
+      "recipient_id": "partners_6b30ce2ffe8942750e060db7"
+    },
+    "contract": {
+      "start": null,
+      "start_type": null,
+      "start_is_flexible": null,
+      "duration": null,
+      "type": [
+        "Apprentissage",
+        "Professionnalisation"
+      ],
+      "remote": null
+    },
+    "offer": {
+      "title": "Auxiliaire de vie en alternance H/F",
+      "multicast": true,
+      "rome_codes": [
+        "K1302"
+      ],
+      "description": "<p>À Propos de Nous<br />Rejoignez Vitalliance, le leader de l'aide à domicile en France ! Avec plus de 237 agences et 11000 collaborateurs.Vitalliance est une société à mission notre raison d’être est :<br />\"Prendre soin des personnes en perte d’autonomie et bâtir ensemble une société du mieux vivre à domicile accessible à tous.\"<br />Notre mot d’ordre : Savoir être là.</p><p>Missions<br />Vous souhaitez donner un nouveau sens à votre carrière ?</p><p>Votre mission, en tant qu’auxiliaire de vie (ADV) en contrat d’apprentissage ou professionnalisation, vous êtes un véritable partenaire de vie pour les personnes accompagnées. Concrètement, vous serez amené(e) à en binôme :</p><p>- Accompagner les personnes en situation de handicap ou âgées dans les actes de la vie quotidienne : lever, coucher, hygiène, mobilité, repas, courses, soutien moral...</p><p>- Adapter votre communication, votre rythme et vos gestes selon les besoins uniques de chaque bénéficiaire, dans le respect de sa dignité et de son intimité.</p><p>- Être attentif(ve) aux attentes de la personne et de ses proches, et contribuer à son bien-être et à son autonomie.</p><p>- Incarner au quotidien notre raison d’être : « Savoir être là », avec écoute, respect et bienveillance.</p><p>Profil recherché<br />Même sans expérience ni diplôme, nous vous accompagnons pas à pas dans votre reconversion vers un métier humain et porteur de sens.Nous recherchons des personnes capables de :</p><p>- Faire preuve d’empathie, de patience et de respect</p><p>- Être à l’écoute et savoir s’adapter aux situations imprévues</p><p>- Être fiable, ponctuel(le) et responsable</p><p>Contrat et avantages<br />Ce que nous offrons : Chez Vitalliance, nous savons que prendre soin des autres commence par prendre soin de vous .</p><p>- Un contrat d’apprentissage ou professionnalisation : temps plein</p><p>- Une rémunération valorisante : salaire en fonction du smic 78 à 100 %</p><p>- Des déplacements indemnisés : remboursement intégral du titre de transport ou 0,40<br />€/km + temps de trajet payé (selon règles internes)</p><p>- Une mutuelle moderne, avantageuse et rapide, prise en charge à 50 %.</p><p>- Un service social dédié pour vous accompagner dans vos démarches personnelles<br />et professionnelles.</p><p>- Des événements réguliers pour rencontrer, échanger et créer du lien avec vos<br />collègues.</p><p>- De vraies perspectives d’évolution grâce à notre centre de formation interne. (ADV<br />Formateur, ADV Référent, ADV Contrôleur Qualité)</p><p>Rejoindre Vitalliance, c’est intégrer une équipe engagée, humaine et solidaire.<br />C’est donner du sens à votre métier, et participer à une aventure collective : construire une société plus inclusive et bienveillante.</p><p>Chez Vitalliance, nous reconnaissons les compétences des personnes en situation de handicap et leur donnons les moyens d'exprimer tous leurs talents.</p><p>Dans le cadre de notre processus de recrutement, un premier échange téléphonique peut être réalisé par un assistant virtuel. Cet échange nous permet de mieux comprendre votre profil avant un contact avec notre équipe, qui reste pleinement impliquée dans le suivi de votre candidature.</p>",
+      "target_diploma": null,
+      "desired_skills": [],
+      "to_be_acquired_skills": [],
+      "access_conditions": [],
+      "publication": {
+        "creation": "2026-12-27T08:37:03.130Z",
+        "expiration": "2027-01-26T08:30:01.000Z"
       },
       "opening_count": 1,
       "status": "Active",
