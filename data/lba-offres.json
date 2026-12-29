@@ -1,6 +1,357 @@
 [
   {
     "identifier": {
+      "id": "6b3397cce6fb3ddbb2d5f2eb",
+      "partner_label": "offres_emploi_lba",
+      "partner_job_id": "6b3397cce6fb3ddbb2d5f2eb"
+    },
+    "lba_url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6b3397cce6fb3ddbb2d5f2eb/adjoint-adjointe-responsable-de-magasin-de-détail",
+    "workplace": {
+      "siret": "42361382700017",
+      "brand": null,
+      "legal_name": "LA SOURCE",
+      "website": null,
+      "name": "LA SOURCE",
+      "description": "La Source SARL est la société chargée de l'hébergement et la restauration de la communauté résidente et des visiteurs du centre de retraite bouddhiste de Lerab Ling (www.lien_non_disponible.com) dans l'Herault. Elle gère également une boutique pour les visiteurs et une boutique en ligne.(www.lien_non_disponible.com). Nous recherchons un/une alternante pour étoffer l'équipe en charge de ces deux boutiques.",
+      "size": "20 à 49 salariés",
+      "location": {
+        "address": "L ENGAYRESQUE 34650 ROQUEREDONDE",
+        "geopoint": {
+          "coordinates": [
+            3.237358,
+            43.800134
+          ],
+          "type": "Point"
+        }
+      },
+      "domain": {
+        "idcc": null,
+        "opco": "inconnu",
+        "naf": {
+          "code": "55.90Z",
+          "label": "Autres hébergements"
+        }
+      }
+    },
+    "apply": {
+      "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6b3397cce6fb3ddbb2d5f2eb/adjoint-adjointe-responsable-de-magasin-de-détail",
+      "phone": null,
+      "recipient_id": "partners_6b3397cce6fb3ddbb2d5f2eb"
+    },
+    "contract": {
+      "start": "2027-06-01T00:00:00.000Z",
+      "start_type": "precise_date",
+      "start_is_flexible": true,
+      "duration": 12,
+      "type": [
+        "Apprentissage"
+      ],
+      "remote": null
+    },
+    "offer": {
+      "title": "Adjoint / Adjointe responsable de magasin de détail",
+      "multicast": true,
+      "rome_codes": [
+        "D1302"
+      ],
+      "description": "Le Responsable de boutique gère le quotidien d'un espace de vente pour en maximiser l'attractivité et les performances. Gère l'activité quotidienne de la boutique pour assurer la satisfaction client et atteindre les objectifs de vente Supervise et forme une équipe de vente pour optimiser le service client Met en place des stratégies de merchandising pour maximiser l'impact visuel des produits Analyse les indicateurs de performance pour ajuster les stratégies commerciales Assure la gestion des stocks et des approvisionnements pour répondre aux besoins des clients Maintient une excellente présentation de la boutique et veille au respect des normes de la marque",
+      "target_diploma": {
+        "european": "5",
+        "label": "BTS, DEUST (Bac+2)"
+      },
+      "desired_skills": [
+        "Etre force de proposition",
+        "Faire preuve de leadership",
+        "Organiser son travail selon les priorités et les objectifs"
+      ],
+      "to_be_acquired_skills": [
+        "Management\tEvaluer régulièrement les compétences techniques de l'équipe",
+        "Management\tMaintenir une communication efficace entre l'équipe et la direction",
+        "Conseil, Transmission\tFormer les nouveaux employés aux procédures de la boutique",
+        "Conseil, Transmission\tFormer les nouveaux employés aux techniques de vente",
+        "Communication, Multimédia\tIntégrer des technologies numériques pour améliorer l'expérience client",
+        "Data et Nouvelles technologies\tUtiliser des logiciels de gestion de boutique pour optimiser les opérations",
+        "Gestion des stocks\tAssurer le suivi des stocks en temps réel",
+        "Gestion des stocks\tDéfinir des besoins en approvisionnement",
+        "Gestion des stocks\tIdentifier et gérer des invendus",
+        "Gestion des stocks\tMettre en place une politique de gestion des stocks",
+        "Gestion des stocks\tRéceptionner des produits, des matières premières, vérifier la conformité d'une livraison",
+        "Gestion des stocks\tStocker un produit",
+        "Logistique\tOrganiser le traitement des commandes",
+        "Gestion administrative et comptable\tPlanifier les horaires de travail en fonction des pics d'activité",
+        "Gestion administrative et comptable\tSurveiller régulièrement les performances de vente et ajuster les stratégies",
+        "Pilotage et maîtrise des coûts\tAssurer la gestion administrative d'une activité",
+        "Pilotage et maîtrise des coûts\tContrôler la réalisation et les coûts d'une prestation",
+        "Pilotage et maîtrise des coûts\tIdentifier et sélectionner des fournisseurs, sous-traitants, prestataires",
+        "Pilotage et maîtrise des coûts\tNégocier des conditions de paiement avec les fournisseurs",
+        "Gestion et contrôle\tElaborer, suivre et piloter un budget",
+        "Gestion et contrôle\tGérer les budgets alloués aux activités commerciales",
+        "Gestion et contrôle\tRéaliser des opérations comptables",
+        "Droit, contentieux et négociation\tAssurer la conformité réglementaire des activités de la boutique",
+        "Droit, contentieux et négociation\tNégocier un contrat",
+        "Droit, contentieux et négociation\tTraiter les réclamations des clients",
+        "Protection des personnes et de l'environnement\tIntégrer l'éco-responsabilité dans toutes les dimensions de son activité",
+        "Relation client\tAccueillir, orienter et renseigner un client",
+        "Relation client\tGérer les retours des clients pour améliorer les services",
+        "Développement commercial\tAnalyser les tendances de vente pour ajuster les commandes",
+        "Développement commercial\tConcevoir des outils d'aide à la vente",
+        "Développement commercial\tConclure une transaction",
+        "Développement commercial\tElaborer une stratégie commerciale",
+        "Développement commercial\tFavoriser l'innovation dans les approches de vente",
+        "Développement commercial\tMettre en oeuvre des actions commerciales et promotionnelles",
+        "Développement commercial\tOrganiser et agencer l'espace de vente en mettant en valeur les produits, les nouveautés, les collections et les promotions",
+        "Développement commercial\tPrésenter et valoriser un produit ou un service",
+        "Stratégie de développement\tDiriger et gérer un ensemble, une structure, une organisation",
+        "Stratégie de développement\tMettre en place des indicateurs de performance technique",
+        "Stratégie de développement\tOptimiser les processus de paiement en ligne",
+        "Organisation\tAssurer le respect des normes de sécurité et d'hygiène en boutique"
+      ],
+      "access_conditions": [
+        "Cet emploi est accessible avec des formations variées allant du niveau BAC au niveau BAC+3 dans le domaine du commerce et de de la vente."
+      ],
+      "publication": {
+        "creation": "2026-12-29T11:21:48.266Z",
+        "expiration": "2027-02-28T00:00:00.000Z"
+      },
+      "opening_count": 1,
+      "status": "Active",
+      "to_applicant_questions": [
+        "Pourquoi souhaitez-vous rejoindre notre entreprise ?",
+        "Quels outils ou méthodes de travail maîtrisez-vous et souhaitez-vous approfondir ?",
+        "Décrivez vos expériences passées (stage, job, bénévolat) en lien avec ce poste."
+      ]
+    },
+    "is_delegated": false
+  },
+  {
+    "identifier": {
+      "id": "6b3396a6e6fb3ddbb2d5f279",
+      "partner_label": "offres_emploi_lba",
+      "partner_job_id": "6b3396a6e6fb3ddbb2d5f279"
+    },
+    "lba_url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6b3396a6e6fb3ddbb2d5f279/commis-commise-de-cuisine-de-collectivité",
+    "workplace": {
+      "siret": "42361382700017",
+      "brand": null,
+      "legal_name": "LA SOURCE",
+      "website": null,
+      "name": "LA SOURCE",
+      "description": "La Source SARL est la société en charge des activités d'hébergement et de restauration de la communauté et des visiteurs du centre de retraite bouddhiste de Lerab Ling (www.lien_non_disponible.com). A ce titre elle gère une cuisine de restauration collective qui sert de 50 personnes à 400 personnes en fonction de la saison. Nous recherchons des alternants pour faire partie de cette équipe.",
+      "size": "20 à 49 salariés",
+      "location": {
+        "address": "L ENGAYRESQUE 34650 ROQUEREDONDE",
+        "geopoint": {
+          "coordinates": [
+            3.237358,
+            43.800134
+          ],
+          "type": "Point"
+        }
+      },
+      "domain": {
+        "idcc": null,
+        "opco": "inconnu",
+        "naf": {
+          "code": "55.90Z",
+          "label": "Autres hébergements"
+        }
+      }
+    },
+    "apply": {
+      "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6b3396a6e6fb3ddbb2d5f279/commis-commise-de-cuisine-de-collectivité",
+      "phone": null,
+      "recipient_id": "partners_6b3396a6e6fb3ddbb2d5f279"
+    },
+    "contract": {
+      "start": "2027-07-01T00:00:00.000Z",
+      "start_type": "precise_date",
+      "start_is_flexible": true,
+      "duration": 6,
+      "type": [
+        "Apprentissage"
+      ],
+      "remote": null
+    },
+    "offer": {
+      "title": "Commis / Commise de cuisine de collectivité",
+      "multicast": true,
+      "rome_codes": [
+        "G1607"
+      ],
+      "description": "Participe aux activités de production culinaire (préparation, assemblage, dressage) selon les règles d'hygiène et de sécurité alimentaires et la charte qualité de l'établissement. Assure la mise en place des espaces de restauration ainsi que la distribution et le service des repas. Accueille les clients et peut procéder à l'encaissement des ventes. Réceptionne et stocke les produits alimentaires. Assure le rangement, nettoyage et entretien des matériels de restauration et des espaces.",
+      "target_diploma": {
+        "european": "4",
+        "label": "Bac, Bac Pro, BP (Bac)"
+      },
+      "desired_skills": [
+        "Avoir l'esprit d'équipe",
+        "Avoir le sens du service",
+        "Etre ouvert aux changements"
+      ],
+      "to_be_acquired_skills": [
+        "Conception\tPlanifier une production selon les flux de vente prévisionnels",
+        "Production, Fabrication\tCuire des viandes, poissons ou légumes",
+        "Production, Fabrication\tMettre en oeuvre les processus et les modes opératoires techniques",
+        "Production, Fabrication\tPréparer des boissons chaudes ou froides",
+        "Production, Fabrication\tPréparer des plats culinaires",
+        "Production, Fabrication\tPréparer ou réchauffer des pains et des viennoiseries",
+        "Production, Fabrication\tPréparer, assembler des plats simples",
+        "Production, Fabrication\tRelever, contrôler, ajuster des mesures et dosages",
+        "Production, Fabrication\tRéaliser des techniques de préparation culinaire en collectivité",
+        "Maintenance, Réparation\tEntretenir des équipements de cuisine professionnelle",
+        "Maintenance, Réparation\tEntretenir, nettoyer un espace, un lieu, un local",
+        "Maintenance, Réparation\tRéaliser la plonge",
+        "Gestion des stocks\tConditionner des produits",
+        "Gestion des stocks\tRéceptionner des produits, des matières premières, vérifier la conformité d'une livraison",
+        "Transport\tLivrer une commande",
+        "Gestion administrative et comptable\tProcéder à l'encaissement",
+        "Protection des personnes et de l'environnement\tEvacuer et trier des déchets, des produits",
+        "Relation client\tAccueillir, orienter, renseigner un public",
+        "Relation client\tRemettre la commande au client (service à l'assiette, emballage à emporter, plateau, ...)",
+        "Relation client\tRéaliser un service en salle",
+        "Relation client\tRépondre aux attentes d'un client",
+        "Développement commercial\tDisposer des produits sur le lieu de vente",
+        "Organisation\tRespecter des règles, des consignes, normes et procédures opérationnelles"
+      ],
+      "access_conditions": [
+        "Cet emploi est accessible sans diplôme ni expérience professionnelle. Toutefois une formation en cuisine peut en faciliter l'accès."
+      ],
+      "publication": {
+        "creation": "2026-12-29T11:16:54.442Z",
+        "expiration": "2027-02-28T00:00:00.000Z"
+      },
+      "opening_count": 2,
+      "status": "Active",
+      "to_applicant_questions": [
+        "Pourquoi souhaitez-vous rejoindre notre entreprise ?",
+        "Décrivez vos expériences passées (stage, job, bénévolat) en lien avec ce poste.",
+        "Qu’aimeriez-vous apprendre à travers cette alternance ?"
+      ]
+    },
+    "is_delegated": false
+  },
+  {
+    "identifier": {
+      "id": "6b33957dfe8942750e069996",
+      "partner_label": "offres_emploi_lba",
+      "partner_job_id": "6b33957dfe8942750e069996"
+    },
+    "lba_url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6b33957dfe8942750e069996/agent-agente-d-entretien-et-de-maintenance-des-bâtiments",
+    "workplace": {
+      "siret": "42361382700017",
+      "brand": null,
+      "legal_name": "LA SOURCE",
+      "website": null,
+      "name": "LA SOURCE",
+      "description": "La Source est la société chargée de l'hébergement et la restauration collective de la communauté et des visiteurs du centre de retraite bouddhiste de Lerab Ling, dans l'Herault (www.lien_non_disponible.com).  Nous recherchons un alternant pour intégrer l'équipe du site, en charge de l'entretien du site (maintenance, réparations) . Lerab Ling s'étend sur 140 hectares et La Source gère plus de 220 lits.",
+      "size": "20 à 49 salariés",
+      "location": {
+        "address": "L ENGAYRESQUE 34650 ROQUEREDONDE",
+        "geopoint": {
+          "coordinates": [
+            3.237358,
+            43.800134
+          ],
+          "type": "Point"
+        }
+      },
+      "domain": {
+        "idcc": null,
+        "opco": "inconnu",
+        "naf": {
+          "code": "55.90Z",
+          "label": "Autres hébergements"
+        }
+      }
+    },
+    "apply": {
+      "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6b33957dfe8942750e069996/agent-agente-d-entretien-et-de-maintenance-des-bâtiments",
+      "phone": null,
+      "recipient_id": "partners_6b33957dfe8942750e069996"
+    },
+    "contract": {
+      "start": "2027-04-01T00:00:00.000Z",
+      "start_type": "precise_date",
+      "start_is_flexible": true,
+      "duration": 6,
+      "type": [
+        "Apprentissage"
+      ],
+      "remote": null
+    },
+    "offer": {
+      "title": "Agent / Agente d'entretien et de maintenance des bâtiments",
+      "multicast": true,
+      "rome_codes": [
+        "I1203"
+      ],
+      "description": "L'Agent d'entretien du bâtiment, professionnel polyvalent, assure la maintenance préventive et corrective des bâtiments et installations dont il a la charge. Contrôle régulièrement l'état des équipements et leur fonctionnement Réalise des travaux de réparation de maçonnerie, peinture, plomberie et électricité selon les besoins Veille à la propreté des espaces intérieurs et extérieurs Gère le stock de matériel et de fournitures nécessaires à l'entretien des bâtiments Peut réaliser des aménagements ou travaux neufs afin d'améliorer la qualité des bâtiments et installations",
+      "target_diploma": {
+        "european": "4",
+        "label": "Bac, Bac Pro, BP (Bac)"
+      },
+      "desired_skills": [
+        "Faire preuve d'autonomie",
+        "Faire preuve de réactivité",
+        "Organiser son travail selon les priorités et les objectifs"
+      ],
+      "to_be_acquired_skills": [
+        "Production, Fabrication\tDémonter des éléments mobiliers, équipements sportifs, cloisons ou faux-plafonds",
+        "Production, Fabrication\tDéposer un revêtement de sol ou mural",
+        "Production, Fabrication\tRéaliser une intervention nécessitant une habilitation",
+        "Aménagement\tEntretenir un espace vert",
+        "Construction\tFixer, poser, installer des éléments, des ouvrages",
+        "Construction\tMonter des cloisons ou faux-plafonds",
+        "Construction\tMonter du mobilier",
+        "Construction\tRéaliser le montage et la mise en place de protections collectives (écran, sas, paroi, ...)",
+        "Construction\tRéaliser, poser des revêtements",
+        "Maintenance, Réparation\tAppliquer des méthodes de lutte intégrée contre les nuisibles",
+        "Maintenance, Réparation\tAssurer la maintenance préventive des installations",
+        "Maintenance, Réparation\tDiagnostiquer une panne sur une installation (éclairage, chauffage, sanitaires)",
+        "Maintenance, Réparation\tEffectuer des travaux de réparation courante en plomberie, peinture, électricité",
+        "Maintenance, Réparation\tEffectuer la maintenance de premier niveau des outillages et des équipements",
+        "Maintenance, Réparation\tEntretenir des stades, équipements sportifs",
+        "Maintenance, Réparation\tEntretenir l'installation sanitaire, de chauffage et de production d'eau chaude",
+        "Maintenance, Réparation\tEntretenir un logement",
+        "Maintenance, Réparation\tNettoyer les surfaces et les espaces communs",
+        "Maintenance, Réparation\tRéaliser des travaux de bricolage courants (changer un joint, une ampoule...)",
+        "Maintenance, Réparation\tRéparer ou modifier des éléments maçonnés",
+        "Maintenance, Réparation\tRéparer ou remplacer les poignées, vitres, rails, ... de portes, fenêtres, ...",
+        "Prévention des risques\tAssurer la sécurité des zones de travail et signaler les dangers potentiels",
+        "Prévention des risques\tContrôler la qualité des installations électriques",
+        "Prévention des risques\tDétecter les dysfonctionnements nécessitant l'intervention d'un intervenant extérieur",
+        "Prévention des risques\tImplanter des éléments de sécurité ou de signalisation",
+        "Prévention des risques\tSurveiller les systèmes de chauffage et de refroidissement pour garantir leur bon fonctionnement",
+        "Qualité\tInspecter régulièrement les structures du bâtiment pour identifier les besoins de réparation",
+        "Gestion des stocks\tGérer les stocks de matériel de nettoyage et de maintenance",
+        "Droit, contentieux et négociation\tVeiller au respect des normes de sécurité",
+        "Protection des personnes et de l'environnement\tEncourager les écogestes et la réduction de l'empreinte environnementale",
+        "Protection des personnes et de l'environnement\tGérer les déchets et le recyclage de manière écologique",
+        "Relation client\tRépondre aux attentes d'un client",
+        "Communication\tArgumenter pour obtenir des ressources supplémentaires pour des projets de maintenance",
+        "Communication\tCommuniquer à l'oral en milieu professionnel",
+        "Organisation\tAgir rapidement en cas d'urgence pour minimiser les dommages",
+        "Organisation\tAlerter le service de maintenance"
+      ],
+      "access_conditions": [
+        "Cet emploi est accessible avec un diplôme de niveau CAP à Bac dans le secteur du bâtiment ou la maintenance de bâtiments de collectivités. Une expérience professionnelle dans un domaine du second œuvre est souvent demandée. Des habilitations peuvent être nécessaires pour la manipulation sécurisée des installations électriques."
+      ],
+      "publication": {
+        "creation": "2026-12-29T11:11:57.631Z",
+        "expiration": "2027-02-28T00:00:00.000Z"
+      },
+      "opening_count": 1,
+      "status": "Active",
+      "to_applicant_questions": [
+        "Pourquoi souhaitez-vous rejoindre notre entreprise ?",
+        "Décrivez vos expériences passées (stage, job, bénévolat) en lien avec ce poste.",
+        "Quels outils ou méthodes de travail maîtrisez-vous et souhaitez-vous approfondir ?"
+      ]
+    },
+    "is_delegated": false
+  },
+  {
+    "identifier": {
       "id": "6b2d2192c1b7c9a2b4aaf563",
       "partner_label": "offres_emploi_lba",
       "partner_job_id": "6b2d2192c1b7c9a2b4aaf563"
@@ -1810,83 +2161,6 @@
       "opening_count": 2,
       "status": "Active",
       "to_applicant_questions": []
-    },
-    "is_delegated": false
-  },
-  {
-    "identifier": {
-      "id": "6ae097fbbbefc38a6ced74ce",
-      "partner_label": "offres_emploi_lba",
-      "partner_job_id": "6ae097fbbbefc38a6ced74ce"
-    },
-    "lba_url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6ae097fbbbefc38a6ced74ce/commis-de-cuisine-en-alternance-h-f",
-    "workplace": {
-      "siret": "53987520300017",
-      "brand": null,
-      "legal_name": "HOLDING SOFIBAR",
-      "website": null,
-      "name": "HOLDING SOFIBAR",
-      "description": "Bienvenue au sein d’un groupe de 4 établissements :\n\nLa Casa Cubana : bar à tapas, produits frais cuisinés maison faits minute, vins et cocktails en ambiance lounge.\n\nL’Irish Tavern : pub irlandais typique alliant tapas méditerranéennes, bières, vins et cocktails.\n\nLa Casita Del Barrio : bar hispanique convivial aux tapas variées, renouvelées et raffinées.\n\nLe Cubanito : bar musical ultra festif, cocktails et fiesta !\n\nDepuis 20 ans, nous sommes un spécialiste reconnu de la formation des jeunes aux métiers du bar, du service et de la cuisine.\n\nAccompagné par des responsables eux-mêmes issus de l’alternance, vous serez formé aux spécificités des 4 lieux. Vos créations se retrouveront à la carte. Les responsabilités vous ouvriront les bras, choisissez celles que vous souhaitez.",
-      "size": "3 à 5 salariés",
-      "location": {
-        "address": "46 TRAVERSE DU LEZ 34970 LATTES",
-        "geopoint": {
-          "coordinates": [
-            3.904809,
-            43.580952
-          ],
-          "type": "Point"
-        }
-      },
-      "domain": {
-        "idcc": null,
-        "opco": "AKTO / Opco entreprises et salariés des services à forte intensité de main d'oeuvre",
-        "naf": {
-          "code": "70.10Z",
-          "label": "Activités des sièges sociaux"
-        }
-      }
-    },
-    "apply": {
-      "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6ae097fbbbefc38a6ced74ce/commis-de-cuisine-en-alternance-h-f",
-      "phone": null,
-      "recipient_id": "partners_6ae097fbbbefc38a6ced74ce"
-    },
-    "contract": {
-      "start": "2026-10-27T12:24:27.064Z",
-      "start_type": "des_que_possible",
-      "start_is_flexible": false,
-      "duration": 12,
-      "type": [
-        "Apprentissage"
-      ],
-      "remote": null
-    },
-    "offer": {
-      "title": "Commis de cuisine en alternance H/F",
-      "multicast": true,
-      "rome_codes": [
-        "G1602"
-      ],
-      "description": "En partenariat avec 7 centres de formations et des postes ouverts dans tous les domaines, à vous de choisir le centre et le poste qui vous intéresse.\n\nResponsabilités\n\nParticiper à la préparation des aliments selon les recettes établies\nAssurer la mise en place des ingrédients et des équipements nécessaires au service\nContribuer à la réalisation des plats en respectant les normes de qualité et de présentation\nVeiller à la propreté et à l'organisation de l'espace de travail\nRespecter les règles de sécurité alimentaire et d'hygiène en vigueur\nAider à l'inventaire des produits et signaler les besoins en approvisionnement\nProfil recherché\nVous êtes fait(e) pour ce poste si :\n\nVous possédez un bon sens de l'organisation et êtes capable de travailler sous pression\nVous êtes dynamique, motivé(e) et aimez le travail en équipe\nVous faites preuve d'une grande rigueur dans votre travail\nRejoignez-nous pour faire partie d'une aventure culinaire enrichissante où votre talent sera valorisé !\n\nType d'emploi : Temps plein, Alternance\nSalaire : 775,00€ à 1 400,00€ par mois",
-      "target_diploma": {
-        "european": "3",
-        "label": "CAP, BEP (Infrabac)"
-      },
-      "desired_skills": [],
-      "to_be_acquired_skills": [],
-      "access_conditions": [],
-      "publication": {
-        "creation": "2026-10-27T12:24:27.064Z",
-        "expiration": "2026-12-29T00:00:00.000Z"
-      },
-      "opening_count": 2,
-      "status": "Active",
-      "to_applicant_questions": [
-        "Décrivez vos expériences passées (stage, job, bénévolat) en lien avec ce poste.",
-        "Pourquoi souhaitez-vous effectuer votre alternance dans ce secteur d'activité ?",
-        "Pourquoi souhaitez-vous rejoindre notre entreprise ?"
-      ]
     },
     "is_delegated": false
   },
@@ -7984,290 +8258,6 @@
   },
   {
     "identifier": {
-      "id": "6b0be419e33cb2468cfcea54",
-      "partner_label": "Direct Emploi",
-      "partner_job_id": "57216804"
-    },
-    "lba_url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6b0be419e33cb2468cfcea54/auxiliaire-de-vie-en-alternance-h-f",
-    "workplace": {
-      "siret": "45105338300837",
-      "brand": null,
-      "legal_name": "VITALLIANCE",
-      "website": null,
-      "name": "VITALLIANCE",
-      "description": "<p>Vitalliance est un acteur majeur des services à la personne en France, spécialisé dans l’aide à domicile pour les personnes âgées et les personnes en situation de handicap.</p><p>Elle propose des prestations sur mesure 24h/24 et 7j/7, telles que l’aide au quotidien, l’habitat inclusif, la téléassistance, ainsi que des accompagnements pour le sport ou les loisirs. Il s'agit d'une société à mission, engagée dans la qualité humaine et sociétale de ses services</p>",
-      "size": "5 000 à 9 999 salariés",
-      "location": {
-        "address": "34120 Pézenas",
-        "geopoint": {
-          "coordinates": [
-            3.418941,
-            43.456901
-          ],
-          "type": "Point"
-        }
-      },
-      "domain": {
-        "idcc": 3127,
-        "opco": "Opco entreprises de proximité",
-        "naf": {
-          "code": "88.10A",
-          "label": "Aide à domicile"
-        }
-      }
-    },
-    "apply": {
-      "url": "https://www.directemploi.com/candidatOffre/57216804?utm_source=labonnealternance&utm_medium=referral&utm_campaign=La-bonne-alternance",
-      "phone": null,
-      "recipient_id": "partners_6b0be419e33cb2468cfcea54"
-    },
-    "contract": {
-      "start": null,
-      "start_type": null,
-      "start_is_flexible": null,
-      "duration": null,
-      "type": [
-        "Apprentissage",
-        "Professionnalisation"
-      ],
-      "remote": null
-    },
-    "offer": {
-      "title": "Auxiliaire de vie en alternance H/F",
-      "multicast": true,
-      "rome_codes": [
-        "K1302"
-      ],
-      "description": "<p>À Propos de Nous<br />Rejoignez Vitalliance, le leader de l'aide à domicile en France ! Avec plus de 237 agences et 11000 collaborateurs.Vitalliance est une société à mission notre raison d’être est :<br />\"Prendre soin des personnes en perte d’autonomie et bâtir ensemble une société du mieux vivre à domicile accessible à tous.\"<br />Notre mot d’ordre : Savoir être là.</p><p>Missions<br />Vous souhaitez donner un nouveau sens à votre carrière ?</p><p>Votre mission, en tant qu’auxiliaire de vie (ADV) en contrat d’apprentissage ou professionnalisation, vous êtes un véritable partenaire de vie pour les personnes accompagnées. Concrètement, vous serez amené(e) à en binôme :</p><p>- Accompagner les personnes en situation de handicap ou âgées dans les actes de la vie quotidienne : lever, coucher, hygiène, mobilité, repas, courses, soutien moral...</p><p>- Adapter votre communication, votre rythme et vos gestes selon les besoins uniques de chaque bénéficiaire, dans le respect de sa dignité et de son intimité.</p><p>- Être attentif(ve) aux attentes de la personne et de ses proches, et contribuer à son bien-être et à son autonomie.</p><p>- Incarner au quotidien notre raison d’être : « Savoir être là », avec écoute, respect et bienveillance.</p><p>Profil recherché<br />Même sans expérience ni diplôme, nous vous accompagnons pas à pas dans votre reconversion vers un métier humain et porteur de sens.Nous recherchons des personnes capables de :</p><p>- Faire preuve d’empathie, de patience et de respect</p><p>- Être à l’écoute et savoir s’adapter aux situations imprévues</p><p>- Être fiable, ponctuel(le) et responsable</p><p>Contrat et avantages<br />Ce que nous offrons : Chez Vitalliance, nous savons que prendre soin des autres commence par prendre soin de vous .</p><p>- Un contrat d’apprentissage ou professionnalisation : temps plein</p><p>- Une rémunération valorisante : salaire en fonction du smic 78 à 100 %</p><p>- Des déplacements indemnisés : remboursement intégral du titre de transport ou 0,40<br />€/km + temps de trajet payé (selon règles internes)</p><p>- Une mutuelle moderne, avantageuse et rapide, prise en charge à 50 %.</p><p>- Un service social dédié pour vous accompagner dans vos démarches personnelles<br />et professionnelles.</p><p>- Des événements réguliers pour rencontrer, échanger et créer du lien avec vos<br />collègues.</p><p>- De vraies perspectives d’évolution grâce à notre centre de formation interne. (ADV<br />Formateur, ADV Référent, ADV Contrôleur Qualité)</p><p>Rejoindre Vitalliance, c’est intégrer une équipe engagée, humaine et solidaire.<br />C’est donner du sens à votre métier, et participer à une aventure collective : construire une société plus inclusive et bienveillante.</p><p>Chez Vitalliance, nous reconnaissons les compétences des personnes en situation de handicap et leur donnons les moyens d'exprimer tous leurs talents.</p><p>Dans le cadre de notre processus de recrutement, un premier échange téléphonique peut être réalisé par un assistant virtuel. Cet échange nous permet de mieux comprendre votre profil avant un contact avec notre équipe, qui reste pleinement impliquée dans le suivi de votre candidature.</p>",
-      "target_diploma": null,
-      "desired_skills": [],
-      "to_be_acquired_skills": [],
-      "access_conditions": [],
-      "publication": {
-        "creation": "2026-11-29T08:36:41.025Z",
-        "expiration": "2026-12-29T08:30:02.000Z"
-      },
-      "opening_count": 1,
-      "status": "Active",
-      "to_applicant_questions": null
-    },
-    "is_delegated": false
-  },
-  {
-    "identifier": {
-      "id": "6b0be40e33f25cc5664c418f",
-      "partner_label": "Direct Emploi",
-      "partner_job_id": "57216780"
-    },
-    "lba_url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6b0be40e33f25cc5664c418f/auxiliaire-de-vie-en-alternance-h-f",
-    "workplace": {
-      "siret": "45105338300837",
-      "brand": null,
-      "legal_name": "VITALLIANCE",
-      "website": null,
-      "name": "VITALLIANCE",
-      "description": "<p>Vitalliance est un acteur majeur des services à la personne en France, spécialisé dans l’aide à domicile pour les personnes âgées et les personnes en situation de handicap.</p><p>Elle propose des prestations sur mesure 24h/24 et 7j/7, telles que l’aide au quotidien, l’habitat inclusif, la téléassistance, ainsi que des accompagnements pour le sport ou les loisirs. Il s'agit d'une société à mission, engagée dans la qualité humaine et sociétale de ses services</p>",
-      "size": "5 000 à 9 999 salariés",
-      "location": {
-        "address": "34000 Montpellier",
-        "geopoint": {
-          "coordinates": [
-            3.87048,
-            43.610476
-          ],
-          "type": "Point"
-        }
-      },
-      "domain": {
-        "idcc": 3127,
-        "opco": "Opco entreprises de proximité",
-        "naf": {
-          "code": "88.10A",
-          "label": "Aide à domicile"
-        }
-      }
-    },
-    "apply": {
-      "url": "https://www.directemploi.com/candidatOffre/57216780?utm_source=labonnealternance&utm_medium=referral&utm_campaign=La-bonne-alternance",
-      "phone": null,
-      "recipient_id": "partners_6b0be40e33f25cc5664c418f"
-    },
-    "contract": {
-      "start": null,
-      "start_type": null,
-      "start_is_flexible": null,
-      "duration": null,
-      "type": [
-        "Apprentissage",
-        "Professionnalisation"
-      ],
-      "remote": null
-    },
-    "offer": {
-      "title": "Auxiliaire de vie en alternance H/F",
-      "multicast": true,
-      "rome_codes": [
-        "K1302"
-      ],
-      "description": "<p>À Propos de Nous<br />Rejoignez Vitalliance, le leader de l'aide à domicile en France ! Avec plus de 237 agences et 11000 collaborateurs.Vitalliance est une société à mission notre raison d’être est :<br />\"Prendre soin des personnes en perte d’autonomie et bâtir ensemble une société du mieux vivre à domicile accessible à tous.\"<br />Notre mot d’ordre : Savoir être là.</p><p>Missions<br />Vous souhaitez donner un nouveau sens à votre carrière ?</p><p>Votre mission, en tant qu’auxiliaire de vie (ADV) en contrat d’apprentissage ou professionnalisation, vous êtes un véritable partenaire de vie pour les personnes accompagnées. Concrètement, vous serez amené(e) à en binôme :</p><p>- Accompagner les personnes en situation de handicap ou âgées dans les actes de la vie quotidienne : lever, coucher, hygiène, mobilité, repas, courses, soutien moral...</p><p>- Adapter votre communication, votre rythme et vos gestes selon les besoins uniques de chaque bénéficiaire, dans le respect de sa dignité et de son intimité.</p><p>- Être attentif(ve) aux attentes de la personne et de ses proches, et contribuer à son bien-être et à son autonomie.</p><p>- Incarner au quotidien notre raison d’être : « Savoir être là », avec écoute, respect et bienveillance.</p><p>Profil recherché<br />Même sans expérience ni diplôme, nous vous accompagnons pas à pas dans votre reconversion vers un métier humain et porteur de sens.Nous recherchons des personnes capables de :</p><p>- Faire preuve d’empathie, de patience et de respect</p><p>- Être à l’écoute et savoir s’adapter aux situations imprévues</p><p>- Être fiable, ponctuel(le) et responsable</p><p>Contrat et avantages<br />Ce que nous offrons : Chez Vitalliance, nous savons que prendre soin des autres commence par prendre soin de vous .</p><p>- Un contrat d’apprentissage ou professionnalisation : temps plein</p><p>- Une rémunération valorisante : salaire en fonction du smic 78 à 100 %</p><p>- Des déplacements indemnisés : remboursement intégral du titre de transport ou 0,40<br />€/km + temps de trajet payé (selon règles internes)</p><p>- Une mutuelle moderne, avantageuse et rapide, prise en charge à 50 %.</p><p>- Un service social dédié pour vous accompagner dans vos démarches personnelles<br />et professionnelles.</p><p>- Des événements réguliers pour rencontrer, échanger et créer du lien avec vos<br />collègues.</p><p>- De vraies perspectives d’évolution grâce à notre centre de formation interne. (ADV<br />Formateur, ADV Référent, ADV Contrôleur Qualité)</p><p>Rejoindre Vitalliance, c’est intégrer une équipe engagée, humaine et solidaire.<br />C’est donner du sens à votre métier, et participer à une aventure collective : construire une société plus inclusive et bienveillante.</p><p>Chez Vitalliance, nous reconnaissons les compétences des personnes en situation de handicap et leur donnons les moyens d'exprimer tous leurs talents.</p><p>Dans le cadre de notre processus de recrutement, un premier échange téléphonique peut être réalisé par un assistant virtuel. Cet échange nous permet de mieux comprendre votre profil avant un contact avec notre équipe, qui reste pleinement impliquée dans le suivi de votre candidature.</p>",
-      "target_diploma": null,
-      "desired_skills": [],
-      "to_be_acquired_skills": [],
-      "access_conditions": [],
-      "publication": {
-        "creation": "2026-11-29T08:36:30.035Z",
-        "expiration": "2026-12-29T08:30:02.000Z"
-      },
-      "opening_count": 1,
-      "status": "Active",
-      "to_applicant_questions": null
-    },
-    "is_delegated": false
-  },
-  {
-    "identifier": {
-      "id": "6b0be2a3e33cb2468cfce9e3",
-      "partner_label": "Direct Emploi",
-      "partner_job_id": "57216222"
-    },
-    "lba_url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6b0be2a3e33cb2468cfce9e3/auxiliaire-de-vie-en-alternance-h-f",
-    "workplace": {
-      "siret": "45105338300837",
-      "brand": null,
-      "legal_name": "VITALLIANCE",
-      "website": null,
-      "name": "VITALLIANCE",
-      "description": "<p>Vitalliance est un acteur majeur des services à la personne en France, spécialisé dans l’aide à domicile pour les personnes âgées et les personnes en situation de handicap.</p><p>Elle propose des prestations sur mesure 24h/24 et 7j/7, telles que l’aide au quotidien, l’habitat inclusif, la téléassistance, ainsi que des accompagnements pour le sport ou les loisirs. Il s'agit d'une société à mission, engagée dans la qualité humaine et sociétale de ses services</p>",
-      "size": "5 000 à 9 999 salariés",
-      "location": {
-        "address": "34500 Béziers",
-        "geopoint": {
-          "coordinates": [
-            3.233465,
-            43.343264
-          ],
-          "type": "Point"
-        }
-      },
-      "domain": {
-        "idcc": 3127,
-        "opco": "Opco entreprises de proximité",
-        "naf": {
-          "code": "88.10A",
-          "label": "Aide à domicile"
-        }
-      }
-    },
-    "apply": {
-      "url": "https://www.directemploi.com/candidatOffre/57216222?utm_source=labonnealternance&utm_medium=referral&utm_campaign=La-bonne-alternance",
-      "phone": null,
-      "recipient_id": "partners_6b0be2a3e33cb2468cfce9e3"
-    },
-    "contract": {
-      "start": null,
-      "start_type": null,
-      "start_is_flexible": null,
-      "duration": null,
-      "type": [
-        "Apprentissage",
-        "Professionnalisation"
-      ],
-      "remote": null
-    },
-    "offer": {
-      "title": "Auxiliaire de vie en alternance H/F",
-      "multicast": true,
-      "rome_codes": [
-        "K1302"
-      ],
-      "description": "<p>À Propos de Nous<br />Rejoignez Vitalliance, le leader de l'aide à domicile en France ! Avec plus de 237 agences et 11000 collaborateurs.Vitalliance est une société à mission notre raison d’être est :<br />\"Prendre soin des personnes en perte d’autonomie et bâtir ensemble une société du mieux vivre à domicile accessible à tous.\"<br />Notre mot d’ordre : Savoir être là.</p><p>Missions<br />Vous souhaitez donner un nouveau sens à votre carrière ?</p><p>Votre mission, en tant qu’auxiliaire de vie (ADV) en contrat d’apprentissage ou professionnalisation, vous êtes un véritable partenaire de vie pour les personnes accompagnées. Concrètement, vous serez amené(e) à en binôme :</p><p>- Accompagner les personnes en situation de handicap ou âgées dans les actes de la vie quotidienne : lever, coucher, hygiène, mobilité, repas, courses, soutien moral...</p><p>- Adapter votre communication, votre rythme et vos gestes selon les besoins uniques de chaque bénéficiaire, dans le respect de sa dignité et de son intimité.</p><p>- Être attentif(ve) aux attentes de la personne et de ses proches, et contribuer à son bien-être et à son autonomie.</p><p>- Incarner au quotidien notre raison d’être : « Savoir être là », avec écoute, respect et bienveillance.</p><p>Profil recherché<br />Même sans expérience ni diplôme, nous vous accompagnons pas à pas dans votre reconversion vers un métier humain et porteur de sens.Nous recherchons des personnes capables de :</p><p>- Faire preuve d’empathie, de patience et de respect</p><p>- Être à l’écoute et savoir s’adapter aux situations imprévues</p><p>- Être fiable, ponctuel(le) et responsable</p><p>Contrat et avantages<br />Ce que nous offrons : Chez Vitalliance, nous savons que prendre soin des autres commence par prendre soin de vous .</p><p>- Un contrat d’apprentissage ou professionnalisation : temps plein</p><p>- Une rémunération valorisante : salaire en fonction du smic 78 à 100 %</p><p>- Des déplacements indemnisés : remboursement intégral du titre de transport ou 0,40<br />€/km + temps de trajet payé (selon règles internes)</p><p>- Une mutuelle moderne, avantageuse et rapide, prise en charge à 50 %.</p><p>- Un service social dédié pour vous accompagner dans vos démarches personnelles<br />et professionnelles.</p><p>- Des événements réguliers pour rencontrer, échanger et créer du lien avec vos<br />collègues.</p><p>- De vraies perspectives d’évolution grâce à notre centre de formation interne. (ADV<br />Formateur, ADV Référent, ADV Contrôleur Qualité)</p><p>Rejoindre Vitalliance, c’est intégrer une équipe engagée, humaine et solidaire.<br />C’est donner du sens à votre métier, et participer à une aventure collective : construire une société plus inclusive et bienveillante.</p><p>Chez Vitalliance, nous reconnaissons les compétences des personnes en situation de handicap et leur donnons les moyens d'exprimer tous leurs talents.</p><p>Dans le cadre de notre processus de recrutement, un premier échange téléphonique peut être réalisé par un assistant virtuel. Cet échange nous permet de mieux comprendre votre profil avant un contact avec notre équipe, qui reste pleinement impliquée dans le suivi de votre candidature.</p>",
-      "target_diploma": null,
-      "desired_skills": [],
-      "to_be_acquired_skills": [],
-      "access_conditions": [],
-      "publication": {
-        "creation": "2026-11-29T08:30:27.001Z",
-        "expiration": "2026-12-29T08:30:02.000Z"
-      },
-      "opening_count": 1,
-      "status": "Active",
-      "to_applicant_questions": null
-    },
-    "is_delegated": false
-  },
-  {
-    "identifier": {
-      "id": "6b0be2a0e33cb2468cfce9e2",
-      "partner_label": "Direct Emploi",
-      "partner_job_id": "57216221"
-    },
-    "lba_url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6b0be2a0e33cb2468cfce9e2/auxiliaire-de-vie-en-alternance-h-f",
-    "workplace": {
-      "siret": "45105338300837",
-      "brand": null,
-      "legal_name": "VITALLIANCE",
-      "website": null,
-      "name": "VITALLIANCE",
-      "description": "<p>Vitalliance est un acteur majeur des services à la personne en France, spécialisé dans l’aide à domicile pour les personnes âgées et les personnes en situation de handicap.</p><p>Elle propose des prestations sur mesure 24h/24 et 7j/7, telles que l’aide au quotidien, l’habitat inclusif, la téléassistance, ainsi que des accompagnements pour le sport ou les loisirs. Il s'agit d'une société à mission, engagée dans la qualité humaine et sociétale de ses services</p>",
-      "size": "5 000 à 9 999 salariés",
-      "location": {
-        "address": "34500 Béziers",
-        "geopoint": {
-          "coordinates": [
-            3.233465,
-            43.343264
-          ],
-          "type": "Point"
-        }
-      },
-      "domain": {
-        "idcc": 3127,
-        "opco": "Opco entreprises de proximité",
-        "naf": {
-          "code": "88.10A",
-          "label": "Aide à domicile"
-        }
-      }
-    },
-    "apply": {
-      "url": "https://www.directemploi.com/candidatOffre/57216221?utm_source=labonnealternance&utm_medium=referral&utm_campaign=La-bonne-alternance",
-      "phone": null,
-      "recipient_id": "partners_6b0be2a0e33cb2468cfce9e2"
-    },
-    "contract": {
-      "start": null,
-      "start_type": null,
-      "start_is_flexible": null,
-      "duration": null,
-      "type": [
-        "Apprentissage",
-        "Professionnalisation"
-      ],
-      "remote": null
-    },
-    "offer": {
-      "title": "Auxiliaire de vie en alternance H/F",
-      "multicast": true,
-      "rome_codes": [
-        "K1302"
-      ],
-      "description": "<p>À Propos de Nous<br />Rejoignez Vitalliance, le leader de l'aide à domicile en France ! Avec plus de 237 agences et 11000 collaborateurs.Vitalliance est une société à mission notre raison d’être est :<br />\"Prendre soin des personnes en perte d’autonomie et bâtir ensemble une société du mieux vivre à domicile accessible à tous.\"<br />Notre mot d’ordre : Savoir être là.</p><p>Missions<br />Vous souhaitez donner un nouveau sens à votre carrière ?</p><p>Votre mission, en tant qu’auxiliaire de vie (ADV) en contrat d’apprentissage ou professionnalisation, vous êtes un véritable partenaire de vie pour les personnes accompagnées. Concrètement, vous serez amené(e) à en binôme :</p><p>- Accompagner les personnes en situation de handicap ou âgées dans les actes de la vie quotidienne : lever, coucher, hygiène, mobilité, repas, courses, soutien moral...</p><p>- Adapter votre communication, votre rythme et vos gestes selon les besoins uniques de chaque bénéficiaire, dans le respect de sa dignité et de son intimité.</p><p>- Être attentif(ve) aux attentes de la personne et de ses proches, et contribuer à son bien-être et à son autonomie.</p><p>- Incarner au quotidien notre raison d’être : « Savoir être là », avec écoute, respect et bienveillance.</p><p>Profil recherché<br />Même sans expérience ni diplôme, nous vous accompagnons pas à pas dans votre reconversion vers un métier humain et porteur de sens.Nous recherchons des personnes capables de :</p><p>- Faire preuve d’empathie, de patience et de respect</p><p>- Être à l’écoute et savoir s’adapter aux situations imprévues</p><p>- Être fiable, ponctuel(le) et responsable</p><p>Contrat et avantages<br />Ce que nous offrons : Chez Vitalliance, nous savons que prendre soin des autres commence par prendre soin de vous .</p><p>- Un contrat d’apprentissage ou professionnalisation : temps plein</p><p>- Une rémunération valorisante : salaire en fonction du smic 78 à 100 %</p><p>- Des déplacements indemnisés : remboursement intégral du titre de transport ou 0,40<br />€/km + temps de trajet payé (selon règles internes)</p><p>- Une mutuelle moderne, avantageuse et rapide, prise en charge à 50 %.</p><p>- Un service social dédié pour vous accompagner dans vos démarches personnelles<br />et professionnelles.</p><p>- Des événements réguliers pour rencontrer, échanger et créer du lien avec vos<br />collègues.</p><p>- De vraies perspectives d’évolution grâce à notre centre de formation interne. (ADV<br />Formateur, ADV Référent, ADV Contrôleur Qualité)</p><p>Rejoindre Vitalliance, c’est intégrer une équipe engagée, humaine et solidaire.<br />C’est donner du sens à votre métier, et participer à une aventure collective : construire une société plus inclusive et bienveillante.</p><p>Chez Vitalliance, nous reconnaissons les compétences des personnes en situation de handicap et leur donnons les moyens d'exprimer tous leurs talents.</p><p>Dans le cadre de notre processus de recrutement, un premier échange téléphonique peut être réalisé par un assistant virtuel. Cet échange nous permet de mieux comprendre votre profil avant un contact avec notre équipe, qui reste pleinement impliquée dans le suivi de votre candidature.</p>",
-      "target_diploma": null,
-      "desired_skills": [],
-      "to_be_acquired_skills": [],
-      "access_conditions": [],
-      "publication": {
-        "creation": "2026-11-29T08:30:24.819Z",
-        "expiration": "2026-12-29T08:30:02.000Z"
-      },
-      "opening_count": 1,
-      "status": "Active",
-      "to_applicant_questions": null
-    },
-    "is_delegated": false
-  },
-  {
-    "identifier": {
       "id": "6b0a9117e33cb2468cfcb5ec",
       "partner_label": "Direct Emploi",
       "partner_job_id": "57200994"
@@ -8485,11 +8475,11 @@
   },
   {
     "identifier": {
-      "id": "6b07ee339d3bbf8c2262bd36",
+      "id": "6b07ee3c9d3bbf8c2262bd41",
       "partner_label": "Direct Emploi",
-      "partner_job_id": "57180562"
+      "partner_job_id": "57180566"
     },
-    "lba_url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6b07ee339d3bbf8c2262bd36/alternance-facteur-f-h",
+    "lba_url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6b07ee3c9d3bbf8c2262bd41/alternance-facteur-f-h",
     "workplace": {
       "siret": "35600000000048",
       "brand": "LA POSTE",
@@ -8499,11 +8489,11 @@
       "description": "<p>La Poste est une société anonyme française majoritairement présente en tant qu'opérateur de services postaux (courrier, colis et express), de services bancaires et assurantiels, opérateur de téléphonie mobile, fournisseur de services numériques et de solutions commerce, commerce en ligne (marketing, logistique) et de collecte et vente de données</p>",
       "size": "10 000 salariés et plus",
       "location": {
-        "address": "34980 Saint-Gély-du-Fesc",
+        "address": "34400 Lunel",
         "geopoint": {
           "coordinates": [
-            3.813999,
-            43.685148
+            4.134681,
+            43.682153
           ],
           "type": "Point"
         }
@@ -8518,7 +8508,7 @@
       }
     },
     "apply": {
-      "url": "https://recrutement.lapostegroupe.com/offres/job/ST-GELY-DU-FESC-Alternance-Facteur-FH-34-34980/1378489655/",
+      "url": "https://recrutement.lapostegroupe.com/offres/job/LUNEL-Alternance-Facteur-FH-34-34400/1378492255/",
       "phone": null,
       "recipient_id": null
     },
@@ -8556,11 +8546,11 @@
   },
   {
     "identifier": {
-      "id": "6b07ee3c9d3bbf8c2262bd41",
+      "id": "6b07ee339d3bbf8c2262bd36",
       "partner_label": "Direct Emploi",
-      "partner_job_id": "57180566"
+      "partner_job_id": "57180562"
     },
-    "lba_url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6b07ee3c9d3bbf8c2262bd41/alternance-facteur-f-h",
+    "lba_url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6b07ee339d3bbf8c2262bd36/alternance-facteur-f-h",
     "workplace": {
       "siret": "35600000000048",
       "brand": "LA POSTE",
@@ -8570,11 +8560,11 @@
       "description": "<p>La Poste est une société anonyme française majoritairement présente en tant qu'opérateur de services postaux (courrier, colis et express), de services bancaires et assurantiels, opérateur de téléphonie mobile, fournisseur de services numériques et de solutions commerce, commerce en ligne (marketing, logistique) et de collecte et vente de données</p>",
       "size": "10 000 salariés et plus",
       "location": {
-        "address": "34400 Lunel",
+        "address": "34980 Saint-Gély-du-Fesc",
         "geopoint": {
           "coordinates": [
-            4.134681,
-            43.682153
+            3.813999,
+            43.685148
           ],
           "type": "Point"
         }
@@ -8589,7 +8579,7 @@
       }
     },
     "apply": {
-      "url": "https://recrutement.lapostegroupe.com/offres/job/LUNEL-Alternance-Facteur-FH-34-34400/1378492255/",
+      "url": "https://recrutement.lapostegroupe.com/offres/job/ST-GELY-DU-FESC-Alternance-Facteur-FH-34-34980/1378489655/",
       "phone": null,
       "recipient_id": null
     },
